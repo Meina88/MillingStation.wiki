@@ -7,6 +7,14 @@ MillingStation ha sido diseñado para ofrecer una alta compatibilidad con una am
 MillingStation se adapta a diferentes configuraciones de routers CNC, incluyendo máquinas de tres ejes con disposición XYZ o XYYZ, y motores paso a paso bipolares. La corriente RMS de los controladores TrinamicTMC5160 es de 3.1A, y la corriente pico de 4.4A. lo que permite su uso en aplicaciones de carpintería, grabado láser, corte de plásticos, textil, metales blandos y más.
 # Múltiples cabezales y husillos
 MillingStation permite el control de variadores de frecuencia mediante PWM 0-5V, DAC 0-10V o mediante estándares de comunicación RS485. Además, permite el control de cabezales láser para corte y grabado de alta resolución, mediante el uso de PWM. 
+
+# Motores Paso a Paso
+> * Cantidad de motores PAP: MillingStation es capaz de controlar hasta 4 motores PAP de manera independiente. La configuración más común es utilizar un motor para el eje X, dos motores para el eje Y, y un motor para el eje Z. Eso se suele denominar configuración XYYZ, o XYAZ. Si tu máquina solo tiene 3 motores, es decir una configuración XYZ, MillingStation también es compatible. Solo tienes que apagar el cuarto controlador con el interruptor situado en la parte trasera del gabinete, y modificar el archivo de configuración. Te ayudaremos con esto.    
+> * Voltaje de los motores PAP: MillingStation está diseñada para controlar de forma eficiente motores de 24V. 
+> * Corriente de fase: la estación de fresado MillingStation está equipada con controladores basados en Trinamic 5160. Estos controladores son capaces de suministrar hasta 4A por motor de forma continua sin ningún tipo de riesgo. Sin embargo, debes tener en cuenta que, en los motores paso a paso, la corriente indicada en la etiqueta generalmente se refiere a la corriente máxima nominal que las bobinas pueden soportar de forma continua sin sobrecalentarse ni dañarse. Esto no significa que el motor esté siempre trabajando con esa intensidad. Algunos motores calificados para 6A funcionarán muy bien con 3A o 4A. En general un motor calificado para 4A, funcionará de forma muy eficiente y con un buen torque a 2A, ahorrando mucha energía. Recuerda que los procesos de mecanizado pueden durar mucho tiempo y es importante pensar en la eficiencia energética de tu máquina. 
+> * Estándar Nema: NEMA define las dimensiones de la carcasa del motor, específicamente el tamaño y las ubicaciones de los orificios de montaje. No indica características eléctricas (como voltaje, corriente o torque), sino únicamente el tamaño físico y la compatibilidad mecánica. Por lo tanto, solo asegúrate de que tus motores cumplan con los ítems anteriores. 
+
+
 # Compatibilidad con softwares CAD/CAM
 Es totalmente compatible con cualquier programa que genere archivos G-code. Sólo asegúrese de utilizar un post procesador basado en GRBL. 
 # Conectividad inalámbrica
