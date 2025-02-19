@@ -1,5 +1,5 @@
 # Configuración de WiFi
-MillingStation se envía con la versión más reciente de FluidNC instalada y con un archivo de configuración que usted deberá editar para adaptar los parámetros a su máquina. Si usted desea instalar nuevamente FluidNC o instalar su propia versión de FluidNC, siga los pasos detallados [WiFi setup](http://wiki.fluidnc.com/en/features/wifi-quick-start). De lo contrario siga los siguientes pasos: 
+MillingStation se envía con la versión más reciente de FluidNC instalada y con un archivo de configuración que usted deberá editar para adaptar los parámetros a su máquina. Si usted desea instalar nuevamente FluidNC o instalar su propia versión de FluidNC, siga los pasos detallados [aquí](http://wiki.fluidnc.com/en/features/wifi-quick-start). De lo contrario siga los siguientes pasos: 
  
 FluidNC, tiene la capacidad de conectarse a una red WiFi de dos formas:
 > * Modo Punto de Acceso (AP - Access Point)
