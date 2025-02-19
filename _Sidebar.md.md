@@ -2,4 +2,4 @@
 - [Características especiales](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales)
 - [Compatibilidad](https://github.com/Meina88/MillingStation/wiki/Compatibilidad)
 - [Primeros pasos](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos)
-- [Cableado](https://github.com/Meina88/MillingStation/wiki/Cableado)
+- [Cableado]
