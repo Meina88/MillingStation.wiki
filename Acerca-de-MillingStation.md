@@ -4,7 +4,7 @@ Bienvenidos a la Wiki de MillingStation
 
 ![41ed1134-3791-448c-9237-454b62a6ca17](https://github.com/user-attachments/assets/a230b49c-1529-464d-89ad-bc6719e905b3)
 
-Especificaciones técnicas:
+**Especificaciones técnicas:**
 
 ✔ **Alimentación principal:** 220V AC / 110V AC  
 ✔ **Fuente de alimentación interna:** 350W, 24V  
