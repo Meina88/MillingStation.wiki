@@ -19,7 +19,7 @@ MillingStation incluye un relé interno capaz de manejar cargas externas de hast
 # Control de cargas adicionales
 MillingStation tiene el potencial de controlar hasta 6 cargas inductivas externas adicionales, con un máximo de 300 mA por línea. Esto le permite controlar pequeñas bombas de agua, luces, relays, etc, haciendo uso de los comandos M en su código de fabricación. Asigne estas salidas editando el archivo de configuración. 
 
-# Gabinete flexible
+# Montaje flexible
 MillingStation se presenta en dos formatos. El formato vertical permite sujetar el gabinete en la pared para que no ocupe lugar en la mesa de trabajo. El formato horizontal con patas anti deslizantes permite ubicar el gabinete sobre la mesa de trabajo, lo cual suele ser necesario en algunas aplicaciones en donde se desea tener el gabinete al alcance de la mano. 
 
 # Confiablidad
