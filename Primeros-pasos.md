@@ -25,7 +25,7 @@ Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC,
 > 6. En el setup, llama al nuevo archivo de configuración
 > 7. Reinicia FluidNC
 > 8. Actualiza la página de tu navegador y verifica que se carguen los parámetros correctamente
-> 9. Disfruta [☺️]
+> 9. Disfruta ☺️
 
 El archivo de configuración contiene los parámetros de funcionamiento de la mayoría de las aplicaciones CNC. Sin embargo, en algunos casos específicos deberás agregar o quitar algunas líneas del archivo. Revisa el episodio X para mayor detalle.
 
