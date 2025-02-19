@@ -12,7 +12,7 @@ MillingStation le permite operar su máquina directamente desde su smartphone, T
 MillingStation funciona con una alimentación estándar de 220V AC o 110V AC, proporcionando compatibilidad con una amplia gama de componentes industriales.
 # Configuración adaptable:
 Gracias a su sistema de configuración por software, MillingStation permite al usuario personalizar fácilmente parámetros como velocidades, aceleraciones, asignación de pines y funciones especiales, garantizando la compatibilidad con diversas aplicaciones y necesidades específicas.
-# Interfaz flexible para periféricos:
+# Interfaz flexible para periféricos
 MillingStation admite una variedad de dispositivos externos, incluyendo:
 
 > 1. Sensores de final de carrera: La mayoría de las máquinas CNC tienen sensores en los extremos de sus recorridos para evitar que los cabezales colisionen al llegar al final de sus límites físicos. MillingStation es compatible con sensores mecánicos, y con sensores activos, que necesitan una alimentación externa, tales como los inductivos, capacitivos o magnéticos. MillingStation cuenta con una fuente aislada de 24V dedicada para la alimentación de cargas externas. La mayoría de los sensores activos pueden alimentarse con 24V.
