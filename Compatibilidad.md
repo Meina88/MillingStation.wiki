@@ -1,3 +1,6 @@
+
+![170c403f-e2eb-4b21-b843-d9579edb7247](https://github.com/user-attachments/assets/63f08481-a1f6-48e8-bda3-90ebafa83fcb)
+
 MillingStation ha sido diseñado para ofrecer una alta compatibilidad con una amplia gama de sistemas CNC, periféricos y entornos de fabricación digital, lo que permite su integración sencilla en diferentes configuraciones y aplicaciones.
 
 # Compatibilidad con múltiples tipos de máquinas CNC:
