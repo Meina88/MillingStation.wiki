@@ -1,6 +1,9 @@
 
 ![Captura de pantalla 2025-02-18 213521](https://github.com/user-attachments/assets/77834fae-2b95-46e4-96a7-9dbd9773da6a)
 
+# Compatibilidad con FluidNC 
+FluidNC es un firmware CNC avanzado diseñado específicamente para el controlador ESP32. Representa la evolución de Grbl_ESP32, incorporando mejoras significativas en rendimiento y flexibilidad. Ofrece una interfaz web intuitiva y la capacidad de operar una amplia variedad de máquinas CNC. Su arquitectura versátil permite el control simultáneo de múltiples tipos de herramientas, como husillos, láseres y cambiadores automáticos de herramientas, adaptándose a las necesidades de cada usuario. Una de las principales ventajas de FluidNC es su facilidad de configuración, ya que todos los parámetros de funcionamiento se definen por única vez en un archivo de texto que se carga directamente a la memoria del controlador mediante Wi-Fi. Esto simplifica la puesta en marcha inicial y permite la creación de múltiples perfiles de configuración adaptados a diferentes aplicaciones de trabajo.
+
 # Todo en Uno
 MillingStation es un controlador listo para conectarse a su máquina. Incluye en el mismo gabinete: una fuente de alimentación de 350W, controlador basado en ESP32, 4 controladores ADI Trinamic 5160, un panel de control con retroalimentación sonora, display, y un relay de potencia interno. 
 
@@ -15,9 +18,6 @@ MillingStation incluye un relé interno capaz de manejar cargas externas de hast
  
 # Control de cargas adicionales
 MillingStation tiene el potencial de controlar hasta 6 cargas inductivas externas adicionales, con un máximo de 300 mA por línea. Esto le permite controlar pequeñas bombas de agua, luces, relays, etc, haciendo uso de los comandos M en su código de fabricación. Asigne estas salidas editando el archivo de configuración. 
-
-# Compatibilidad con FluidNC 
-Una de las principales ventajas de FluidNC es su facilidad de configuración, ya que todos los parámetros de funcionamiento se definen por única vez en un archivo de texto que se carga directamente a la memoria del controlador mediante Wi-Fi. Esto simplifica la puesta en marcha inicial y permite la creación de múltiples perfiles de configuración adaptados a diferentes aplicaciones de trabajo.
 
 # Gabinete flexible
 MillingStation se presenta en dos formatos. El formato vertical permite sujetar el gabinete en la pared para que no ocupe lugar en la mesa de trabajo. El formato horizontal con patas anti deslizantes permite ubicar el gabinete sobre la mesa de trabajo, lo cual suele ser necesario en algunas aplicaciones en donde se desea tener el gabinete al alcance de la mano. 
