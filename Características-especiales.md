@@ -1,5 +1,5 @@
 
-![41ed1134-3791-448c-9237-454b62a6ca17](https://github.com/user-attachments/assets/6f482ae3-a03a-4fb1-a1f8-3e0fdc9467d4)
+![Captura de pantalla 2025-02-18 213521](https://github.com/user-attachments/assets/77834fae-2b95-46e4-96a7-9dbd9773da6a)
 
 # Todo en Uno
 MillingStation es un controlador listo para conectarse a su máquina. Incluye en el mismo gabinete: una fuente de alimentación de 350W, controlador basado en ESP32, 4 controladores ADI Trinamic 5160, un panel de control con retroalimentación sonora, display, y un relay de potencia interno. 
