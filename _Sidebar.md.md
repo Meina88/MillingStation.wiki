@@ -1,6 +1,6 @@
 - [Acerca de MillingStation](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation)
 - [Características especiales](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales)
-  - [Compatibilidad con FluidNC](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#compatibilidad-con-fluidnc
+  - [Compatibilidad con FluidNC](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#compatibilidad-con-fluidnc)
 - [Compatibilidad](https://github.com/Meina88/MillingStation/wiki/Compatibilidad)
 - [Primeros pasos](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos)
 - [Cableado](https://github.com/Meina88/MillingStation/wiki/Cableado)
