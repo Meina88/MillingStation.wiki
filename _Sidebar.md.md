@@ -6,7 +6,7 @@
   - [Autoapagado](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#autoapagado)
   - [Control de cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#control-de-cargas-de-potencia)
   - [Control de cargas adicionales](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#control-de-cargas-adicionales)
-  - [Montaje flexible](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#gabinete-flexible)
+  - [Montaje flexible](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#montaje-flexible)
   - [Confiablidad](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#confiablidad)
 - [Compatibilidad](https://github.com/Meina88/MillingStation/wiki/Compatibilidad)
   - [Múltiples configuraciones](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#compatibilidad-con-m%C3%BAltiples-tipos-de-m%C3%A1quinas-cnc)
