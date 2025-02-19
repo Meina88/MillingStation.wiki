@@ -19,6 +19,9 @@ MillingStation tiene el potencial de controlar hasta 6 cargas inductivas externa
 # Compatibilidad con FluidNC 
 Una de las principales ventajas de FluidNC es su facilidad de configuración, ya que todos los parámetros de funcionamiento se definen por única vez en un archivo de texto que se carga directamente a la memoria del controlador mediante Wi-Fi. Esto simplifica la puesta en marcha inicial y permite la creación de múltiples perfiles de configuración adaptados a diferentes aplicaciones de trabajo.
 
+# Gabinete flexible
+MillingStation se presenta en dos formatos. El formato vertical permite sujetar el gabinete en la pared para que no ocupe lugar en la mesa de trabajo. El formato horizontal con patas anti deslizantes permite ubicar el gabinete sobre la mesa de trabajo, lo cual suele ser necesario en algunas aplicaciones en donde se desea tener el gabinete al alcance de la mano. 
+
 # Confiablidad
 MillingStation ha sido diseñada para ofrecer máxima confiabilidad, incluso en entornos industriales exigentes. Su construcción incorpora una serie de características que garantizan un funcionamiento seguro y estable ante interferencias eléctricas, sobrecargas y condiciones ambientales adversas:
 
