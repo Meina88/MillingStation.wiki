@@ -1,6 +1,7 @@
 # Configuración de WiFi
-MillingStation se envía con la versión más reciente de FluidNC instalada y con un archivo de configuración que usted deberá editar para adaptar los parámetros a su máquina. Si usted desea instalar nuevamente FluiNC o instalar su propia versión de FluidNC, siga los pasos detallados aquí. De lo contrario siga los siguientes pasos. Primero deberás crear una conexión WiFi:  
-FluidNC, ya instalado en su MillingStation, tiene la capacidad de conectarse a una red WiFi de dos formas:
+MillingStation se envía con la versión más reciente de FluidNC instalada y con un archivo de configuración que usted deberá editar para adaptar los parámetros a su máquina. Si usted desea instalar nuevamente FluidNC o instalar su propia versión de FluidNC, siga los pasos detallados aquí. De lo contrario siga los siguientes pasos: 
+ 
+FluidNC, tiene la capacidad de conectarse a una red WiFi de dos formas:
 > * Modo Punto de Acceso (AP - Access Point)
 > En este modo, el MillingStation crea su propia red WiFi, permitiendo que otros dispositivos (como tu celular o PC) se conecten directamente a él. No necesita un router externo, pero esta conexión no tendrá acceso a Internet. Es útil para configurar el sistema o en casos donde no haya una red disponible. Sin embargo, este modo tiene menor rendimiento y estabilidad, por lo que no es recomendable para uso continuo.
 > * Modo Estación (STA - Station Mode)
