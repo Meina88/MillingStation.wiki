@@ -18,15 +18,15 @@ Usa el modo Estación (STA) para una mejor experiencia. Solo usa el modo Punto d
 Episodio X de YouTube
 Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC, permiten una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina se utiliza un archivo con extensión `.yaml`. Este archivo ya se encuentra cargado en la memoria de tu MillingStation, pero necesitas modificarlo para las necesidades de tu aplicación. Entonces los pasos a seguir son:
 
-> 1. Descarga el código alojado en la microSD a tu PC
-> 2. Abrirlo con algún editor de texto. Te recomendamos VisualStudioCode para una mejor visualización
-> 3. Modificarlo según tus necesidades y características de tu máquina
-> 4. Renombra el archivo para distinguirlo de la versión anterior
-> 5. Carga la versión modificada a tu MillingStation
-> 6. En el setup, llama al nuevo archivo de configuración
-> 7. Reinicia FluidNC
-> 8. Actualiza la página de tu navegador y verifica que se carguen los parámetros correctamente
-> 9. Disfruta ☺️
+ 1. Descarga el código alojado en la microSD a tu PC
+ 2. Abrirlo con algún editor de texto. Te recomendamos VisualStudioCode para una mejor visualización
+ 3. Modificarlo según tus necesidades y características de tu máquina
+ 4. Renombra el archivo para distinguirlo de la versión anterior
+ 5. Carga la versión modificada a tu MillingStation
+ 6. En el setup, llama al nuevo archivo de configuración
+ 7. Reinicia FluidNC
+ 8. Actualiza la página de tu navegador y verifica que se carguen los parámetros correctamente
+ 9. Disfruta ☺️
 
 El archivo de configuración contiene los parámetros de funcionamiento de la mayoría de las aplicaciones CNC. Sin embargo, en algunos casos específicos deberás agregar o quitar algunas líneas del archivo. Revisa el episodio X para mayor detalle.
 
