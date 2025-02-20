@@ -1,5 +1,5 @@
 <div align="center">
-      <img src="https://github.com/user-attachments/assets/003d11c9-bb54-401f-930f-665f13ce3ef6" alt="Proyecto sin título (4)" width="100%">
+      <img src="https://github.com/user-attachments/assets/003d11c9-bb54-401f-930f-665f13ce3ef6" alt="Proyecto sin título (4)" width="150%">
 </div>
 
 # 🌐 MillingStation
