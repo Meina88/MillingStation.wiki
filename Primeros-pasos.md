@@ -16,14 +16,14 @@ Usa el modo Estación (STA) para una mejor experiencia. Solo usa el modo Punto d
 
 # Archivo de configuración
 Episodio X de YouTube  
-Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC, permiten una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina se utiliza un archivo con extensión .yaml. Este archivo ya se encuentra cargado en la memoria de tu MillingStation, pero necesitas modificarlo para las necesidades de tu aplicación. La mayoría de los parámetros de este archivo están relacionadas con el hardware interno de MillingStation y no necesitas modificarlos. Pero algunos deben ser editados para especificar qué husillo tiene su máquina, qué función asignarle al botón ☆, entre otras. Revise el episodio X para más detalles.
+Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC, permiten una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina se utiliza un archivo con extensión .yaml. Este archivo debes cargarlo en la memoria de tu MillingStation, pero antes necesitas modificarlo para las necesidades de tu aplicación. La mayoría de los parámetros de este archivo están relacionadas con el hardware interno de MillingStation y no necesitas modificarlos. Pero algunos deben ser editados para especificar qué husillo tiene su máquina, qué función asignarle al botón ☆, entre otras. Revise el episodio X para más detalles.
 
- 1. Descarga el código alojado en la microSD a tu PC
- 2. Abrirlo con algún editor de texto. Te recomendamos VisualStudioCode para una mejor visualización
+ 1. Descargue el código alojado estándar del [repositorio](https://github.com/Meina88/MillingStation) de MillingStation.
+ 2. Ábralo con algún editor de texto. Le recomendamos VisualStudioCode para una mejor visualización
  3. Modificarlo según tus necesidades y características de tu máquina
  4. Renombra el archivo para distinguirlo de la versión anterior
  5. Carga la versión modificada a tu MillingStation
- 6. En el setup, llama al nuevo archivo de configuración
+ 6. En el Setup, llama al nuevo archivo de configuración
  7. Reinicia FluidNC
  8. Actualiza la página de tu navegador y verifica que se carguen los parámetros correctamente
  9. Disfruta ☺️
