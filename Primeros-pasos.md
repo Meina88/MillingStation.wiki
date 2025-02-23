@@ -15,7 +15,7 @@ Aquí, MillingStation se conecta a una red WiFi existente (como la de tu casa o 
 Usa el modo Estación (STA) para una mejor experiencia. Solo usa el modo Punto de Acceso (AP) si necesitas configurar tu MillingStation y no tienes una red WiFi disponible. Dado que el código de mecanizado se ejecuta desde la memoria local de la tarjeta microSD, dentro de tu MillingStation, el rendimiento del sistema no se ve afectado por la estabilidad o calidad de la conexión WiFi, asegurando una ejecución ininterrumpida y confiable de tu código de fabricación.
 
 # Archivo de configuración
-Episodio X de YouTube
+Episodio X de YouTube  
 Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC, permiten una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina se utiliza un archivo con extensión .yaml. Este archivo ya se encuentra cargado en la memoria de tu MillingStation, pero necesitas modificarlo para las necesidades de tu aplicación. La mayoría de los parámetros de este archivo están relacionadas con el hardware interno de MillingStation y no necesitas modificarlos. Pero algunos deben ser editados para especificar qué husillo tiene su máquina, qué función asignarle al botón ☆, entre otras. Revise el episodio X para más detalles.
 
  1. Descarga el código alojado en la microSD a tu PC
