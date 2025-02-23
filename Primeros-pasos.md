@@ -16,7 +16,7 @@ Usa el modo Estación (STA) para una mejor experiencia. Solo usa el modo Punto d
 
 # Archivo de configuración
 Episodio X de YouTube
-Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC, permiten una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina se utiliza un archivo con extensión `.yaml`. Este archivo ya se encuentra cargado en la memoria de tu MillingStation, pero necesitas modificarlo para las necesidades de tu aplicación. Entonces los pasos a seguir son:
+Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC, permiten una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina se utiliza un archivo con extensión .yaml. Este archivo ya se encuentra cargado en la memoria de tu MillingStation, pero necesitas modificarlo para las necesidades de tu aplicación. La mayoría de los parámetros de este archivo están relacionadas con el hardware interno de MillingStation y no necesitas modificarlos. Pero algunos deben ser editados para especificar qué husillo tiene su máquina, qué función asignarle al botón ☆, entre otras. Revise el episodio X para más detalles.
 
  1. Descarga el código alojado en la microSD a tu PC
  2. Abrirlo con algún editor de texto. Te recomendamos VisualStudioCode para una mejor visualización
@@ -32,3 +32,4 @@ El archivo de configuración contiene los parámetros de funcionamiento de la ma
 
 Una vez que tengas claro todo esto procede a conectar todos los periféricos a tu máquina y hacer las primeras pruebas. Continúa en la sección Cableado para saber cómo hacerlo.
 
+Para tu seguridad, hay una copia del archivo de configuración original en el [repositorio](https://github.com/Meina88/MillingStation) de MillingStation. 
