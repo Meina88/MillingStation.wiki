@@ -1,35 +1,577 @@
-# Configuración de WiFi
+# <u>PRIMEROS PASOS</u> 🚀
 
-Episodio X de YouTube
+📶 # Configuración de WiFi
+
+🎬 Episodio X de YouTube
 
 MillingStation se envía con la versión más reciente de FluidNC instalada y con un archivo de configuración que usted deberá editar para adaptar los parámetros a su máquina. Si usted desea instalar nuevamente FluidNC o instalar su propia versión de FluidNC, siga los pasos detallados [aquí](http://wiki.fluidnc.com/en/features/wifi-quick-start). De lo contrario siga las siguientes instrucciones: 
  
 FluidNC, tiene la capacidad de conectarse a una red WiFi de dos formas:
 
-  * Modo Punto de Acceso (AP - Access Point)
+  * 🌐 Modo Punto de Acceso (AP - Access Point)
 En este modo, MillingStation crea su propia red WiFi, permitiendo que otros dispositivos (como tu celular o PC) se conecten directamente a él. No necesita un router externo, pero esta conexión no tendrá acceso a Internet. Es útil para configurar el sistema o en casos donde no haya una red disponible. Sin embargo, este modo tiene menor rendimiento y estabilidad, por lo que no es recomendable para uso continuo.
-  * Modo Estación (STA - Station Mode)
+  * 📡 Modo Estación (STA - Station Mode)
 Aquí, MillingStation se conecta a una red WiFi existente (como la de tu casa o taller) a través de un router. En este caso, puedes acceder a FluidNC desde cualquier dispositivo conectado a esa red. Este modo ofrece mejor estabilidad y rendimiento, por lo que se recomienda usarlo siempre que sea posible.
 
-📌 Recomendación:
-Usa el modo Estación (STA) para una mejor experiencia. Solo usa el modo Punto de Acceso (AP) si necesitas configurar tu MillingStation y no tienes una red WiFi disponible. Dado que el código de mecanizado se ejecuta desde la memoria local de la tarjeta microSD, dentro de tu MillingStation, el rendimiento del sistema no se ve afectado por la estabilidad o calidad de la conexión WiFi, asegurando una ejecución ininterrumpida y confiable de tu código de fabricación.
+🔍 Recomendación:  
+Usa siempre el Modo Estación (STA) para una mejor experiencia. El Modo Punto de Acceso (AP) debe utilizarse solo en situaciones específicas, como la configuración inicial sin acceso a una red WiFi.
 
-# Archivo de configuración
-Episodio X de YouTube  
-Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC, permiten una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina se utiliza un archivo con extensión .yaml. Este archivo debes cargarlo en la memoria de tu MillingStation, pero antes necesitas modificarlo para las necesidades de tu aplicación. La mayoría de los parámetros de este archivo están relacionadas con el hardware interno de MillingStation y no necesitas modificarlos. Pero algunos deben ser editados para especificar qué husillo tiene su máquina, qué función asignarle al botón ☆, entre otras. Revise el episodio X para más detalles.
+# 📁 Archivo de Configuración `.yaml`
 
- 1. Descargue el código alojado estándar del [repositorio](https://github.com/Meina88/MillingStation) de MillingStation.
- 2. Ábralo con algún editor de texto. Le recomendamos VisualStudioCode para una mejor visualización
- 3. Modificarlo según tus necesidades y características de tu máquina
- 4. Renombra el archivo para distinguirlo de la versión anterior
- 5. Carga la versión modificada a tu MillingStation
- 6. En el Setup, llama al nuevo archivo de configuración
- 7. Reinicia FluidNC
- 8. Actualiza la página de tu navegador y verifica que se carguen los parámetros correctamente
- 9. Disfruta ☺️
+Una de las mayores cualidades de MillingStation es que, en conjunto con FluidNC, permiten una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina se utiliza un archivo con extensión `.yaml`. 
 
-El archivo de configuración contiene los parámetros de funcionamiento de la mayoría de las aplicaciones CNC. Sin embargo, en algunos casos específicos deberás agregar o quitar algunas líneas del archivo. Revisa el episodio X para mayor detalle.
+⚠️ La mayoría de los parámetros de este archivo están relacionadas con el hardware interno de MillingStation y no debes modificarlos. Pero algunos deben ser editados para especificar parámetros como la corriente de fase de los motores paso a paso, o la aceleración en cada dirección. 
 
-Una vez que tengas claro todo esto procede a conectar todos los periféricos a tu máquina y hacer las primeras pruebas. Continúa en la sección Cableado para saber cómo hacerlo.
+📑 Para facilitar la edición del archivo de configuración creamos una tabla con algunos archivos previamente editados. Por favor, elija el tipo de cabezal, la configuración de ejes, y descarge el .yaml más adecuado para su aplicación. Luego diríjase a la sección Modificando el archivo de configuración para continuar.
 
-Para tu seguridad, hay una copia del archivo de configuración original en el [repositorio](https://github.com/Meina88/MillingStation) de MillingStation. 
+| Ejes | CC Spindle            | VFD (0-10V)                     | VFD (RS-485)                      | Láser             |
+|------|-----------------------|---------------------------------|-----------------------------------|-------------------|
+| XYYZ | XYYZ_CC.yaml          | -                               | -                                 | -                 |
+| XYYZ | -                     | XYYZ_Huanyang_0-10V.yaml         | XYYZ_Huanyang_RS-485.yaml         | -                 |
+| XYYZ | -                     | XYYZ_HuanyangP2_0-10V.yaml       | XYYZ_HuanyangP2_RS-485.yaml       |                   |
+| XYYZ | -                     | XYYZ_YL620-A_0-10V.yaml          | XYYZ_YL620-A_RS-485.yaml          | -                 |
+| XYYZ | -                     | XYYZ_H100_0-10V.yaml             | XYYZ_H100_RS-485.yaml             | -                 |
+| XYYZ | -                     | XYYZ_NowForever_0-10V.yaml       | XYYZ_NowForever_RS-485.yaml       | -                 |
+| XYYZ | -                     | XYYZ_SiemensV20_0-10V.yaml       | XYYZ_SiemensV20_RS-485.yaml       | -                 |
+| XYYZ | -                     | -                               | -                                 | XYYZ_Laser.yaml   |
+| XYZ  | XYYZ_CC.yaml          | -                               | -                                 | -                 |
+| XYZ  | -                     | XYZ_Huanyang_0-10V.yaml          | XYZ_Huanyang_RS-485.yaml          | -                 |
+| XYZ  | -                     | XYZ_HuanyangP2_0-10V.yaml        | XYZ_HuanyangP2_RS-485.yaml        |                   |
+| XYZ  | -                     | XYZ_YL620-A_0-10V.yaml           | XYZ_YL620-A_RS-485.yaml           | -                 |
+| XYZ  | -                     | XYZ_H100_0-10V.yaml              | XYZ_H100_RS-485.yaml              | -                 |
+| XYZ  | -                     | XYZ_NowForever_0-10V.yaml        | XYZ_NowForever_RS-485.yaml        | -                 |
+| XYZ  | -                     | XYZ_SiemensV20_0-10V.yaml        | XYZ_SiemensV20_RS-485.yaml        | -                 |
+| XYZ  | -                     | -                               | -                                 | XYYZ_Laser.yaml   |
+
+
+
+# Modificando el archivo de configuración
+
+
+En la mayoría de los casos usted deberá modificar algunas líneas del archivo que acaba de descargar, como se detallará a continuación. Antes de modificar este archivo **tenga en cuenta lo siguiente**:
+
+✅ Si quiere agregar o quitar secciones del archivo pónganse en contacto con nuestro Soporte, abra una discusión en la comunidad de Discord, o investigue por su cuenta en la Wiki de FluidNC. 
+
+✅ Al editar el archivo, respete las sangrías. El formato `.yaml` utiliza sangrías con caracteres de espacio para crear una estructura de varios niveles.  
+
+✅ Las líneas que comienzan con `#` son comentarios. Se utilizan como notas para usted o para indicarle al firmware que ignore la línea. Cada comentario debe estar en su propia línea y se crean iniciando la línea con `#`. No se admiten comentarios después de un par clave-valor.
+
+✅ Las claves no admitidas se ignorarán y se imprimirá un error al iniciar FluidNC como `[MSG:ERR: Ignored key]`. Si ve esto en lo que cree que es una clave válida, probablemente tenga un problema de sangría.
+
+✅ Agregue un espacio en blanco después de los dos puntos en la clave, como `steps_per_mm: 80`. No debe haber espacios en blanco después de los dos puntos para los parámetros de valor.
+
+✅ No elimine la línea en blanco al final del archivo.  
+
+✅ La longitud del nombre del archivo , incluido ".yaml", no debe superar los 30 caracteres.  
+
+✅ FluidNC tiene un repositorio oficial con una gran cantidad de archivos de configuración para diferentes aplicaciones específicas que le pueden servir como guía para implementar algunas modificaciones a su archivo.  
+
+⚙️ Secciones Clave del Archivo de Configuración
+
+## Stepping  
+
+Esta sección determina la manera en que se controlan los motores paso a paso.  
+
+``` 
+Stepping:
+  engine: I2S_STREAM
+  idle_ms: 250
+  pulse_us: 4
+  dir_delay_us: 1
+  disable_delay_us: 0
+```
+**⚠️No haga modificaciones en esta sección**
+
+## Axes  
+
+En esta sección se definen los parámetros de funcionamiento de cada uno de los 4 controladores de motores paso a paso. Para el ejemplo se muestra la configuración de uno solo de los motores (el motor del eje X). 
+
+```
+axes:
+  shared_stepper_disable_pin: NO_PIN
+  x:
+    steps_per_mm: 80.000
+    max_rate_mm_per_min: 3000.000
+    acceleration_mm_per_sec2: 100.000
+    max_travel_mm: 830.000
+    soft_limits: false
+    
+    homing:
+      cycle: 2
+      positive_direction: false
+      mpos_mm: 0
+      feed_mm_per_min: 100.000
+      seek_mm_per_min: 1000.000
+      settle_ms: 500
+      seek_scaler: 1.100
+      feed_scaler: 1.100
+
+    motor0:
+      limit_neg_pin: NO_PIN
+      limit_pos_pin: NO_PIN
+      limit_all_pin: gpio.32:low
+      hard_limits: true
+      pulloff_mm: 3.000
+      tmc_5160:     
+        cs_pin: gpio.16
+        spi_index: 1   
+        r_sense_ohms: 0.1
+        run_amps: 2.3
+        hold_amps: 0.5
+        microsteps: 16
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: StealthChop
+        homing_mode: StealthChop
+        use_enable: false
+        step_pin: I2SO.9
+        direction_pin: I2SO.10
+        disable_pin: NO_PIN
+```
+
+Analicemos cada parte de este fragmento de código.
+
+### _Cinemática de movimiento_
+
+En esta sección se configura la naturaleza de los movimientos lineales que tendrán lugar en la dirección `X`, gracias a la rotación del Motor 1, etiquetado como `X` para esta aplicación. 
+```
+x:
+    steps_per_mm: 80.000
+    max_rate_mm_per_min: 3000.000
+    acceleration_mm_per_sec2: 100.000
+    max_travel_mm: 830.000
+    soft_limits: false
+```
+* `steps_per_mm:` indica la cantidad de micropasos que debe girar el motor para completar un movimiento lineal de 1 mm. Primero debe saber cuántos micropasos tiene una vuelta completa de su motor. La mayoría de los motores paso a paso tienen 200 pasos por cada revolución completa (un paso cada 1,8°) pero los controladores de su MillingStation pueden dividir esos pasos en 8, 16 o 32 micropasos, como veremos más adelante.
+
+Un valor correcto para `steps_per_mm:` dependerá de las características de la transmisión de su máquina. 
+
+1. <u>**Caso de transmisión por correa:**</u>  
+Supongamos que su motor usa una polea GT2 de 20 dientes y el controlador se configuró con una resolución `microsteps: 16` (como veremos más adelante) Entonces: 
+
+      **Micropasos totales por revolución:** `200×16 = 3200 micropasos`  
+      **Circunferencia de la polea:** `20 dientes × 2 mm = 40 mm`  
+      **Pasos por mm:** `3200/40 = 80 pasos/mm`
+
+      Entonces debe establecer `steps_per_mm: 80.000` como primera aproximación. En las transmisiones por correa suele ser necesario hacer una recalibración de este valor luego de las primeras pruebas.
+
+
+1. <u>**Caso de transmisión por tornillo:**</u>  
+Supongamos que usa un tornillo de paso `4 mm/rev` y el controlador se configuró con una resolución `microsteps: 16` (como veremos más adelante) Entonces: 
+
+      **Micropasos totales por revolución:** `200×16 = 3200 micropasos`  
+      **Recorrido lineal por revolución:** `4 mm`  
+      **Pasos por mm:** `3200/4 = 800 pasos/mm`
+
+      Entonces debe establecer `steps_per_mm: 800.000` como primera aproximación. En las transmisiones por tornillo no suele ser necesario una recalibración debido a su alta rigidez. Sin embargo en algunos casos de máquinas grandes y de gran precisción suele ser necesario tener en consideración el juego libre o backlash.  
+
+1. <u>**Caso de transmisión por cremallera:**</u>  
+Supongamos que usa una cremallera de módulo `m=1.25` con 20 dientes y el controlador se configuró con una resolución `microsteps: 16` (como veremos más adelante) Entonces: 
+
+      **Micropasos totales por revolución:** `200 × 16 = 3200 micropasos`  
+      **Circunferencia primitiva del piñon:** `π×m×N = π×1.25×20 = 25π ≈ 78.54 mm`   
+      **Pasos por mm:** `3200/78.54 ≈ 40.74 pasos/mm`
+
+      Entonces debe establecer `steps_per_mm: 40.740` como primera aproximación. En las transmisiones por cremallera rectificadas no suele ser necesario una recalibración debido a su alta rigidez. Sin embargo en algunos casos de máquinas grandes y de gran precisción suele ser necesario tener en consideración el juego libre o backlash.  
+
+Continuemos con los parámetros siguientes:    
+
+* `max_rate_mm_per_min:` máxima velocidad de movimiento en `mm/min`. Aunque el código de fabricación ordene a FluidNC mover el cabezal a velocidades superiores, el límite será `max_rate_mm_per_min:`. Establezca esta velocidad inicialmente en
+ `max_rate_mm_per_min: 500` aproximadamente, hasta que esté seguro de que todo marcha bien con su máquina. Luego establezca un valor máximo seguro para su aplicación.  
+
+* `acceleration_mm_per_sec2:`  máxima aceleración de movimiento en `mm/seg¨2`. Aunque el código de fabricación ordene a FluidNC mover el cabezal a aceleraciones superiores, el límite será `acceleration_mm_per_sec2:`. Establezca esta aceleración inicialmente en `acceleration_mm_per_sec2: 100` aproximadamente, hasta que esté seguro de que todo marcha bien con su máquina. Luego establezca un valor máximo seguro para su aplicación.
+
+* `max_travel_mm:` es el máximo recorrido en esta dirección que puede recorrer el cabezal sin impactar en el extremo positivo. Es útil si habilita los limites virtuales: lea el siguiente ítem.
+
+* `soft_limits:` si se configura `soft_limits: true` se habilitan los finales de carrera virtuales. Esto significa que la máquina ignorará cualquier orden que la haga moverse más allá del limite fisico en esta dirección, evitando colisiones no deseadas con los finales de carrera físicos. Si se configura `soft_limits: false` se desactiva esta función y su máquina podrá colisionar con los finales de carrera físicos de su máquina.  
+
+**⚠️ Los límites de carrera virtuales solo funcionarán adecuadamente si se realizó un Homing previamente.**
+
+### 🏠 _Homing_
+
+El el ámbito del CNC "homing" es proceso mediante el cual la máquina establece una posición de referencia conocida en cada eje (generalmente X, Y y Z). Esto se logra moviendo cada eje hasta que activa interruptores de límite que indican el "punto cero" en cada dirección. El punto donde se encuentran los ceros en cada dirección se lo suele llamar _cero máquina_, _orígen de máquina_, etc. El homing es opcional porque la mayoría de los flujos de trabajo de CNC dependen únicamente del sistema de coordenadas de trabajo, cuyo origen es relativo al material a mecanizar o grabar, comunmente llamado _cero pieza_.
+
+ Sin embargo, al realizar este procedimiento se logran varios objetivos:
+
+* **Calibración:** Permite que el sistema conozca la posición exacta de cada eje, asegurando que las coordenadas sean precisas.  
+* **Repetibilidad:** Al establecer un origen común, se garantiza que cada operación comience desde la misma posición, lo que mejora la consistencia en las producciónes en serie, principalmente luego de que apagamos y encendemos la máquina.  
+* **Seguridad:** Ayuda a evitar movimientos inesperados o colisiones, ya que el sistema tiene claro dónde se encuentra cada componente de la máquina.  
+* **Recuperación de errores:** En caso de apagones o errores, el homing permite recalibrar la máquina para continuar con las operaciones de manera correcta.
+
+En esta sección del archivo de configuración se configurar algunos parametros para la ejecución del homing: 
+```
+homing:
+      cycle: 2
+      positive_direction: false
+      mpos_mm: 0
+      seek_mm_per_min: 1000.000
+      seek_scaler: 1.100
+      feed_mm_per_min: 100.000      
+      feed_scaler: 1.100
+      settle_ms: 500
+```
+* `cycle:` asigne el mismo valor de `cycle` a varios ejes diferentes para llevarlos al origen en el mismo ciclo. Muchos usuarios llevan primero el eje Z al origen (ciclo: 1) y luego llevan el eje `X` e `Y` al origen al mismo tiempo (ciclo: 2), para hacer el procedimiento más rápido.
+* `positive_direction:` controla la dirección en la que se mueve el cabezal al ejecutar el homing. Si `positive_direction: true`  el homing se hará en la dirección positiva y si `positive_direction: false` el homing se hará en la dirección negativa.
+* `mpos_mm:` establece la posición de la máquina después de hacer el homing y retraerse, en milímetros. Si desea que la posición de la máquina sea cero en el interruptor de límite, establezca este valor en cero.
+* `seek_mm_per_min:` Velocidad a la que se mueve el cabezal para presionar el interruptor de fional de carrera por primera vez para obtener una posición aproximada.  
+* `seek_scaler:` multiplicado por `max_travel_mm` es igual a la distancia máxima que se moverá el cabezal de retorno antes de que la operación de búsqueda sedetenga si no ha alcanzado el interruptor de límite. Este multiplicador permite que el cabezal se mueva más allá de `max_travel_mm` para tener en cuenta la distancia adicional que el eje recorre al salir del interruptor de final de carrera (mpos_mm).
+* `feed_mm_per_min:` velocidad de movimiento para el segundo contacto con el interruptor de final de carrera, para obtener la posición del origen de coordenadas de la máquina más preciso. Generalmente, se trata de una velocidad lenta porque el cabezal estará cerca del interruptor de final de carrera y una velocidad más lenta suele generar una posición más precisa.
+* `feed_scaler:` multiplicado por `pulloff_mm` (explicado más adelante) se usa para calcular la distancia máxima que recorrerá el cabezal una vez que haya recorrido la distancia `pulloff_mm`, luego de haber presionado por primera vez el interruptor. Es útil cuando hay cierta variabilidad entre interruptores de baja calidad. Además, si por algún motivo el interruptor de final de carrera falla, el cabezal dejará de buscar una vez recorrida `feed_scaler` veces la distancia `pulloff_mm`.
+* `settle_ms:` pequeña pausa en milisegundos que el cabezal se detendrá entre cada ciclo, para para permitir que la máquina se estabilice desde el ciclo anterior.
+
+### _Motor_
+
+Las configuraciones anteriores de Cinemática de movimiento y Homing configuran las propiedades para todos los motores de una misma dirección, en este caso la dirección `X`. A continuación se detalla la configuración individual del motor. Esto es importante cuando tenemos dos motores en cada dirección, como suele ser el caso del eje `Y`. Entonces hay que proceder a configurar la dinámica de operación de cada motor. 
+
+A continuación se explicarán unicamente los parámetros factibles de ser modificados. Si quiere comprender en profundidad cada uno de los parámetros puede dirijase a la Wiki de FluidNC. 
+
+**⚠️No modifique los parámetros que no se explican, al menos que sea un experto. Podría afectar negativamente al normal funcionamiento de MillingStation.**
+
+Analicemos la configuración:
+
+
+```
+motor0:
+      limit_neg_pin: NO_PIN
+      limit_pos_pin: NO_PIN
+      limit_all_pin: gpio.32:low
+      hard_limits: true
+      pulloff_mm: 3.000
+      tmc_5160:     
+        cs_pin: gpio.16
+        spi_index: 1   
+        r_sense_ohms: 0.1
+        run_amps: 2.3
+        hold_amps: 0.5
+        microsteps: 16
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: StealthChop
+        homing_mode: StealthChop
+        use_enable: false
+        step_pin: I2SO.9
+        direction_pin: I2SO.10
+        disable_pin: NO_PIN
+```
+
+* `motor0:` indica que procederemos a la configuración de del motor `0`. Si el eje tiene dos motores, habrá otra configuración para el segundo motor llamada `motor1:` con los mismos parámeros que este. En este caso al tratarse del eje `X`, sólo se configura un único motor.  
+* `hard_limits:` configure esta opción como `hard_limits: true` si desea que los interruptores de final de carrera físicos esten operativos. Los interruptores de final de carrera detienen inmedatamente todos los movimientos de la máquina cuando son presionados. Si su máquina no cuenta con interruptores de final de carrera o siplemente desea que se ignoren, configure  `hard_limits: false`.
+* `pulloff_mm:` define la distancia que el cabezal debe retroceder después de activar un interruptor de límite. Es decir, una vez que el switch se toca, el motor se "aleja" esa cantidad de milímetros para desactivar el interruptor y poder continuar con la rutina de homing.
+
+🎛️ Parámetros Generales del TMC5160:
+
+* `tmc_5160:`indica que se van a establecer los parámetros de funcionamiento del controlador TMC5160.
+* `cs_pin:` fefine el pin GPIO de ESP32 para la comunicación SPI con el TMC5160.
+* `spi_index:` los 4 controladores de MillingStation están conectados en cadena. Para eso es necesario asignarle a cada uno un índice. Considere la siguiente tabla para asignar un índice a cada motor. 
+
+| Configuración | Motor 1 (X) | Motor 2 (Y) | Motor 3 (Y) | Motor 4 (Z) |
+|:-------------:|:-----------:|:-----------:|:-----------:|:-----------:|
+| XYYZ          | Indice: 1   | Indice: 2   | Indice: 3   | Indice: 4   |
+| XYZ           | Indice: 1   | Indice: 2   | Indice: 3   | Apagado     |
+
+* `r_sense_ohms:` Este es el valor de la resistencia de detección de corriente que se utiliza con el controlador Trinamic. Es necesario para configurar la corriente.
+
+🔋 Configuración de Corriente del Motor:
+* `run_amps:` establece la corriente RMS de fase para el motor `X` en Amperios. Seleccione este valor en función de las necesidades del motor `X` de su máquina.
+
+* `hold_amps:` establece la corriente en de fase en Amperios cuando el motor no está generando pasos. Esto reduce el consumo de energía y el calentamiento del motor.
+
+🧮 Microstepping:
+
+* `microsteps:` Configura los micropasos por cada paso completo, proporcionando mayor suavidad en el movimiento. Elija entre 8, 16 o 32 micropasos. Una mayor cantidad de micropasos, generará un menor torque de retención, pero un funcionamiento más silencioso. Utilice 16 para obtener un equilibrio. 
+
+🚦 StallGuard:
+
+* `stallguard:` StallGuard es una tecnología desarrollada por Trinamic que permite la detección de atascos o bloqueos del motor paso a paso sin necesidad de sensores externos. Es particularmente útil en aplicaciones donde no se pueden usar finales de carrera físicos o donde se desea implementar un "homing" sin sensores. Un valor más alto hace que el sistema StallGuard sea menos sensible y requiere más par para
+indicar un bloqueo. Si usted es un experto y desea experimentar con esta función, consulte la hoja de datos de los controladores Trinamic5160 para obtener más detalles. De lo contrario, deje el valor en  `stallguard: 0`
+* `stallguard_debug:` permite monitorear en tiempo real algunos parámetros relacionados con la detección de atascos del motor. Si usted es un experto y desea experimentar con esta función, consulte la hoja de datos de los controladores Trinamic5160 para obtener más detalles. Configure `stallguard_debug: 0` si no va a utilizar esta función avanzada.  
+
+⛔ TOFF y Modos de Operación:
+
+* `toff_disable:`el toff en 0 indica que el chopper no está desactivado. Es decir, el chopper sigue operando y las salidas no estarán en alta impedancia.
+* `toff_stealthchop:`establece el tiempo de apagado del chopper (TOFF) cuando se usa el modo StealthChop. 
+* `toff_coolstep:` define el TOFF para el modo CoolStep.
+
+🚦 Modos de Operación:
+
+* `run_mode:` el modo `StealthChop` utiliza el control de corriente basado en PWM, proporcionando un funcionamiento extremadamente silencioso. Es ideal para aplicaciones donde el ruido es un problema, como en impresoras 3D o dispositivos de escritorio. El modo `SpreadCycle` utiliza un control de corriente chopper con modulación híbrida que ofrece un rendimiento superior en dinámica y torque. Aunque es más ruidoso que StealthChop, proporciona una mejor capacidad de manejo de altas velocidades y una mayor respuesta dinámica.
+* `homing_mode:` define el modo de funcionamiento que utilizará el controlador durante el homing. `StealthChop` proporciona un homing silencioso y necesita sensores físicos. Para explorar el modo `SpreadCycle` con `StallGuard`necesita hacer algunas modificaciones internas en su MillingStation. Considere esta opción sólo si es un experto. El homing sin sensores es muy dificil de configurar y no tienen la precisión de los interruptores de final de carrera físicos. Pongase en contacto con Soporte para explorar esta opción.    
+* `use_enable:` esto activa la utilización de la función de habilitación suave del chip. La habilitación se envía al chip a través de SPI.
+* `step_pin:` define el pin para el envío de STEP para controlar el movimiento del motor.
+* `direction_pin:` configura el pin para la señal de dirección (DIR) del motor.
+* `disable_pin:` indica si hay o no un pin asignado para deshabilitar el motor.
+
+### _Interfaz I2S_
+Define una sección I2S para el microcontrolador ESP32
+```
+i2so:
+  bck_pin: gpio.22
+  data_pin: gpio.21
+  ws_pin: gpio.17
+```
+
+**⚠️No haga modificaciones en esta sección**    
+
+### _Interfaz SPI_
+Define una sección SPI para el microcontrolador ESP32
+
+```
+spi:
+  miso_pin: gpio.19
+  mosi_pin: gpio.23
+  sck_pin: gpio.18
+  ```
+**⚠️No haga modificaciones en esta sección**    
+
+### _Interfaz UART 1_
+Define una sección UART para el microcontrolador ESP32 y su frecuencia de reportes.
+
+ ```
+uart1:
+  txd_pin: gpio.14
+  rxd_pin: gpio.27
+  rts_pin: NO_PIN
+  baud: 9600
+  mode: 8N1 
+
+uart_channel1:
+  report_interval_ms: 75
+  uart_num: 1
+  ```
+
+  **⚠️No haga modificaciones en esta sección**   
+
+### _Interfaz UART 2_
+Define otra sección UART para el microcontrolador ESP32
+```
+uart2:
+ txd_pin: gpio.13
+ rxd_pin: gpio.4
+ baud: 9600
+ mode: 8N1
+ ```
+ **⚠️No haga modificaciones en esta sección**  
+
+### _Definición de variadores de frecuencia_
+
+En este ejemplo se define un variador de frecuancia de la firma Huanyang, para ser controlado mediante RS485. Recuerde que además de estos parámetros usted deberá configurar otros parámetros en su variador de frecuencia. Visite esta sección para más información sobre este y otros VFD. 
+
+```
+ Huanyang:
+ uart_num: 2
+ modbus_id: 1
+ tool_num: 0
+ speed_map: 0=0% 0=25% 6000=25% 24000=100%
+ off_on_alarm: true
+ spinup_ms: 8000
+ spindown_ms: 0
+ ```
+
+ `speed_map:` especifica el mapeo de velocidades que desea para su husillo.  
+ 
+ `off_on_alarm:`  Si se configura como verdadero, el husillo se apagará cuando se active una alarma. Si está utilizando una puerta de seguridad, es posible que desee habilitar esta opción porque la función Parking no funciona en el modo de alarma.
+
+### _Tarjeta Micro SD_
+
+Considere usar memorias SD de 8, 16 o 32 GB. Memorias mas grandes no se pueden formatear en FAT32, solo en exFAT, lo cual las hace menos compatibles con MillingStation.
+
+```
+ sdcard:
+  card_detect_pin: NO_PIN
+  cs_pin: gpio.5
+  frequency_hz: 400000
+```
+
+
+**⚠️No haga modificaciones en esta sección**
+
+### _Control_
+
+Asigna los GPIO de ESP32 a los diferentes interruptores del panel de control frontal. 
+
+```
+control:
+  safety_door_pin: NO_PIN
+  reset_pin: gpio.34:low
+  feed_hold_pin: gpio.36:low
+  cycle_start_pin: gpio.39:low
+  macro0_pin: gpio.25:low
+ ```
+
+`safety_door_pin:` asigna un pin de ESP32 a una de las 4 entradas de MillingStation. 
+
+### _Sondas_
+Asigna los GPIO de ESP32 a las entradas de MillingStation
+
+```
+probe:
+  pin: gpio.35:low
+  check_mode_start: true
+```
+
+`pin:` asigna la función de sondas un GPIO de ESP32.  
+`check_mode_start:` esto forzará una verificación de la sonda antes de iniciarla
+
+### _Macros_
+
+Define funciones especiales para el interruptor frontal ★. Además, define otras acciones a ejecutarse luego del Homing, Reset y Unlock.
+
+```
+macros:
+  startup_line0:
+  startup_line1:
+  macro0: $H
+  macro1: $SD/Run=drill.nc
+  macro2:
+  macro3:
+  after_homing: g0 x1 y1
+  after_reset: g20
+  after_unlock: g91
+```
+
+`macro0:` define la función asociada al interruptor frontal ★. En este caso se definió que al presionar el interruptor, se iniciará un ciclo homing ($H). Asigne la función que desee a este interruptor, según su aplicación. Lea esta sección de la Wiki de FluidNC antes de proceder. 
+
+### _Start_
+
+Esta sección controla acciones opcionales que suceden al inicio.
+
+```
+start:
+  must_home: false
+  deactivate_parking: false
+  check_limits: false
+```
+
+`must_home:` controla si se le solicita que vuelva a la posición inicial al iniciar o no. Recibirá una alarma de retorno a la posición inicial al iniciar si este valor es verdadero. Esto evita el movimiento hasta que vuelva a la posición inicial o hasta que borre la alarma.  
+`deactivate_parking:` desactiva la función Parking  
+`check_limits:` si es verdadero, informará si hay interruptores de límite activos al inicio si hard_limitses verdadero para el eje.
+
+### _Parking_
+
+El Parking es una función asociada con la puerta de seguridad o el comando en tiempo real SafetyDoor (0x84). Si utiliza el estacionamiento, la máquina se moverá a una ubicación segura en un eje especificado. Normalmente se utiliza con el eje Z. A continuación se muestra la secuencia:
+
+* El movimiento del cabezal se desacelera hasta detenerse
+* Realiza una extracción inicial
+* Se apaga el husillo
+* Espera a que el husillo se detenga
+* Luego se mueve a la coordenada especificada  
+
+
+```
+parking:
+  enable: true
+  axis: Z
+  pullout_distance_mm: 5.000
+  pullout_rate_mm_per_min: 250.000
+  target_mpos_mm: -5.000
+  rate_mm_per_min: 800.000
+```
+
+`enable:`Habilita la función Parking  
+`axis:` ¿Qué eje se moverá durante la secuencia de Parking?  
+`pullout_distance_mm:` la distancia del movimiento de extracción. Esto es relativo a la ubicación antes de que comenzara la secuencia  
+`pullout_rate_mm_per_min:` velocidad del movimiento de retirada inicial  
+`target_mpos_mm:` Objetivo del movimiento de estacionamiento final. Se encuentra en el espacio de la máquina y no se ve afectado por ninguna compensación actual    
+`rate_mm_per_min:`La velocidad del movimiento hasta la posición final del estacionamiento.
+
+### _Display OLED_
+
+Define una sección I2C para el control de la pantalla OLED frontal. 
+
+```
+i2c0:
+  sda_pin: gpio.2
+  scl_pin: gpio.15
+
+oled:
+  i2c_num: 0
+  i2c_address: 60
+  width: 128
+  height: 64
+  radio_delay_ms: 0
+  flip: false
+  mirror: false
+```
+
+**⚠️No haga modificaciones en esta sección**
+
+
+### _Salida de estados_
+
+Define los pines de salida y el intervalo de reporte de los estados de funcionamiento de FluidNC. Esto se usa principalmente para el control dinamico del anillo LED de su MillingStation.
+
+```
+status_outputs:
+  report_interval_ms: 500
+  idle_pin: I2SO.18
+  run_pin: I2SO.19
+  hold_pin: I2SO.20
+  alarm_pin: I2SO.17
+```
+
+**⚠️No haga modificaciones en esta sección**
+
+### _Control analógico de variadores de frecuencia_
+
+Esta sección especifica control analógico de la velocidad de giro para variadores de frecuencia, como así también sentido de giro FOR y REV. y otras características de activación y desactivación. 
+
+```
+10V:
+ forward_pin: NO_PIN
+ reverse_pin: NO_PIN 
+ pwm_hz: 5000
+ output_pin: gpio.12
+ enable_pin: NO_PIN
+ direction_pin: NO_PIN
+ disable_with_s0: false
+ s0_with_disable: true
+ spinup_ms: 2000
+ spindown_ms: 2000
+ tool_num: 0
+ speed_map: 0=0.000% 0=25% 6000=25% 12000=49.458% 23000=94.521% 24000=100.000%
+ off_on_alarm: true
+```
+
+`forward_pin:` establece el pin de ESP32 que controla la activación del husillo en sentido horario. Este es el sentido de giro normal para la mayoría de las operaciones de corte, donde la herramienta corta al avanzar.   
+`reverse_pin:` establece el pin de ESP32 que controla la activación del husillo en sentido antihorario. Esta característica se con poca frecuencia para algunas operaciones de fresado. 
+`pwm_hz:` define la frecuencia de la señal PWM  
+`output_pin:` define el pin de salida de la señal PWM  
+`enable_pin:` se puede usar como pin de habilitación  
+`direction_pin:`  
+`disable_with_s0:` de forma predeterminada, la desactivación del husillo está controlada por M5. Si también desea que se desactive cuando la velocidad se establece en 0 (S0), configure esta opción como `disable_with_s0: true`.  
+`s0_with_disable:` de forma predeterminada, la señal de velocidad se controla mediante el valor de velocidad. Permanecerá activa incluso en el modo M5. Si desea que pase al valor S0 con M5, configure esta opción como `s0_with_disable: true`.  
+`spinup_ms:` establece el tiempo que la máquina va a esperar para que el husillo alcance la velocidad configurada antes de seguir con el próximo comando GCode. 
+`spindown_ms:` define cuánto tiempo va a esperar la máquina para asegurarse de que el husillo haya reducido su velocidad hasta detenerse completamente o alcanzar la nueva velocidad establecida cuando el comando de RPM disminuye.  
+`speed_map:` relaciona las RPM deseadas con el porcentaje de la señal de salida. Le permite establecer puntos específicos para ajustar la curva de respuesta del husillo. Es muy útil cuando el husillo o el VFD no tienen una respuesta perfectamente lineal al control de velocidad. Puede evitar que el husillo funcione a velocidades muy bajas o muy altas, ajustando la respuesta de la señal, especialmente útil cuando el VFD o el controlador del husillo tienen rangos de operación específicos. 
+`off_on_alarm:` define si el husillo se debe apagar automáticamente cuando la máquina entra en un estado de alarma.  
+
+### _Control analógico de variadores de frecuencia_
+
+Esta sección maneja el control de accesorios externos como aspiradoras de polovo, lubricantes, refrigerantes, o lo que usted decida conectar al conector de salida. Son controlados por M7 , M8 y M9 . Tradicionalmente se los llama niebla e inundación, pero muchas personas los usan para otras cosas, como extracción de polvo, etc. M9 apaga ambos.
+
+```
+coolant:
+  flood_pin: I2SO.6
+  mist_pin: I2SO.16
+  delay_ms: 0
+```
+
+**⚠️No haga modificaciones en esta sección**
+
+### _Salida digital_
+
+Esta salida encarga de generar una señal digital que sirve para el autoapagado de su MillingStation 5 segundos después de activarse. Esto puede ser útil si quiere asegurarse que la máquina se apague luego de un largo mecanizado. 
+El autoapagado ocurrirá unicamente si FluidNC lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de M30) para que su máquina se apague automaticamente luego de finalizar un mecanizado.     
+
+```
+user_outputs:
+  digital0_pin: I2SO.23 
+```
+
+  **⚠️No haga modificaciones en esta sección**
