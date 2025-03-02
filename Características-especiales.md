@@ -1,6 +1,3 @@
-# Características especiales ✨
-
-
 <div align="center">
     <img src="https://github.com/user-attachments/assets/0dc6bcfa-4a8d-451c-b998-eaf9e2040ae8" alt="Descripción" width="500">
 </div>
