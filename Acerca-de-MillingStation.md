@@ -27,7 +27,7 @@ Gracias a la implementación del firmware FluidNC, ofrece un control preciso de 
 🔸 **Montaje:** Horizontal o vertical  
 
 
-🔹 **Accesorios incluidos:** 
+## **Accesorios incluidos:** 
 
     ✅ Conectores  
     ✅ Cable de alimentación  
