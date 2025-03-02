@@ -18,7 +18,7 @@
   - [Interfaz flexible para periféricos](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#interfaz-flexible-para-perif%C3%A9ricos)
 - [WiFi](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos#configuraci%C3%B3n-de-wifi)
 - [Archivo de configuración](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos#archivo-de-configuraci%C3%B3n)
-- [Cableado](https://github.com/Meina88/MillingStation/wiki/Cableado)
+- [Conexión](https://github.com/Meina88/MillingStation/wiki/Cableado)
   - [Conexión de motores paso a paso](https://github.com/Meina88/MillingStation/wiki/Cableado#conexi%C3%B3n-de-motores-paso-a-paso)
  - []()
  - []()
