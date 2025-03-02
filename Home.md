@@ -1,9 +1,9 @@
-<div align="center">
-      <img src="https://github.com/user-attachments/assets/003d11c9-bb54-401f-930f-665f13ce3ef6" alt="Proyecto sin título (4)" width="150%">
-</div>
-
 # 🌐 MillingStation
 ¡Bienvenido a la wiki de MillingStation! Aquí encontrarás toda la información necesaria para comprender, contribuir y aprovechar al máximo este proyecto.
+
+<div align="center">
+      <img src="https://github.com/user-attachments/assets/577ad5f4-a14e-4b30-9a50-d2c60085e563" alt="Proyecto sin título (4)" width="150%">
+</div>
 
 ---
 
