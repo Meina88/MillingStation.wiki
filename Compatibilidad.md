@@ -1,22 +1,19 @@
-# Compatibilidad 🤝
-
 MillingStation ha sido diseñado para ofrecer una alta compatibilidad con una amplia gama de sistemas CNC, periféricos y entornos de fabricación digital, lo que permite su integración sencilla en diferentes configuraciones y aplicaciones.
 
-<div align="center">
-    <img src="https://github.com/user-attachments/assets/59afb9c3-6ed4-4e61-a0ba-ce1e8ee30f6c" alt="Descripción" width="600">
-</div>
+<img src="https://github.com/user-attachments/assets/59afb9c3-6ed4-4e61-a0ba-ce1e8ee30f6c" alt="Descripción" width="600">
 
+***
 ## Compatibilidad con múltiples tipos de máquinas CNC 🛠️
 MillingStation se adapta a diferentes configuraciones de routers CNC, incluyendo máquinas de tres ejes con disposición XYZ o XYYZ, y motores paso a paso bipolares. La corriente RMS de los controladores TrinamicTMC5160 es de 3.1A, y la corriente pico de 4.4A. lo que permite su uso en aplicaciones de carpintería, grabado láser, corte de plásticos, textil, metales, etc.
 
 ## Compatibilidad con múltiples tipos de cabezales ⚙️
 
-MillingStation permite el control de variadores de frecuencia mediante PWM 0-5V, DAC 0-10V o mediante estándares de comunicación RS485. Además, permite el control de cabezales láser para corte y grabado de alta resolución, mediante el uso de PWM. 
+MillingStation permite el control de variadores de frecuencia mediante PWM 0-5V, DAC 0-10V o mediante estándares de comunicación Modbus RS485. Además, permite el control de cabezales láser para corte y grabado de alta resolución, mediante modulación de ancho de pulso, PWM. 
 
 ## Motores Paso a Paso 🔄
   * **Cantidad de motores PAP:** MillingStation es capaz de controlar hasta 4 motores PAP de manera independiente. La configuración más común es utilizar un motor para el eje X, dos motores para el eje Y, y un motor para el eje Z. Eso se suele denominar configuración XYYZ, o XYAZ. Si tu máquina solo tiene 3 motores, es decir una configuración XYZ, MillingStation también es compatible. Solo tienes que apagar el cuarto controlador con el interruptor situado en la parte trasera del gabinete, y modificar el archivo de configuración. Revise la sección Archivo de configuración para saber cómo hacerlo.   
   * **Voltaje de los motores PAP:** MillingStation está diseñada para controlar de forma eficiente motores de 24V.  
-  * **Corriente de fase:** la estación de fresado MillingStation está equipada con controladores de motores paso a paso basados en ADI Trinamic 5160. Estos controladores son capaces de suministrar hasta 3.1A por motor de forma continua sin ningún tipo de riesgo, soportando picos de hasta 4.1A. En general un motor calificado para 4A, funcionará de forma muy eficiente y con un buen torque a 2A, ahorrando mucha energía. Recuerde que los procesos de mecanizado pueden durar mucho tiempo y es importante pensar en la eficiencia energética de tu máquina. 
+  * **Corriente de fase:** la estación de fresado MillingStation está equipada con controladores de motores paso a paso basados en ADI Trinamic 5160. Estos controladores son capaces de suministrar hasta 3.1A por motor de forma continua sin ningún tipo de riesgo, soportando picos de hasta 4.1A. En general un motor calificado para 4A, funcionará de forma muy eficiente y con un buen torque a 2A, ahorrando mucha energía. Recuerde que los procesos de mecanizado pueden durar mucho tiempo y es importante pensar en la eficiencia energética de sumáquina. 
   * **Estándar Nema:** NEMA define las dimensiones de la carcasa del motor, específicamente el tamaño y las ubicaciones de los orificios de montaje. No indica características eléctricas (como voltaje, corriente o torque), sino únicamente el tamaño físico y la compatibilidad mecánica. Por lo tanto, solo asegúrese de que sus motores cumplan con los ítems anteriores. 
 
 
@@ -24,7 +21,8 @@ MillingStation permite el control de variadores de frecuencia mediante PWM 0-5V,
 Es totalmente compatible con cualquier programa que genere archivos G-code. Sólo asegúrese de utilizar un post procesador basado en GRBL. 
 
 ## Operación inalámbrica 📶
-MillingStation le permite operar su máquina directamente desde su dispositivo móvil mediante una conexión Wifi. No necesita tener acceso internet para operar sus máquinas, solo deberá configurar un Access Point por única vez. Esto le permite mantener alejados sus valiosos dispositivos electrónicos del polvo de mecanizado. MillingStation aloja el código de fabricación en una memoria microSD y lee el código desde ahí, por lo que, si se pierde la conectividad durante el mecanizado, seguirá operando normalmente hasta finalizar el mecanizado. Siempre podrá pausar, reanudar y abortar el mecanizado desde el panel de control frontal de su MillingStation. Si desea utilizar remitentes de código G que requieren conexión por USB también podrá hacerlo, utilizando un cable USB tipo C con capacidad de transferencia de datos.
+MillingStation le permite operar su máquina directamente desde su dispositivo móvil mediante una conexión Wifi. No necesita tener acceso internet para operar sus máquinas, solo deberá configurar un Access Point por única vez. Esto le permite mantener alejados sus valiosos dispositivos electrónicos del polvo de mecanizado.  
+MillingStation aloja el código de fabricación en una memoria microSD y lee el código desde ahí, por lo que, si se pierde la conectividad durante el mecanizado, seguirá operando normalmente hasta finalizar el mecanizado. Siempre podrá pausar, reanudar y abortar el mecanizado desde el panel de control frontal de su MillingStation. Si desea utilizar remitentes de código G que requieren conexión por USB también podrá hacerlo, utilizando un cable USB tipo C con capacidad de transferencia de datos.
 
 ## Alimentación flexible y segura 🔌
 MillingStation funciona con una alimentación estándar de 220V AC o 110V AC, proporcionando compatibilidad con una amplia gama de componentes industriales.
