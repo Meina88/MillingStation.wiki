@@ -1,15 +1,11 @@
-<div align="center">
-    <img src="https://github.com/user-attachments/assets/0dc6bcfa-4a8d-451c-b998-eaf9e2040ae8" alt="Descripción" width="500">
-</div>
+MillingStation fue diseñada para su operación con el firmware _FluidNC_. _FluidNC_es un firmware CNC de código abierto, diseñado específicamente para el microcontrolador ESP32 que equipa a MillingStation. Este firmware es la evolución de Grbl_ESP32, incorporando mejoras significativas en rendimiento y flexibilidad. Ofrece una interfaz intuitiva y la capacidad de operar una amplia variedad de máquinas CNC. 
 
-## Compatibilidad con FluidNC 🧩
-FluidNC es un firmware CNC de código abierto, diseñado específicamente para el microcontrolador ESP32 que equipa a MillingStation. Este firmware es la evolución de Grbl_ESP32, incorporando mejoras significativas en rendimiento y flexibilidad. Ofrece una interfaz intuitiva y la capacidad de operar una amplia variedad de máquinas CNC. 
+Si quiere conocer _FluidNC_ en profundidad, visite su [Wiki](http://wiki.fluidnc.com/).
 
-Su arquitectura versátil permite el control simultáneo de múltiples tipos de herramientas, como husillos, láseres y cambiadores automáticos de herramientas, adaptándose a las necesidades de cada usuario. 
+<img src="https://github.com/user-attachments/assets/0dc6bcfa-4a8d-451c-b998-eaf9e2040ae8" alt="Descripción" width="500">
 
-Una de las principales ventajas de FluidNC es su facilidad de configuración, ya que todos los parámetros de funcionamiento se definen por única vez en un archivo de texto que se carga directamente a la memoria del controlador mediante Wi-Fi. Esto simplifica la puesta en marcha inicial y permite la creación de múltiples perfiles de configuración adaptados a diferentes aplicaciones de trabajo.
-
-Si quiere conocer FluidNC en profundidad, visite su Wiki.
+***
+Otras características especiales de MillingStation:
 
 ## Todo en Uno 🛠️
 MillingStation es un controlador listo para conectarse a su máquina. Incluye en el mismo gabinete: una fuente de alimentación de 350W, una tarjeta controladora basada en ESP32, una segunda tarjeta con 4 controladores ADI Trinamic 5160, un panel de control con retroalimentación sonora, display, y un relay de potencia interno. Esto convierte a MillingStation en la opción más completa de controladores CNC, ahorrando tiempo de puesta en marcha y configuración. 
