@@ -19,7 +19,7 @@ Gracias a la implementación del firmware FluidNC, ofrece un control preciso de 
 🔸 **Comunicación con cabezales láser:** PWM (0-5V)  
 🔸 **Entradas digitales optoaisladas:** 4  
 🔸 **Control de cargas inductivas:** 6 ( drenador abierto - 300mA - 24V)  
-🔸 **Control de cargas de potencia:** 1 (15A relay)   
+🔸 **Control de cargas de potencia:** 1 (12A relay)   
 🔸 **Habilitación interna de Sensorless: para 3 ejes**  
 🔸 **Material del gabinete:** Aluminio anodizado  
 🔸 **Dimensiones:** 270mm x 230mm x 48mm  
