@@ -27,7 +27,7 @@ Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC,
 
 
 
-## Modificando el archivo de configuración
+## Modificando el archivo de configuración ✏️
 
 
 En la mayoría de los casos usted deberá modificar algunas líneas del archivo que acaba de descargar, como se detallará a continuación. Antes de modificar este archivo **tenga en cuenta lo siguiente**:
@@ -42,7 +42,7 @@ En la mayoría de los casos usted deberá modificar algunas líneas del archivo 
 > ✅ FluidNC tiene un repositorio oficial con una gran cantidad de archivos de configuración para diferentes aplicaciones específicas que le pueden servir como guía para implementar algunas modificaciones a su archivo.  
 
 
-## 📈 Stepping  
+##  Stepping📈
 **⚠️No haga modificaciones en esta sección**
 
 Esta sección determina la manera en que FluidNC controla los motores paso a paso.   
@@ -55,7 +55,7 @@ Stepping:
   dir_delay_us: 1
   disable_delay_us: 0
 ```
-## 🧮 Ejes  
+##  Ejes🧮
 
 En esta sección se definen los parámetros de funcionamiento de cada uno de los 4 controladores de motores paso a paso. Para el ejemplo se muestra la configuración de uno solo de los motores (el motor del eje X).  
 
@@ -302,7 +302,7 @@ indicar un bloqueo. Si usted es un experto y desea experimentar con esta funció
 ___
 
 
-## 🔀 Registros de desplazamiento
+## Registros de desplazamiento🔀
 
 **⚠️No haga modificaciones en esta sección**    
 
@@ -313,7 +313,7 @@ i2so:
   data_pin: gpio.21
   ws_pin: gpio.17
 ```
-## 🔀 Comunicación con MicroSD y Drivers 
+## Comunicación con MicroSD y Drivers🔀  
 **⚠️No haga modificaciones en esta sección**  
 
 Establece un bus SPI para el manejo de la memoria MicroSD y los controladores _ADI Trinamic_. 
@@ -325,7 +325,7 @@ spi:
   sck_pin: gpio.18
   ```
   
-## 🎮 Controles colgantes
+## Controles colgantes🎮 
 
 Define una sección UART y su frecuencia de reportes para la comunicación bidireccional con controles colgantes o pantallas.
 
@@ -342,7 +342,7 @@ uart_channel1:
   uart_num: 1
   ```
 
-## 🔀 Variadores de frecuencia (VFD)
+## Variadores de frecuencia (VFD) 📟 
 Define otra sección UART para la comunicación bidireccional con variadores de frecuencia, mediante estandar RS-485.
 ```
 uart2:
@@ -353,7 +353,7 @@ uart2:
  ```
 
 
-## 📟 Definición de VFDs para el control RS-485 
+## Definición de VFDs para el control RS-485 📟
 
 En este ejemplo se define un variador de frecuancia de la firma Huanyang, para ser controlado mediante RS485. Recuerde que además de estos parámetros usted deberá configurar otros parámetros en su variador de frecuencia. Visite esta sección para más información sobre este y otros VFD. 
 
@@ -375,7 +375,7 @@ Huanyang:
 💡 Revise esta sección de la Wiki de FluidNC para la definición de otros variadores de frecuencia. 
 
 
-## 💾 _Chip Select_ para Micro SD
+## _Chip Select_ para Micro SD 💾
 **⚠️No haga modificaciones en esta sección**
 
 Asigna un pin de selección _ChipSelect_ y la frecuencia del bus SPI para la comunicación con la MicroSD.  
@@ -388,7 +388,7 @@ Utilice memorias MicroSD de 8, 16 o 32 GB. Memorias mas grandes no se pueden for
   cs_pin: gpio.5
   frequency_hz: 400000
 ```
-## 🎛️ Panel de control frontal
+## Panel de control frontal🎛️
 
 Asigna los GPIO de ESP32 a los diferentes interruptores del panel de control frontal. 
 
@@ -403,7 +403,7 @@ control:
 
 `safety_door_pin:` asigna un pin de ESP32 a una de las 4 entradas de MillingStation, que de forma predeterminada están asignadas a los límtes de final de carrera y a la sonda de palpado. 
 
-## 📏 Sondas
+## Sondas📏 
 Asigna los GPIO de ESP32 a las entradas de MillingStation
 
 ```
@@ -417,7 +417,7 @@ probe:
 
 💡Si desea utilizar la entrada de la sonda para otras funciones (por ejemplo, para detectar la apertura de una puerta de seguridad), defina `pin: NO_PIN` en esta sección.
 
-## 🛠️ Macros
+## Macros🛠️ 
 
 Define funciones especiales para el interruptor frontal ★. Además, define otras acciones a ejecutarse luego del Homing, Reset y Unlock.
 
@@ -436,7 +436,7 @@ macros:
 
 `macro0:` define la función asociada al interruptor frontal ★. En este caso se definió que al presionar el interruptor, se iniciará un ciclo homing ($H). Asigne la función que desee a este interruptor, según su aplicación. Lea esta sección de la Wiki de FluidNC para saber más de esta función. 
 
-## 🟢 Coniciones de inicio
+## Condiciones de inicio🟢 
 
 Esta sección controla acciones opcionales que suceden al inicio.
 
@@ -451,7 +451,7 @@ start:
 `deactivate_parking:` desactiva la función Parking  
 `check_limits:` si es verdadero, informará si hay interruptores de límite activos al inicio si hard_limitses verdadero para el eje.
 
-## 🅿️ Parking
+## Parking🅿️ 
 
 El Parking es una función asociada con la puerta de seguridad o el comando en tiempo real SafetyDoor (0x84). Si utiliza esta función, la máquina se moverá a una ubicación segura en un eje especificado. Normalmente se utiliza con el eje Z. A continuación se muestra la secuencia:
 
@@ -478,7 +478,7 @@ parking:
 `target_mpos_mm:` coordenada objetivo (relativo a la máquina) del movimiento de parking. No se ve afectado por ninguna compensación.    
 `rate_mm_per_min:`La velocidad del movimiento hasta la posición final del parking.
 
-## 📺 Display frontal
+## Display frontal📺 
 
 Define una sección I2C para el control de la pantalla OLED frontal. 
 
@@ -499,7 +499,7 @@ oled:
 
 💡 Si por algún motivo desea rotar 180° la información en pantalla, defina  `flip: true` y `mirror: true`
 
-## 🚦 Salida de estados
+## Salida de estados🚦 
 
 **⚠️No haga modificaciones en esta sección**
 
@@ -513,7 +513,7 @@ status_outputs:
   hold_pin: I2SO.20
   alarm_pin: I2SO.17
 ```
-## 🎚️ Control analógico de VFDs
+## Control analógico de VFDs🎚️ 
 
 Esta sección especifica control analógico de la velocidad de giro para variadores de frecuencia, como así también sentido de giro FOR y REV. y otras características de control. 
 
@@ -547,7 +547,7 @@ Esta sección especifica control analógico de la velocidad de giro para variado
 `speed_map:` relaciona las RPM deseadas con el porcentaje de la señal de salida. Le permite establecer puntos específicos para ajustar la curva de respuesta del husillo. Es muy útil cuando el husillo o el VFD no tienen una respuesta perfectamente lineal al control de velocidad. Puede evitar que el husillo funcione a velocidades muy bajas o muy altas, ajustando la respuesta de la señal, especialmente útil cuando el VFD o el controlador del husillo tienen rangos de operación específicos. 
 `off_on_alarm:` define si el husillo se debe apagar automáticamente cuando la máquina entra en un estado de alarma.  
 
-## 💨 Niebla e inundación
+## Niebla e inundación💨
 **⚠️No haga modificaciones en esta sección**
 
 Esta sección maneja el control de accesorios externos como aspiradoras de polovo, lubricantes, refrigerantes, o lo que usted decida conectar al conector de salida. Son controlados por M7 , M8 y M9 . Tradicionalmente se los llama niebla e inundación, pero muchas personas los usan para otras cosas, como extracción de polvo, etc. M9 apaga ambos.
@@ -558,7 +558,7 @@ coolant:
   mist_pin: I2SO.16
   delay_ms: 0
 ```
-## 🔌 Autoapagado
+## Autoapagado🔌 
 **⚠️No haga modificaciones en esta sección**
 
 Esta salida encarga de generar una señal digital que sirve para el autoapagado de su MillingStation 5 segundos después de activarse. Esto puede ser útil si quiere asegurarse que la máquina se apague luego de un largo mecanizado. 
