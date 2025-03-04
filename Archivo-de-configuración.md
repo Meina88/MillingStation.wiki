@@ -1,10 +1,10 @@
 ## Archivo de Configuración `.yaml` 📁
 
-Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC, permiten una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina se utiliza un archivo de texto con extensión `.yaml`. 
+Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC, permite una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina, se utiliza un archivo de texto con extensión `.yaml`. 
 
-⚠️ La mayoría de los parámetros del archivo de configuración están relacionadas con el hardware interno de MillingStation y no debe modificarlos. Pero algunos deben ser editados para especificar parámetros que están relacionados con características propias de su máquina. 
+⚠️ La mayoría de los parámetros del archivo de configuración están relacionados con el hardware interno de MillingStation y no debe modificarlos. Pero algunos deben ser editados para especificar parámetros que están relacionados con características propias de su máquina. 
 
-📑 Para facilitar la edición del archivo de configuración creamos una tabla con algunos archivos previamente editados. Por favor, elija el tipo de cabezal, la configuración de ejes, y descarge el `.yaml` más adecuado para su aplicación. Luego diríjase a la sección Modificando el archivo de configuración para continuar.
+📑 Para facilitar la edición del archivo de configuración creamos una tabla con algunos archivos previamente editados. Por favor, elija el tipo de cabezal, la configuración de ejes, y descargue el `.yaml` más adecuado para su aplicación. Luego diríjase a la sección Modificando el archivo de configuración para continuar.
 
 | Ejes | CC Spindle            | VFD (0-10V)                     | VFD (RS-485)                      | Láser             |
 |------|-----------------------|---------------------------------|-----------------------------------|-------------------|
@@ -23,16 +23,16 @@ Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC,
 | XYZ  | -                     | XYZ_H100_0-10V.yaml              | XYZ_H100_RS-485.yaml              | -                 |
 | XYZ  | -                     | XYZ_NowForever_0-10V.yaml        | XYZ_NowForever_RS-485.yaml        | -                 |
 | XYZ  | -                     | XYZ_SiemensV20_0-10V.yaml        | XYZ_SiemensV20_RS-485.yaml        | -                 |
-| XYZ  | -                     | -                               | -                                 | XYYZ_Laser.yaml   |
+| XYZ  | -                     | -                               | -                                 | XYZ_Laser.yaml   |
 
 
 
 ## Modificando el archivo de configuración ✏️
 
 
-En la mayoría de los casos usted deberá modificar algunas líneas del archivo que acaba de descargar, como se detallará a continuación. Antes de modificar este archivo **tenga en cuenta lo siguiente**:
+En la mayoría de los casos usted deberá modificar algunas líneas del archivo que acaba de descargar, como se detallará a continuación. Antes de modificar este archivo, **tenga en cuenta lo siguiente**:
 
-> ✅ Si quiere agregar o quitar secciones del archivo pónganse en contacto con nuestro Soporte, abra una discusión en la comunidad de Discord, o investigue por su cuenta en la Wiki de FluidNC.  
+> ✅ Si quiere agregar o quitar secciones del archivo póngase en contacto con nuestro Soporte, abra una discusión en la comunidad de Discord, o investigue por su cuenta en la Wiki de FluidNC.  
 > ✅ Al editar el archivo, respete las sangrías. El formato `.yaml` utiliza sangrías con caracteres de espacio para crear una estructura de varios niveles.    
 > ✅ Las líneas que comienzan con `#` son comentarios. Se utilizan como notas para usted o para indicarle al firmware que ignore la línea. Cada comentario debe estar en su propia línea y se crean iniciando la línea con `#`. No se admiten comentarios después de un par clave-valor.  
 > ✅ Las claves no admitidas se ignorarán y se imprimirá un error al iniciar FluidNC como `[MSG:ERR: Ignored key]`. Si ve esto en lo que cree que es una clave válida, probablemente tenga un problema de sangría.  
@@ -45,7 +45,7 @@ En la mayoría de los casos usted deberá modificar algunas líneas del archivo 
 ##  Stepping📈
 **⚠️No haga modificaciones en esta sección**
 
-Esta sección determina la manera en que FluidNC controla los motores paso a paso.   
+Esta sección define cómo FluidNC controla los motores paso a paso.   
 
 ``` 
 Stepping:
@@ -59,9 +59,9 @@ Stepping:
 
 En esta sección se definen los parámetros de funcionamiento de cada uno de los 4 controladores de motores paso a paso. Para el ejemplo se muestra la configuración de uno solo de los motores (el motor del eje X).  
 
-* Si usted descarga un archivo de configuración para un sistema XYYZ deberá configurar 3 ejes y 4 motores.  
+* Si usted descarga un archivo de configuración para un sistema XYYZ, deberá configurar 3 ejes y 4 motores.  
 
-* Si descarga un archivo de configuración para un sistema XYZ deberá configurar 3 ejes y 3 motores, y deberá apagar el 4to controlador, mediante el interruptor situado en la parte superior de su MillingStation.
+* Si descarga un archivo de configuración para un sistema XYZ deberá configurar 3 ejes y 3 motores, y deberá apagar el 4to controlador, utilizando el interruptor situado en la parte superior de su MillingStation.
 
 <img src="https://github.com/user-attachments/assets/1ded0674-026b-4c1d-b9ff-63dd73360389" alt="Descripción" width="500">
 
@@ -150,7 +150,7 @@ Supongamos que usa un tornillo de paso `4 mm/rev` y el controlador se configuró
   **Recorrido lineal por revolución:** `4 mm`  
   **Pasos por mm:** `3200/4 = 800 pasos/mm`
 
-Entonces debe establecer `steps_per_mm: 800.000` como primera aproximación. En las transmisiones por tornillo no suele ser necesario una recalibración debido a su alta rigidez. Sin embargo en algunos casos de máquinas grandes y de gran precisción suele ser necesario tener en consideración el juego libre o backlash.  
+Entonces debe establecer `steps_per_mm: 800.000` como primera aproximación. En las transmisiones por tornillo no suele ser necesario una recalibración debido a su alta rigidez. Sin embargo en algunos casos de máquinas grandes y de gran precisión suele ser necesario tener en consideración el juego libre o backlash.  
 
 3. <u>**Caso de transmisión por cremallera:**</u> 
 
@@ -160,7 +160,7 @@ Supongamos que usa una cremallera de módulo `m=1.25` con 20 dientes y el contro
   **Circunferencia primitiva del piñon:** `π×m×N = π×1.25×20 = 25π ≈ 78.54 mm`   
   **Pasos por mm:** `3200/78.54 ≈ 40.74 pasos/mm`
 
-Entonces debe establecer `steps_per_mm: 40.740` como primera aproximación. En las transmisiones por cremallera rectificadas no suele ser necesario una recalibración debido a su alta rigidez. Sin embargo en algunos casos de máquinas grandes y de gran precisción suele ser necesario tener en consideración el juego libre o backlash.  
+Entonces debe establecer `steps_per_mm: 40.740` como primera aproximación. En las transmisiones por cremallera rectificadas no suele ser necesario una recalibración debido a su alta rigidez. Sin embargo en algunos casos de máquinas grandes y de gran precisión suele ser necesario tener en consideración el juego libre o backlash.  
 
 Continuemos con los parámetros siguientes:    
 
@@ -171,22 +171,22 @@ Continuemos con los parámetros siguientes:
 
 * `max_travel_mm:` es el máximo recorrido en esta dirección que puede recorrer el cabezal sin impactar en el extremo positivo. Es útil si habilita los limites virtuales: lea el siguiente ítem.
 
-* `soft_limits:` si se configura `soft_limits: true` se habilitan los finales de carrera virtuales. Esto significa que la máquina ignorará cualquier orden que la haga moverse más allá del limite fisico en esta dirección, evitando colisiones no deseadas con los finales de carrera físicos. Si se configura `soft_limits: false` se desactiva esta función y su máquina podrá colisionar con los finales de carrera físicos de su máquina.  
+* `soft_limits:` si se configura `soft_limits: true` se habilitan los finales de carrera virtuales. Esto significa que la máquina ignorará cualquier orden que la haga moverse más allá del limite físico en esta dirección, evitando colisiones no deseadas con los finales de carrera físicos. Si se configura `soft_limits: false` se desactiva esta función y su máquina podrá colisionar con los finales de carrera físicos de su máquina.  
 
-**⚠️ Los límites de carrera virtuales solo funcionarán adecuadamente si se realizó un Homing previamente.**
+**⚠️ Los límites de carrera virtuales solo funcionarán adecuadamente si se realizó un _homing_ previamente.**
 
 ### _Homing_
 
-El el ámbito del CNC "homing" es proceso mediante el cual la máquina establece una posición de referencia conocida en cada eje (generalmente X, Y y Z). Esto se logra moviendo cada eje hasta que activa interruptores de límite que indican el "punto cero" en cada dirección. El punto donde se encuentran los ceros en cada dirección se lo suele llamar _cero máquina_, _orígen de máquina_, etc. El homing es opcional porque la mayoría de los flujos de trabajo de CNC dependen únicamente del sistema de coordenadas de trabajo, cuyo origen es relativo al material a mecanizar o grabar, comunmente llamado _cero pieza_.
+En el ámbito del CNC _homing_ es proceso mediante el cual la máquina establece una posición de referencia conocida en cada eje (generalmente X, Y y Z). Esto se logra moviendo cada eje hasta que activa interruptores de límite que indican el "punto cero" en cada dirección. El punto donde se encuentran los ceros en cada dirección se lo suele llamar _cero máquina_, _origen de máquina_, etc. El _homing_ es opcional porque la mayoría de los flujos de trabajo de CNC dependen únicamente del sistema de coordenadas de trabajo, cuyo origen es relativo al material a mecanizar o grabar, comúnmente llamado _cero pieza_.
 
  Sin embargo, al realizar este procedimiento se logran varios objetivos:
 
 * **Calibración:** Permite que el sistema conozca la posición exacta de cada eje, asegurando que las coordenadas sean precisas.  
 * **Repetibilidad:** Al establecer un origen común, se garantiza que cada operación comience desde la misma posición, lo que mejora la consistencia en las producciónes en serie, principalmente luego de que apagamos y encendemos la máquina.  
 * **Seguridad:** Ayuda a evitar movimientos inesperados o colisiones, ya que el sistema tiene claro dónde se encuentra cada componente de la máquina.  
-* **Recuperación de errores:** En caso de apagones o errores, el homing permite recalibrar la máquina para continuar con las operaciones de manera correcta.
+* **Recuperación de errores:** En caso de apagones o errores, el _homing_ permite recalibrar la máquina para continuar con las operaciones de manera correcta.
 
-En esta sección del archivo de configuración se configurar algunos parametros para la ejecución del homing: 
+En esta sección del archivo de configuración se configurar algunos parámetros para la ejecución del _homing_: 
 ```
 homing:
       cycle: 2
@@ -200,13 +200,13 @@ homing:
 ```
 * `cycle:` asigne el mismo valor de `cycle` a varios ejes diferentes para llevarlos al origen en el mismo ciclo. Muchos usuarios llevan primero el eje Z al origen (ciclo: 1) y luego llevan el eje `X` e `Y` al origen al mismo tiempo (ciclo: 2), para hacer el procedimiento más rápido.
 
-* `positive_direction:` controla la dirección en la que se mueve el cabezal al ejecutar el homing. Si `positive_direction: true`  el homing se hará en la dirección positiva y si `positive_direction: false` el homing se hará en la dirección negativa.
+* `positive_direction:` controla la dirección en la que se mueve el cabezal al ejecutar el _homing_. Si `positive_direction: true`  el _homing_ se hará en la dirección positiva y si `positive_direction: false` el _homing_ se hará en la dirección negativa.
 
-* `mpos_mm:` establece la posición de la máquina después de hacer el homing y retraerse, en milímetros. Si desea que la posición de la máquina sea cero en el interruptor de límite, establezca este valor en cero.
+* `mpos_mm:` establece la posición de la máquina después de hacer el _homing_ y retraerse, en milímetros. Si desea que la posición de la máquina sea cero en el interruptor de límite, establezca este valor en cero.
 
-* `seek_mm_per_min:` Velocidad a la que se mueve el cabezal para presionar el interruptor de fional de carrera por primera vez para obtener una posición aproximada.  
+* `seek_mm_per_min:` Velocidad a la que se mueve el cabezal para presionar el interruptor de final de carrera por primera vez para obtener una posición aproximada.  
 
-* `seek_scaler:` multiplicado por `max_travel_mm` es igual a la distancia máxima que se moverá el cabezal de retorno antes de que la operación de búsqueda sedetenga si no ha alcanzado el interruptor de límite. Este multiplicador permite que el cabezal se mueva más allá de `max_travel_mm` para tener en cuenta la distancia adicional que el eje recorre al salir del interruptor de final de carrera (mpos_mm).
+* `seek_scaler:` multiplicado por `max_travel_mm` es igual a la distancia máxima que se moverá el cabezal de retorno antes de que la operación de búsqueda se detenga si no ha alcanzado el interruptor de límite. Este multiplicador permite que el cabezal se mueva más allá de `max_travel_mm` para tener en cuenta la distancia adicional que el eje recorre al salir del interruptor de final de carrera (mpos_mm).
 
 * `feed_mm_per_min:` velocidad de movimiento para el segundo contacto con el interruptor de final de carrera, para obtener la posición del origen de coordenadas de la máquina más preciso. Generalmente, se trata de una velocidad lenta porque el cabezal estará cerca del interruptor de final de carrera y una velocidad más lenta suele generar una posición más precisa.
 
@@ -216,7 +216,7 @@ homing:
 
 ### _Motor_
 
-Las configuraciones anteriores de Cinemática de movimiento y Homing configuran las propiedades para todos los motores de una misma dirección, en este caso la dirección `X`. A continuación se detalla la configuración individual del motor. Cuando tenemos dos motores en una dirección, como suele ser el caso del eje `Y`, entonces hay que proceder a configurar la dinámica de operación de cada motor. 
+Las configuraciones anteriores de Cinemática de movimiento y _homing_ configuran las propiedades para todos los motores de una misma dirección, en este caso la dirección `X`. A continuación se detalla la configuración individual del motor. Cuando tenemos dos motores en una dirección, como suele ser el caso del eje `Y`, entonces hay que proceder a configurar la dinámica de operación de cada motor. 
 
 Analicemos la configuración:
 
@@ -248,11 +248,11 @@ motor0:
         disable_pin: NO_PIN
 ```
 
-* `motor0:` indica que procederemos a la configuración de del motor `0`. Si el eje tiene dos motores, habrá otra configuración para el segundo motor llamada `motor1:` con los mismos parámeros que este. En este caso al tratarse del eje `X`, sólo se configura un único motor.  
+* `motor0:` indica que procederemos a la configuración del motor `0`. Si el eje tiene dos motores, habrá otra configuración para el segundo motor llamada `motor1:` con los mismos parámetros que este. En este caso al tratarse del eje `X`, sólo se configura un único motor.  
 
-* `hard_limits:` configure esta opción como `hard_limits: true` si desea que los interruptores de final de carrera físicos esten operativos. Los interruptores de final de carrera detienen inmedatamente todos los movimientos de la máquina cuando son presionados. Si su máquina no cuenta con interruptores de final de carrera o siplemente desea que se ignoren, configure  `hard_limits: false`.
+* `hard_limits:` configure esta opción como `hard_limits: true` si desea que los interruptores de final de carrera físicos estén operativos. Los interruptores de final de carrera detienen inmediatamente todos los movimientos de la máquina cuando son presionados. Si su máquina no cuenta con interruptores de final de carrera o simplemente desea que se ignoren, configure `hard_limits: false`.
 
-* `pulloff_mm:` define la distancia que el cabezal debe retroceder después de activar un interruptor de límite. Es decir, una vez que el switch se toca, el motor se "aleja" esa cantidad de milímetros para desactivar el interruptor y poder continuar con la rutina de homing.
+* `pulloff_mm:` define la distancia que el cabezal debe retroceder después de activar un interruptor de límite. Es decir, una vez que el switch se toca, el motor se "aleja" esa cantidad de milímetros para desactivar el interruptor y poder continuar con la rutina de _homing_.
 
 Parámetros específicos del controlador TMC5160 que controlará al motor `X`:
 
@@ -280,7 +280,7 @@ Parámetros específicos del controlador TMC5160 que controlará al motor `X`:
 
 **StallGuard**
 
-* `stallguard:` StallGuard es una tecnología desarrollada por Trinamic que permite la detección de atascos o bloqueos del motor paso a paso sin necesidad de sensores externos. Es particularmente útil en aplicaciones donde no se pueden usar finales de carrera físicos o donde se desea implementar un "homing" sin sensores. Un valor más alto hace que el sistema StallGuard sea menos sensible y requiere más par para
+* `stallguard:` StallGuard es una tecnología desarrollada por Trinamic que permite la detección de atascos o bloqueos del motor paso a paso sin necesidad de sensores externos. Es particularmente útil en aplicaciones donde no se pueden usar finales de carrera físicos o donde se desea implementar un _homing_ sin sensores. Un valor más alto hace que el sistema StallGuard sea menos sensible y requiere más par para
 indicar un bloqueo. Si usted es un experto y desea experimentar con esta función, consulte la hoja de datos de los controladores Trinamic5160 para obtener más detalles. De lo contrario, deje el valor en  `stallguard: 0`
 * `stallguard_debug:` permite monitorear en tiempo real algunos parámetros relacionados con la detección de atascos del motor. Si usted es un experto y desea experimentar con esta función, consulte la hoja de datos de los controladores Trinamic5160 para obtener más detalles. Configure `stallguard_debug: 0` si no va a utilizar esta función avanzada.  
 
@@ -293,7 +293,7 @@ indicar un bloqueo. Si usted es un experto y desea experimentar con esta funció
 **Modos de Operación**
 
 * `run_mode:` el modo `StealthChop` utiliza el control de corriente basado en PWM, proporcionando un funcionamiento extremadamente silencioso. Es ideal para aplicaciones donde el ruido es un problema, como en impresoras 3D o dispositivos de escritorio. El modo `SpreadCycle` utiliza un control de corriente chopper con modulación híbrida que ofrece un rendimiento superior en dinámica y torque. Aunque es más ruidoso que StealthChop, proporciona una mejor capacidad de manejo de altas velocidades y una mayor respuesta dinámica.
-* `homing_mode:` define el modo de funcionamiento que utilizará el controlador durante el homing. `StealthChop` proporciona un homing silencioso y necesita sensores físicos. Para explorar el modo `SpreadCycle` con `StallGuard`necesita hacer algunas modificaciones internas en su MillingStation. Considere esta opción sólo si es un experto. El homing sin sensores es muy dificil de configurar y no tienen la precisión de los interruptores de final de carrera físicos. Pongase en contacto con Soporte para explorar esta opción.    
+* `homing_mode:` define el modo de funcionamiento que utilizará el controlador durante el _homing_. `StealthChop` proporciona un _homing_ silencioso y necesita sensores físicos. Para explorar el modo `SpreadCycle` con `StallGuard`necesita hacer algunas modificaciones internas en su MillingStation. Considere esta opción sólo si es un experto. El _homing_ sin sensores es muy difícil de configurar y no tienen la precisión de los interruptores de final de carrera físicos. Póngase en contacto con Soporte para explorar esta opción.    
 * `use_enable:` esto activa la utilización de la función de habilitación suave del chip. La habilitación se envía al chip a través de SPI.
 * `step_pin:` define el pin para el envío de STEP para controlar el movimiento del motor.
 * `direction_pin:` configura el pin para la señal de dirección (DIR) del motor.
@@ -306,17 +306,17 @@ ___
 
 **⚠️No haga modificaciones en esta sección**    
 
-Define una sección I2S para el manejo de los registros de desplazaiento.
+Define una sección I2S para el manejo de los registros de desplazamiento.
 ```
 i2so:
   bck_pin: gpio.22
   data_pin: gpio.21
   ws_pin: gpio.17
 ```
-## Comunicación con MicroSD y Drivers🔀  
+## Comunicación con microSD y Drivers🔀  
 **⚠️No haga modificaciones en esta sección**  
 
-Establece un bus SPI para el manejo de la memoria MicroSD y los controladores _ADI Trinamic_. 
+Establece un bus SPI para el manejo de la memoria microSD y los controladores _ADI Trinamic_. 
 
 ```
 spi:
@@ -343,7 +343,7 @@ uart_channel1:
   ```
 
 ## Variadores de frecuencia (VFD) 📟 
-Define otra sección UART para la comunicación bidireccional con variadores de frecuencia, mediante estandar RS-485.
+Define otra sección UART para la comunicación bidireccional con variadores de frecuencia, mediante estándar RS-485.
 ```
 uart2:
  txd_pin: gpio.13
@@ -355,7 +355,7 @@ uart2:
 
 ## Definición de VFDs para el control RS-485 📟
 
-En este ejemplo se define un variador de frecuancia de la firma Huanyang, para ser controlado mediante RS485. Recuerde que además de estos parámetros usted deberá configurar otros parámetros en su variador de frecuencia. Visite esta sección para más información sobre este y otros VFD. 
+En este ejemplo se define un variador de frecuencia de la firma Huanyang, para ser controlado mediante RS485. Recuerde que además de estos parámetros usted deberá configurar otros parámetros en su variador de frecuencia. Visite esta sección para más información sobre este y otros VFD. 
 
 ```
 Huanyang:
@@ -378,9 +378,9 @@ Huanyang:
 ## _Chip Select_ para Micro SD 💾
 **⚠️No haga modificaciones en esta sección**
 
-Asigna un pin de selección _ChipSelect_ y la frecuencia del bus SPI para la comunicación con la MicroSD.  
+Asigna un pin de selección _ChipSelect_ y la frecuencia del bus SPI para la comunicación con la microSD.  
 
-Utilice memorias MicroSD de 8, 16 o 32 GB. Memorias mas grandes no se pueden formatear en FAT32, solo en exFAT, lo cual las hace menos compatibles con el microcontolador de MillingStation.
+Utilice memorias microSD de 8, 16 o 32 GB. Memorias mas grandes no se pueden formatear en FAT32, solo en exFAT, lo cual las hace menos compatibles con el microcontrolador de MillingStation.
 
 ```
  sdcard:
@@ -408,7 +408,7 @@ Asigna los GPIO de ESP32 a las entradas de MillingStation
 
 ```
 probe:
-  pin: gpio.35:low
+  pin: gpio.35: low
   check_mode_start: true
 ```
 
@@ -419,7 +419,7 @@ probe:
 
 ## Macros🛠️ 
 
-Define funciones especiales para el interruptor frontal ★. Además, define otras acciones a ejecutarse luego del Homing, Reset y Unlock.
+Define funciones especiales para el interruptor frontal ★. Además, define otras acciones a ejecutarse luego del _homing_, Reset y Unlock.
 
 ```
 macros:
@@ -434,7 +434,7 @@ macros:
   after_unlock: g91
 ```
 
-`macro0:` define la función asociada al interruptor frontal ★. En este caso se definió que al presionar el interruptor, se iniciará un ciclo homing ($H). Asigne la función que desee a este interruptor, según su aplicación. Lea esta sección de la Wiki de FluidNC para saber más de esta función. 
+`macro0:` define la función asociada al interruptor frontal ★. En este caso se definió que al presionar el interruptor, se iniciará un ciclo _homing_ ($H). Asigne la función que desee a este interruptor, según su aplicación. Lea esta sección de la Wiki de FluidNC para saber más de esta función. 
 
 ## Condiciones de inicio🟢 
 
@@ -449,11 +449,11 @@ start:
 
 `must_home:` controla si se le solicita que vuelva a la posición inicial al iniciar o no. Recibirá una alarma de retorno a la posición inicial al iniciar si este valor es verdadero. Esto evita el movimiento hasta que vuelva a la posición inicial o hasta que borre la alarma.  
 `deactivate_parking:` desactiva la función Parking  
-`check_limits:` si es verdadero, informará si hay interruptores de límite activos al inicio si hard_limitses verdadero para el eje.
+`check_limits:` si es verdadero, informará si hay interruptores de límite presionados al inicio, si `hard_limits: true`.
 
 ## Parking🅿️ 
 
-El Parking es una función asociada con la puerta de seguridad o el comando en tiempo real SafetyDoor (0x84). Si utiliza esta función, la máquina se moverá a una ubicación segura en un eje especificado. Normalmente se utiliza con el eje Z. A continuación se muestra la secuencia:
+La función _parking_ está asociada con la puerta de seguridad. Si utiliza esta función, la máquina se moverá a una ubicación segura en un eje especificado. Normalmente se utiliza con el eje Z. A continuación se muestra la secuencia:
 
 * El movimiento del cabezal se desacelera hasta detenerse
 * Realiza una extracción inicial
@@ -480,7 +480,7 @@ parking:
 
 ## Display frontal📺 
 
-Define una sección I2C para el control de la pantalla OLED frontal. 
+Define la comunicación I2C para el control de la pantalla OLED frontal.
 
 ```
 i2c0:
@@ -497,7 +497,7 @@ oled:
   mirror: false
 ```
 
-💡 Si por algún motivo desea rotar 180° la información en pantalla, defina  `flip: true` y `mirror: true`
+💡 Si desea rotar la información en pantalla 180°, configure `flip: true` y `mirror: true`.
 
 ## Salida de estados🚦 
 
@@ -548,6 +548,7 @@ Esta sección especifica control analógico de la velocidad de giro para variado
 `off_on_alarm:` define si el husillo se debe apagar automáticamente cuando la máquina entra en un estado de alarma.  
 
 ## Niebla e inundación💨
+
 **⚠️No haga modificaciones en esta sección**
 
 Esta sección maneja el control de accesorios externos como aspiradoras de polovo, lubricantes, refrigerantes, o lo que usted decida conectar al conector de salida. Son controlados por M7 , M8 y M9 . Tradicionalmente se los llama niebla e inundación, pero muchas personas los usan para otras cosas, como extracción de polvo, etc. M9 apaga ambos.
@@ -561,8 +562,8 @@ coolant:
 ## Autoapagado🔌 
 **⚠️No haga modificaciones en esta sección**
 
-Esta salida encarga de generar una señal digital que sirve para el autoapagado de su MillingStation 5 segundos después de activarse. Esto puede ser útil si quiere asegurarse que la máquina se apague luego de un largo mecanizado. 
-El autoapagado ocurrirá unicamente si FluidNC lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de M30) para que su máquina se apague automaticamente luego de finalizar un mecanizado.     
+Esta salida se encarga de generar una señal digital que sirve para el autoapagado de su MillingStation 5 segundos después de activarse. Esto puede ser útil si quiere asegurarse que la máquina se apague luego de un largo mecanizado. 
+El autoapagado ocurrirá únicamente si FluidNC lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de M30) para que su máquina se apague automáticamente luego de finalizar un mecanizado.     
 
 ```
 user_outputs:
