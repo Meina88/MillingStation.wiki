@@ -1,8 +1,8 @@
-Respete la guía de conexión para un funcionamiento óptimo de su MillingStation 
-
+La siguiente imagen infográfica muestra un resumen de las funciones de cada periférico de conexión: 
 
 <img src="https://github.com/user-attachments/assets/4eb3d790-24ed-4d87-bcf5-a680d1b38e5b" alt="Descripción" width="800">
 
+**⚠️ Respete la guía de conexión para un funcionamiento óptimo de su MillingStation. Utilice únicamente los conectores provistos en el kit de conexión.**
 
 ## Interruptor general y entrada de potencia🔌 
 
@@ -14,7 +14,7 @@ Este conector recibe toda la energía que hará funcionar su máquina. Utilice e
 
 ## Salida de control de cargas de potencia⚡
 
-Utilice un adaptador C14 universal para poder conectar su carga de potencia. Asegúrese de que las cargas conectadas en esta salida no sobrepasen los 10A de consumo de corriente para evitar sobrecalentamientos no deseados. Esta carga se puede controlar manualmente mediante el interruptor frontal, sólo en el estado `Idle`. También puede ser controlada mediante los comandos auxiliares M en su Gcode. Revise esta sección para saber más. 
+Utilice un adaptador C14 universal para poder conectar su carga de potencia. Asegúrese de que las cargas conectadas en esta salida no sobrepasen los 12A de consumo de corriente para evitar sobrecalentamientos no deseados. Esta carga se puede controlar manualmente mediante el interruptor frontal, sólo en el estado `Idle`. También puede ser controlada mediante los comandos auxiliares M en su Gcode. Revise esta sección para saber más. 
 
 <img src="https://github.com/user-attachments/assets/0629496f-273e-4a0a-a523-b7e39754cbeb" alt="Descripción" width="800">
 
@@ -80,7 +80,7 @@ Ya sea que desee controlar su MillingStation con algún remitente de Gcode más 
 
 MillingStation está equipada con controladores ADI Trinamic 5160 para motores bipolares (4 cables). Para conectar los motores a cada conector, primero debe instalar los enchufes provistos en el kit de conexión, en cada cable de cada motor. 
 
-<img src="https://github.com/user-attachments/assets/ade189a2-5e71-4dbf-8525-529b9e8a867e" alt="Descripción" width="300">
+<img src="https://github.com/user-attachments/assets/ade189a2-5e71-4dbf-8525-529b9e8a867e" alt="Descripción" width="800">
 
 La mayoría de los motores tienen una codificación de colores para identificar los cables de cada bobina:
 
@@ -91,11 +91,11 @@ La mayoría de los motores tienen una codificación de colores para identificar 
 
 Busque estos colores en los cables que salen de su motor. A menudo se conectan a cables de extensión con otra configuración de color. 
 
-<img src="https://github.com/user-attachments/assets/a8237aee-d04b-49ec-b908-14cdbab8d4ef" alt="Descripción" width="800">
+<img src="https://github.com/user-attachments/assets/a8237aee-d04b-49ec-b908-14cdbab8d4ef" alt="Descripción" width="500">
 
-Algunos fabricantes pueden usar otros colores. Si tus motores no tienen los cables codificados por colores, puedes utilizar un multímetro en modo continuidad para detectar los dos cables de una misma bobina, o puedes utilizar el identificador de bobinas que hay en la PCB de terminación del kit de conexión. 
+Algunos fabricantes pueden usar otros colores. Si sus motores no tienen los cables codificados por colores, puede utilizar un multímetro en modo continuidad para detectar los dos cables de una misma bobina, o puedes utilizar el identificador de bobinas que hay en la PCB de terminación del kit de conexión. 
 Recuerde que puede invertir el sentido de giro de cada motor de forma individual, modificando el archivo de configuración.  
 
-**⚠️ Ajuste los tornillos laterales de los conectores utilizando un destornillador plano pequeño. Esto evitará que durante el uso se desconecten accidentalmente, generando picos de corriente que pueden dañar los controladores.**
+**⚠️ Ajuste los tornillos laterales de los conectores utilizando un destornillador pequeño. Esto evitará que durante el uso se desconecten accidentalmente, generando picos de corriente que pueden dañar los controladores.**
 
-**⚠️ Una conexión incorrecta de los motores puede causar un mal funcionamiento o daño permanente en los controladores. Asegúrese de realizar una conexión adecuada y estable antes de encender el controlador.**
+**⚠️ Una conexión incorrecta de los motores o un falso contacto en cualquier parte del cable puede causar un mal funcionamiento o daño permanente en los controladores. Asegúrese de realizar una conexión adecuada y estable antes de encender el controlador.**
