@@ -4,59 +4,68 @@ El panel frontal le permite controles básicos del durante el uso de su máquina
 
 ##  Encendido 🔴🟢
 
-Habilite la alimentación general desde el interuptor principal situado en la zona de conectores.
-
-Utilice el interruptor frontal para encender su MillingStation. Espere 5 segundos para que se inicie el firmware, luego abra FluidNC para operar su máquina. 
-Vuelva a presionar este botón para apagar su MillingStation en cualquier momento. Esto dejará a su MillingStation en modo de suspensión con un consumo menor a 0.8 W. Si desea apagar la estación por completo deshailite la alimentación general desde el interruptor situado en la zona de conectores. Si desea que su MillingStation se ponga automáaticamente en modo de suspensión después de ejecutar un mecanizado, revise esta sección.    
+* Habilita la alimentación general desde el interruptor principal ubicado en la zona de conectores.
+* Usa el interruptor frontal para encender tu MillingStation.
+* Espera 5 segundos hasta que el firmware se inicie, luego abre FluidNC para operar tu máquina.
+* Para apagar la MillingStation, vuelve a presionar el botón. Esto la pondrá en modo de suspensión, con un consumo menor a 0.8 W.
+* Si deseas apagarla completamente, deshabilita la alimentación general desde el interruptor en la zona de conectores.
+* Para configurar un apagado automático tras finalizar un mecanizado, revisa esta sección.
 
 ## Anillo LED indicador de estado 🚦
 
-MillingStation está equipada con un anillo LED que permite comunicar visualmente el estado de funcionamiento de su máquina:  
+MillingStation incorpora un anillo LED que indica visualmente el estado de la máquina:
 
-* **⚪ Loading (patrón giratorio blanco):** se muestra al encender su MillingStation. Espere unos segundos mientas se carga el firmware.
-* **🔵 Idle (patrón respiratorio azul):** la máquina está disponible para ejecutar un trabajo.   
-* **🟢 Run (patrón giratorio verde):** la máquina está ejecutando un mecanizado.   
-* **🟢 Hold (patrón intermitente verde):**  el usuario pausó el mecanizado con la tecla ⏸ o mediante el ícono ⏸ de FluidNC. Presione la tecla ▶️ o el icono ▶️ en FluidNC para reanudar el mecanizado.   
-* **🔴 Alarm (patrón intermitente rojo + alarma sonora):** se activó una alarma, o el usuario presionó la tecla ⏹️ para detener de emergencia el mecanizado. Las alarmas más comunes suelen indicar colisiones de final de carrera. Sin embargo hay muchos motivos por los cuales se pueden desatar las alarmas. Revise esta sección para más detalles.    
+⚪ Cargando... (patrón giratorio blanco): La máquina está encendiendo y cargando el firmware. Espera unos segundos.  
+🔵 Inactiva (patrón de respiración azul): Lista para ejecutar un trabajo.  
+🟢 En ejecución (patrón giratorio verde): La máquina está ejecutando un mecanizado.  
+🟢 En pausa (patrón intermitente verde): El mecanizado fue pausado mediante la tecla ⏸ o desde FluidNC. Presiona ▶️ para reanudar.  
+🔴 Alarma (parpadeo rojo + alarma sonora): Se activó una alarma o se presionó la tecla ⏹️ para detener de emergencia. Consulta esta sección para más detalles.   
 
 <img src="https://github.com/user-attachments/assets/2b801c9c-bd39-4f7b-83ff-2534eb98bbb6" alt="Descripción" width="800">
 
-##  Display 🔤
+##  Pantalla frontal 🔤
 
-La pantalla frontal muestra diferentes parámetros de funcionamiento como coordenadas, estado de los interruptores o porcentaje de avance del mecanizado, aunque todos estos parámetros los podrá corroborar en FluidNC en su dspositivo movil. Sin embargo es muy útil para visualizar las solicitudas de conexión de FluidNC, principalmente durante la configuración inicial de la red.
+La pantalla muestra parámetros clave como coordenadas, estado de interruptores y porcentaje de avance del mecanizado. Estos datos también pueden visualizarse en FluidNC desde un dispositivo móvil.
+
+Durante la configuración inicial de la red, la pantalla facilita la gestión de las solicitudes de conexión de FluidNC.
 
 <img src="https://github.com/user-attachments/assets/f0cf4b2c-43e7-4046-9a52-825954bb8942" alt="Descripción" width="800">
 
 ## Reanudar ▶️ Pausa ⏸ Stop⏹️
 
 * ### ▶️ _Reanudar_ 
-Reanuda un trabajo previamete pausado por el usuario, por el comando M0, o por la apertura de la puerta de seguridad. 
+Reanuda un mecanizado pausado por el usuario, el comando M0 o la apertura de la puerta de seguridad. 
 
 * ### ⏸ _Pausa_ 
-Pausa la ejecución de un mecanizado. Si está en movimiento, el cabezal desacelera hasta detenerse y luego queda inmovilizado hasta el usuario presione Reanudar ▶️. Sólo podrá ejecutar una pausa en los estado `Idle`, `Run` o `Jog`.  
+Pausa la ejecución del mecanizado. Si el cabezal está en movimiento, desacelera hasta detenerse y queda inmovilizado hasta que se presione Reanudar ▶️.
 
-**⚠️ Pausar el mecanizado, no detendrá el husillo ni el refrigerante. Sólo detendrá el movimiento. Si está usando un cabezal láser, sí lo apagará**
+✔ Solo es posible pausar en los estados Idle, Run o Jog.
+** ⚠️ La pausa no detiene el husillo ni el refrigerante, solo el movimiento. En cambio, si usas un cabezal láser, sí se apagará.** 
 
 * ### ⏹️ _Stop_ 
-Realiza una parada brusca, lo que hace que todo movimiento cese inmediatamente sin desaceleración, lo que puede provocar una posible pérdida de la posición. Detiene el husillo si `off_on_alarm` es verdadero en el archivo de configuración en la sección de del husillo. Entra en un estado de alarma crítica, del que solo se puede salir mediante un reinicio del firmware.
+Detiene inmediatamente la máquina sin desaceleración, lo que puede provocar una pérdida de posición.
+
+✔ Si off_on_alarm = true en el archivo de configuración, el husillo también se detendrá.  
+✔ MillingStation entra en un estado de alarma crítica, que solo puede restablecerse reiniciando el firmware.  
 
 <img src="https://github.com/user-attachments/assets/df1d344f-32ce-4fc0-a4f6-bedb4314ff7a" alt="Descripción" width="800">
 
-## Relay y LED de estado 🔌
-Presione el interruptor para activar o desactivar el relay que controla la carga externa. Un LED blanco situado al lado del interruptor le indicará el estado del relay. 
-
-Solo puede operar el relay con este interruptor en el estado `idle`. Esto es útil si tiene conectado al relay una aspiradora de polvo o algún accesorio que deba utilizar con frecuencia entre cada mecanizado.
-
-El relay también puede ser controlado por el código de fabricación, mediante los códigos auxiliares `M` de su Gcode. No podrá apagar el relay con el interruptor si fue activado por el código. Solo se podrá apagar con `M9` en sus líneas de código.
+## Relé y LED de estado 🔌
+✔ Presiona el interruptor para activar o desactivar el relé que controla la carga externa.  
+✔ Un LED blanco junto al interruptor indica el estado del relé.  
+✔ Solo se puede operar el relé manualmente cuando la máquina está en estado inactivo.  
+✔ También puedes controlar el relé desde el G-code mediante los comandos `M3`, `M4`, `M7` o `M8`, editando el archivo de configuración.   
+**⚠️ Si el relé fue activado por código, no podrá apagarse manualmente. Solo podrá desactivarse con el comando `M9`.**  
+**⚠️ Si el relé fue activado manualmente, no podrá apagarse con `M9`. Solo podrá desactivarse manualmente.**   
 
 <img src="https://github.com/user-attachments/assets/c000968e-7879-4d8d-aac4-5b7518968c11" alt="Descripción" width="800">
 
 ##  Macro 🛠️
-De forma predeterminada este botón no tiene ninguna función asignada. Pero puede asignarle la mayoría de los comandos de GCode y FluidNC, incluida la ejecución de un archivo desde la tarjeta SD. Si tiene más de un comando, sepárelos con un ampersand `&`.
+Por defecto, este botón no tiene ninguna función asignada. Sin embargo, puedes configurarlo para ejecutar comandos de G-Code o FluidNC, incluyendo la ejecución de archivos desde la tarjeta SD.
 
-**⚠️ El uso de `&` para dividir una línea en varios comandos de GCode solo funciona para líneas de inicio; no es una función general de GCode.**
-
-Las macros también se pueden definir por separado en la interfaz web , los colgantes y los remitentes de códigos G. Consulta la documentación sobre estos para obtener ayuda al respecto.
+✔ Si necesitas más de un comando, sepáralos con un ampersand `&`.  
+✔ Las macros también pueden definirse en la interfaz web, controles colgantes o remitentes de código G. Consulta la documentación para más detalles.  
+**⚠️ El uso de `&` solo es válido en líneas de inicio y no es una función general de G-Code.**  
 
 <img src="https://github.com/user-attachments/assets/96f21685-b630-4d1b-90b4-29449eba4223" alt="Descripción" width="800">
 
