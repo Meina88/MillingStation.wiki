@@ -27,10 +27,10 @@ FluidNC junto a MillingStation ofrecen un control preciso de husillos, cabezales
 
 ## **Accesorios incluidos:** 
 
-    ✅ Conectores  
-    ✅ Cable de alimentación  
-    ✅ Cable Ethernet STP  
-    ✅ PCB de terminación  
-    ✅ Memoria microSD  
-    ✅ Antena
+   ✅ Conectores  
+   ✅ Cable de alimentación  
+   ✅ Cable Ethernet STP  
+   ✅ PCB de terminación  
+   ✅ Memoria microSD  
+   ✅ Antena
 
