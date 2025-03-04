@@ -1,10 +1,10 @@
-###  Su seguridad primero
+###  Su seguridad primero🛡️
 
 Conecte siempre su MillingStation con el cable de alimentación provisto y a un tomacorriente homologado, con una puesta a tierra segura. 
 
 ###  Normas locales 📜 
 
-Asegúrese de que la instalación eléctrica cumpla todas las normas locales de su pais. 
+Asegúrese de que la instalación eléctrica cumpla todas las normas locales de su país. 
 
 ###  Puesta a tierra 🟢🟡
 
@@ -12,22 +12,21 @@ La puesta a tierra de su tomacorriente asegura un drenaje a tierra seguro de cua
 
 ###  Tomacorrientes 🔌
 
-Conecte su MillingStation a un tomacorrientes apto y en buenas condiciones. El contacto debe ser fime para evitar chispas o conexiones flojas. Debe garantizar el suministro seguro de 15A para tensiones de 110V y 10A para instalaciones de 220V.
+Conecte su MillingStation a un tomacorrientes apto y en buenas condiciones. El contacto debe ser firme para evitar chispas o conexiones flojas. Debe garantizar el suministro seguro de 15A para tensiones de 110V y 10A para instalaciones de 220V.
 
 ###  Disyuntores ⚡
 
-Asegúrese que la red donde conecta su MillingStation está equipada con un disyuntor. Este dispositivo asegura el corte de suministro en el caso de fugas de corriente a tierra, brindandole un alto nivel de seguridad eléctrica al operario.
+Asegúrese que la red donde conecta su MillingStation está equipada con un disyuntor. Este dispositivo asegura el corte de suministro en el caso de fugas de corriente a tierra, brindándole un alto nivel de seguridad eléctrica al operario.
 
 ###  Protector de sobrecargas ⚡
 
-Asegúrese que la red donde conecta su MillingStation está equipada con un protector térmico. Esto asegura el corte de suministro seguro en el caso de exesos de consumo producidos por cortocircuitos o fallas en algunas de las cargas, brindandole un alto nivel de seguridad eléctrica al operario.
+Asegúrese que la red donde conecta su MillingStation está equipada con un protector térmico. Esto asegura el corte de suministro seguro en el caso de excesos de consumo producidos por cortocircuitos o fallas en algunas de las cargas, brindándole un alto nivel de seguridad eléctrica al operario.
 
 ### Parada de emergencia 🚨
 
 Instale un pulsador de parada de emergencia homologado entre el cable de alimentación y el tomacorriente. Esto le permite un rápido accionar en caso de fallas que pongan en riesgo la seguridad del operario.
 
-** El botón _Stop_ ◻️ de su MillingStation no corta el suministro de energía. Sólo detiene los movimientos para evitar roturas o colisiones innecesarias.  
- Instale un pulsador de parada de emergencia🚨para cortar por completo el suministro de energía de manera rápida y efizaz.**
+**⚠️ El botón _Stop_ ◻️ de su MillingStation no corta el suministro de energía. Sólo detiene los movimientos para evitar roturas o colisiones innecesarias. Instale un pulsador de parada de emergencia🚨para cortar por completo el suministro de energía de manera rápida y eficaz.**
 
 ###  Uso de extintores 🧯	
 
