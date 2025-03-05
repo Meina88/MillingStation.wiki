@@ -1,55 +1,54 @@
-# 🌐 MillingStation
-¡Bienvenido a la wiki de MillingStation! Aquí encontrarás toda la información necesaria para comprender, contribuir y aprovechar al máximo este proyecto.
+# **MillingStation** 🌐 
+¡Bienvenido a la Wiki de MillingStation! Aquí encontrarás toda la información necesaria para poner en marcha tu máquina en unos pocos pasos. 
+
+## **Introducción** 🚀 
+
+MillingStation es un proyecto innovador enfocado en brindar soluciones de fácil implementación a entusiastas del tallado CNC, grabado o corte láser. A diferencia de la mayoría de los controladores del mercado, MillingStation agrupa en un mismo controlador:
+
+✅ Fuente de alimentación  
+✅ Tarjeta controladora principal, basada en ESP32  
+✅ Tarjeta controladora de motores paso a paso  
+✅ Panel de control frontal, con pantalla de datos  
+✅ Indicador luminoso de estados  
+✅ Indicador sonoro   
+✅ Relé de control de cargas de potencia  
+✅ Comunicación UART para control de variadores de frecuencia, controles colgantes y pantallas externas.    
+✅ Control PWM (0-5V) y analógico (0-10V)  
+✅ Control por software de hasta 6 cargas inductivas  
+✅ Integración con remitentes de G-Code vía USB como *UGS*, *LaserGRBL* o *LightBurn*,   
+✅ Compatible con [Easel](easel.com)  
 
 <div align="center">
       <img src="https://github.com/user-attachments/assets/577ad5f4-a14e-4b30-9a50-d2c60085e563" alt="Proyecto sin título (4)" width="150%">
 </div>
 
----
-
-## 🚀 **Introducción**
-MillingStation es un proyecto innovador enfocado en brindar soluciones de fácil implementación a entusiastas del CNC. Nuestro objetivo principal es reducir la brecha de acceso a tecnologías de fabricación computarizada. MillingStation es el primero de una serie de controladores para máquinas CNC de diferentes tamaños. Con esta versión queremos cubrir la demanda de máquinas de tamaño medio y ya estamos trabajando en versiones de mayor y menor potencia. 
 
 ---
 
 ## 🎯 **Objetivos del Proyecto**
-* Proveer hardware de alto rendimiento compatible con el firmware [FluidNC](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC
-* Brindar soporte técnico a usuarios de MillingStation  
-* Proveer servicio de diseño CAD/CAM a usuarios de MillingStation
+
+**Reducir la brecha de acceso a tecnologías de fabricación computarizada**  
+
+✅ Proveer hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC  
+✅ Brindar soporte técnico a usuarios de MillingStation    
+
 
 ---
 
 ## 📚 **Guías y Tutoriales**
-- [Configuración inicial](enlace_a_tutorial)
-- [Cómo contribuir](enlace_a_guia)
-- [Buenas prácticas](enlace_a_documentacion)
+- [Seguridad](enlace_a_tutorial)
+- [Configuración de WiFi](enlace_a_tutorial)
+- [Archivo de configuración](enlace_a_guia)
+- [Conexión](enlace_a_documentacion)
+- [Panel de control](enlace_a_documentacion)
 
----
+## 💪 Contribuciones:
 
-## 💡 **Preguntas Frecuentes (FAQs)**
-**¿Qué necesito para empezar?**  
-[Breve respuesta]
+_MillingStation_ no es un proyecto de hardware abierto. Sin embargo hay muchas formas de contribuir:
 
-**¿Cómo puedo contribuir al proyecto?**  
-[Breve respuesta]
+1. [Done](https://github.com/bdring/FluidNC?tab=readme-ov-file#donations) dinero a los desarrolladores de _FluidNC_ 💰
+2. Comparta su experiencia con _MillingStation_ en la comunidad de [Discord](https://discord.gg/4UhWD5gH) 🤝
+3. Comparta su setup y archivo de configuración 🚀
+4. Comparta sus proyectos en las redes sociales 🌐
 
-**¿A quién puedo contactar en caso de dudas?**  
-[Breve respuesta]
 
----
-
-## 👥 **Colaboradores**
-- **[Nombre del Colaborador 1]** - Rol (Ej. Desarrollador, Diseñador)
-- **[Nombre del Colaborador 2]** - Rol
-- ¡Y todos los que quieran sumarse!
-
----
-
-## 🔗 **Enlaces Útiles**
-- [Repositorio del Proyecto](enlace_al_repositorio)
-- [Documentación Oficial](enlace_a_la_documentacion)
-- [Comunidad y Soporte](enlace_al_forum)
-
----
-
-¿Tenés alguna otra sección específica que quieras agregar o algún detalle en particular? 😊
