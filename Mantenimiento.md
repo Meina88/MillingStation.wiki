@@ -1,6 +1,6 @@
 ## Filtro de partículas 🌫️
 
-MillingStation es altamente eficiente y, aun operando a máxima potencia, genera muy poco calor. Sin embargo, cuenta con un sistema de ventilación forzada de presión positiva que se activa cuando es necesario disipar el calor interno.
+_MillingStation_ es altamente eficiente y, aun operando a máxima potencia, genera muy poco calor. Sin embargo, cuenta con un sistema de ventilación forzada de presión positiva que se activa cuando es necesario disipar el calor interno.
 
 Para evitar la entrada de polvo a través de la toma de aire posterior, se ha incorporado un filtro de aire que debe limpiarse periódicamente, dependiendo del nivel de polvo en suspensión en el taller.
 
