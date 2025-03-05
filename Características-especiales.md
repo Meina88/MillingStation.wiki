@@ -1,4 +1,4 @@
-MillingStation está diseñada para operar con el firmware [FluidNC](http://wiki.fluidnc.com/), un software CNC de código abierto desarrollado específicamente para el microcontrolador ESP32 que equipa a MillingStation. Como evolución de Grbl_ESP32, FluidNC incorpora mejoras significativas en rendimiento y flexibilidad, ofreciendo una interfaz intuitiva y compatibilidad con una amplia variedad de máquinas CNC.
+MillingStation está diseñada para operar con el firmware [_FluidNC_](http://wiki.fluidnc.com/), un software CNC de código abierto desarrollado específicamente para el microcontrolador ESP32 que equipa a MillingStation. Como evolución de Grbl_ESP32, FluidNC incorpora mejoras significativas en rendimiento y flexibilidad, ofreciendo una interfaz intuitiva y compatibilidad con una amplia variedad de máquinas CNC.
 
 <img src="https://github.com/user-attachments/assets/0dc6bcfa-4a8d-451c-b998-eaf9e2040ae8" alt="Descripción" width="500">
 
