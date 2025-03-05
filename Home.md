@@ -15,9 +15,9 @@ MillingStation es un proyecto innovador enfocado en brindar soluciones de fácil
 ✅ Comunicación UART para control de variadores de frecuencia, controles colgantes y pantallas externas.    
 ✅ Control PWM (0-5V) y analógico (0-10V)  
 ✅ Control por software de hasta 6 cargas inductivas  
-✅ Entradas para 4 sensores
-✅ microSD extraíble
-✅ USB-C 
+✅ Entradas para 4 sensores  
+✅ microSD extraíble  
+✅ USB-C  
 ✅ Integración con remitentes de G-Code vía USB como *UGS*, *LaserGRBL* o *LightBurn*,   
 ✅ Compatible con [Easel](easel.com)  
 
@@ -31,8 +31,9 @@ MillingStation es un proyecto innovador enfocado en brindar soluciones de fácil
 
 **Reducir la brecha de acceso a tecnologías de fabricación computarizada**  
 
-✅ Proveer hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC  
-✅ Brindar soporte técnico a usuarios de MillingStation    
+✅ Proveer hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC.    
+
+✅ Brindar soporte técnico a usuarios de MillingStation.      
 
 ---
 
