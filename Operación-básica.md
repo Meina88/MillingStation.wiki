@@ -34,18 +34,18 @@ Durante la configuración inicial de la red, la pantalla facilita la gestión de
 ## Reanudar ▶️ Pausa ⏸ Stop⏹️
 
 * ### ▶️ _Reanudar_ 
-Reanuda un mecanizado pausado por el usuario, el comando M0 o la apertura de la puerta de seguridad. 
+Reanuda un mecanizado pausado por el usuario, el comando `M0` o la apertura de la puerta de seguridad. 
 
 * ### ⏸ _Pausa_ 
 Pausa la ejecución del mecanizado. Si el cabezal está en movimiento, desacelera hasta detenerse y queda inmovilizado hasta que se presione Reanudar ▶️.
 
 ✔ Solo es posible pausar en los estados Idle, Run o Jog.
-** ⚠️ La pausa no detiene el husillo ni el refrigerante, solo el movimiento. En cambio, si usas un cabezal láser, sí se apagará.** 
+** ⚠️ Una pausa no detiene el husillo ni el refrigerante, solo el movimiento. En cambio, si usas un cabezal láser, sí se apagará.** 
 
 * ### ⏹️ _Stop_ 
 Detiene inmediatamente la máquina sin desaceleración, lo que puede provocar una pérdida de posición.
 
-✔ Si off_on_alarm = true en el archivo de configuración, el husillo también se detendrá.  
+✔ Si `off_on_alarm = true` en el archivo de configuración, el husillo también se detendrá.  
 ✔ MillingStation entra en un estado de alarma crítica, que solo puede restablecerse reiniciando el firmware.  
 
 <img src="https://github.com/user-attachments/assets/df1d344f-32ce-4fc0-a4f6-bedb4314ff7a" alt="Descripción" width="800">
@@ -53,7 +53,7 @@ Detiene inmediatamente la máquina sin desaceleración, lo que puede provocar un
 ## Relé y LED de estado 🔌
 ✔ Presiona el interruptor para activar o desactivar el relé que controla la carga externa.  
 ✔ Un LED blanco junto al interruptor indica el estado del relé.  
-✔ Solo se puede operar el relé manualmente cuando la máquina está en estado inactivo.  
+✔ Solo se puede operar el relé manualmente cuando la máquina está en estado inactivo (Idle).  
 ✔ También puedes controlar el relé desde el G-code mediante los comandos `M3`, `M4`, `M7` o `M8`, editando el archivo de configuración.   
 **⚠️ Si el relé fue activado por código, no podrá apagarse manualmente. Solo podrá desactivarse con el comando `M9`.**  
 **⚠️ Si el relé fue activado manualmente, no podrá apagarse con `M9`. Solo podrá desactivarse manualmente.**   
