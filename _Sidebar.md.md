@@ -79,6 +79,6 @@
   - [Uso de extintore](https://github.com/Meina88/MillingStation/wiki/Seguridad#uso-de-extintores-)  
   - [Gafas de seguridad](https://github.com/Meina88/MillingStation/wiki/Seguridad#gafas-de-seguridad-)  
 
-- [WiFi[📶](https://github.com/Meina88/MillingStation/wiki/WiFi#configuraci%C3%B3n-de-wifi-)](https://github.com/Meina88/MillingStation/wiki/WiFi)  
+- [WiFi📶](https://github.com/Meina88/MillingStation/wiki/WiFi)  
   - [Configuración](https://github.com/Meina88/MillingStation/wiki/WiFi#configuraci%C3%B3n-de-wifi-)  
   - [Recomendación](https://github.com/Meina88/MillingStation/wiki/WiFi#recomendaci%C3%B3n-%EF%B8%8F)  
