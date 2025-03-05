@@ -28,7 +28,7 @@ Utilice el conector provisto con su MillingStation para conectar hasta 6 cargas 
 
 Utilice un conector M8 para conectar pantallas externas o controles colgantes compatibles con el protocolo de comunicación UART. La alimentación provista a través de los pines es de 24V y 300mA como máximo. Se recomienda el uso de conectores y cables blindados para una mejor estabilidad de la comunicación entre los dispositivos.   
 
-<img src="https://github.com/user-attachments/assets/824084a3-12bf-4b36-87ee-407c46ec50cd" alt="Descripción" width="800">
+<img src="https://github.com/user-attachments/assets/6b6b3f0b-9575-4faa-87e9-271fd3aafe86" alt="Descripción" width="800">
 
 ## Comunicación con variadores de frecuencia y módulos láser📟 
 
