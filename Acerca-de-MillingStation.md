@@ -34,5 +34,14 @@ FluidNC junto a MillingStation ofrecen un control preciso de husillos, cabezales
    ✅ Memoria microSD  
    ✅ Antena
 
+## **Imágenes** 📷
+
 <img src="https://github.com/user-attachments/assets/9b10ec5d-d50d-423c-ad38-ff3429992d03" alt="Descripción" width="500">
 <img src="https://github.com/user-attachments/assets/e4bff8ac-ddba-4eed-993e-bcff83161d45" alt="Descripción" width="800">
+<img src="https://github.com/user-attachments/assets/47e5574e-fe6e-40fa-8602-711fe5f55cea" alt="Descripción" width="800">
+<img src="https://github.com/user-attachments/assets/b68cc7c6-c6c0-45b9-b48f-e9e6a26cb570" alt="Descripción" width="800">
+<img src="https://github.com/user-attachments/assets/97290432-8d6d-47d9-8a2b-492d7716d5f1" alt="Descripción" width="800">
+<img src="https://github.com/user-attachments/assets/145e5bca-e670-4338-ad7b-8767168946be" alt="Descripción" width="800">
+<img src="https://github.com/user-attachments/assets/03f5bb44-641c-4dcc-986c-87b8387a3b80" alt="Descripción" width="800">
+
+
