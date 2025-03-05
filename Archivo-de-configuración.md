@@ -1,6 +1,6 @@
 ## Archivo de Configuración `.yaml` 📁
 
-Una de las mejores cualidades de _MillingStation_ es que, en conjunto con FluidNC, permite una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina, se utiliza un archivo de texto con extensión `.yaml`. 
+Una de las mejores cualidades de _MillingStation_ es que, en conjunto con [_FluidNC_](http://wiki.fluidnc.com/), permite una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina, se utiliza un archivo de texto con extensión `.yaml`. 
 
 ⚠️ La mayoría de los parámetros del archivo de configuración están relacionados con el hardware interno de _MillingStation_ y no debe modificarlos. Pero algunos deben ser editados para especificar parámetros que están relacionados con características propias de su máquina. 
 
@@ -32,20 +32,20 @@ Una de las mejores cualidades de _MillingStation_ es que, en conjunto con FluidN
 
 En la mayoría de los casos usted deberá modificar algunas líneas del archivo que acaba de descargar, como se detallará a continuación. Antes de modificar este archivo, **tenga en cuenta lo siguiente**:
 
-> ✅ Si quiere agregar o quitar secciones del archivo póngase en contacto con nuestro Soporte, abra una discusión en la comunidad de Discord, o investigue por su cuenta en la Wiki de FluidNC.  
+> ✅ Si quiere agregar o quitar secciones del archivo póngase en contacto con nuestro Soporte, abra una discusión en la comunidad de Discord, o investigue por su cuenta en la Wiki de [_FluidNC_](http://wiki.fluidnc.com/).  
 > ✅ Al editar el archivo, respete las sangrías. El formato `.yaml` utiliza sangrías con caracteres de espacio para crear una estructura de varios niveles.    
 > ✅ Las líneas que comienzan con `#` son comentarios. Se utilizan como notas para usted o para indicarle al firmware que ignore la línea. Cada comentario debe estar en su propia línea y se crean iniciando la línea con `#`. No se admiten comentarios después de un par clave-valor.  
-> ✅ Las claves no admitidas se ignorarán y se imprimirá un error al iniciar FluidNC como `[MSG:ERR: Ignored key]`. Si ve esto en lo que cree que es una clave válida, probablemente tenga un problema de sangría.  
+> ✅ Las claves no admitidas se ignorarán y se imprimirá un error al iniciar [_FluidNC_](http://wiki.fluidnc.com/) como `[MSG:ERR: Ignored key]`. Si ve esto en lo que cree que es una clave válida, probablemente tenga un problema de sangría.  
 > ✅ Agregue un espacio en blanco después de los dos puntos en la clave, como `steps_per_mm: 80`. No debe haber espacios en blanco después de los dos puntos para los parámetros de valor.  
 > ✅ No elimine la línea en blanco al final del archivo.    
 > ✅ La longitud del nombre del archivo , incluido ".yaml", no debe superar los 30 caracteres.    
-> ✅ FluidNC tiene un repositorio oficial con una gran cantidad de archivos de configuración para diferentes aplicaciones específicas que le pueden servir como guía para implementar algunas modificaciones a su archivo.  
+> ✅ [_FluidNC_](http://wiki.fluidnc.com/) tiene un repositorio oficial con una gran cantidad de archivos de configuración para diferentes aplicaciones específicas que le pueden servir como guía para implementar algunas modificaciones a su archivo.  
 
 
 ##  Stepping📈
 **⚠️No haga modificaciones en esta sección**
 
-Esta sección define cómo FluidNC controla los motores paso a paso.   
+Esta sección define cómo [_FluidNC_](http://wiki.fluidnc.com/) controla los motores paso a paso.   
 
 ``` 
 Stepping:
@@ -164,10 +164,10 @@ Entonces debe establecer `steps_per_mm: 40.740` como primera aproximación. En l
 
 Continuemos con los parámetros siguientes:    
 
-* `max_rate_mm_per_min:` máxima velocidad de movimiento en `mm/min`. Aunque el código de fabricación ordene a FluidNC mover el cabezal a velocidades superiores, el límite será `max_rate_mm_per_min:`. Establezca esta velocidad inicialmente en
+* `max_rate_mm_per_min:` máxima velocidad de movimiento en `mm/min`. Aunque el código de fabricación ordene a [_FluidNC_](http://wiki.fluidnc.com/) mover el cabezal a velocidades superiores, el límite será `max_rate_mm_per_min:`. Establezca esta velocidad inicialmente en
  `max_rate_mm_per_min: 500` aproximadamente, hasta que esté seguro de que todo marcha bien con su máquina. Luego establezca un valor máximo seguro para su aplicación.  
 
-* `acceleration_mm_per_sec2:`  máxima aceleración de movimiento en `mm/seg¨2`. Aunque el código de fabricación ordene a FluidNC mover el cabezal a aceleraciones superiores, el límite será `acceleration_mm_per_sec2:`. Establezca esta aceleración inicialmente en `acceleration_mm_per_sec2: 100` aproximadamente, hasta que esté seguro de que todo marcha bien con su máquina. Luego establezca un valor máximo seguro para su aplicación.
+* `acceleration_mm_per_sec2:`  máxima aceleración de movimiento en `mm/seg¨2`. Aunque el código de fabricación ordene a [_FluidNC_](http://wiki.fluidnc.com/) mover el cabezal a aceleraciones superiores, el límite será `acceleration_mm_per_sec2:`. Establezca esta aceleración inicialmente en `acceleration_mm_per_sec2: 100` aproximadamente, hasta que esté seguro de que todo marcha bien con su máquina. Luego establezca un valor máximo seguro para su aplicación.
 
 * `max_travel_mm:` es el máximo recorrido en esta dirección que puede recorrer el cabezal sin impactar en el extremo positivo. Es útil si habilita los limites virtuales: lea el siguiente ítem.
 
@@ -372,7 +372,7 @@ Huanyang:
  
  `off_on_alarm:`  Si se configura como verdadero, el husillo se apagará cuando se active una alarma. Si está utilizando una puerta de seguridad, es posible que desee habilitar esta opción porque la función Parking no funciona en el modo de alarma.
 
-💡 Revise esta sección de la Wiki de FluidNC para la definición de otros variadores de frecuencia. 
+💡 Revise esta sección de la Wiki de [_FluidNC_](http://wiki.fluidnc.com/) para la definición de otros variadores de frecuencia. 
 
 
 ## _Chip Select_ para Micro SD 💾
@@ -434,7 +434,7 @@ macros:
   after_unlock: g91
 ```
 
-`macro0:` define la función asociada al interruptor frontal ★. En este caso se definió que al presionar el interruptor, se iniciará un ciclo _homing_ ($H). Asigne la función que desee a este interruptor, según su aplicación. Lea esta sección de la Wiki de FluidNC para saber más de esta función. 
+`macro0:` define la función asociada al interruptor frontal ★. En este caso se definió que al presionar el interruptor, se iniciará un ciclo _homing_ ($H). Asigne la función que desee a este interruptor, según su aplicación. Lea esta sección de la Wiki de [_FluidNC_](http://wiki.fluidnc.com/) para saber más de esta función. 
 
 ## Condiciones de inicio🟢 
 
@@ -563,7 +563,7 @@ coolant:
 **⚠️No haga modificaciones en esta sección**
 
 Esta salida se encarga de generar una señal digital que sirve para el autoapagado de su _MillingStation_ 5 segundos después de activarse. Esto puede ser útil si quiere asegurarse que la máquina se apague luego de un largo mecanizado. 
-El autoapagado ocurrirá únicamente si FluidNC lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de M30) para que su máquina se apague automáticamente luego de finalizar un mecanizado.     
+El autoapagado ocurrirá únicamente si [_FluidNC_](http://wiki.fluidnc.com/) lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de M30) para que su máquina se apague automáticamente luego de finalizar un mecanizado.     
 
 ```
 user_outputs:
