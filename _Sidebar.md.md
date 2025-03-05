@@ -23,7 +23,7 @@
   - [Rápida configuración](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#configuraci%C3%B3n-adaptable-)  
   - [Interfaz flexible](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#interfaz-flexible-para-perif%C3%A9ricos-)  
 
-- [**Configuración de WiFi🛜**](https://github.com/Meina88/MillingStation/wiki/WiFi)  
+- [**Configuración de WiFi 🛜**](https://github.com/Meina88/MillingStation/wiki/WiFi)  
   - [Configuración](https://github.com/Meina88/MillingStation/wiki/WiFi#configuraci%C3%B3n-de-wifi-)  
   - [Recomendación](https://github.com/Meina88/MillingStation/wiki/WiFi#recomendaci%C3%B3n-%EF%B8%8F)  
 
