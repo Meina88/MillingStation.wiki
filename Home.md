@@ -15,13 +15,15 @@ MillingStation es un proyecto innovador enfocado en brindar soluciones de fácil
 ✅ Comunicación UART para control de variadores de frecuencia, controles colgantes y pantallas externas.    
 ✅ Control PWM (0-5V) y analógico (0-10V)  
 ✅ Control por software de hasta 6 cargas inductivas  
+✅ Entradas para 4 sensores
+✅ microSD extraíble
+✅ USB-C 
 ✅ Integración con remitentes de G-Code vía USB como *UGS*, *LaserGRBL* o *LightBurn*,   
 ✅ Compatible con [Easel](easel.com)  
 
 <div align="center">
       <img src="https://github.com/user-attachments/assets/577ad5f4-a14e-4b30-9a50-d2c60085e563" alt="Proyecto sin título (4)" width="150%">
 </div>
-
 
 ---
 
@@ -32,15 +34,14 @@ MillingStation es un proyecto innovador enfocado en brindar soluciones de fácil
 ✅ Proveer hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC  
 ✅ Brindar soporte técnico a usuarios de MillingStation    
 
-
 ---
 
 ## 📚 **Guías y Tutoriales**
-- [Seguridad](enlace_a_tutorial)
-- [Configuración de WiFi](enlace_a_tutorial)
-- [Archivo de configuración](enlace_a_guia)
-- [Conexión](enlace_a_documentacion)
-- [Panel de control](enlace_a_documentacion)
+- [Seguridad](https://github.com/Meina88/MillingStation/wiki/Seguridad)
+- [Configuración de WiFi](https://github.com/Meina88/MillingStation/wiki/WiFi)
+- [Archivo de configuración](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#archivo-de-configuraci%C3%B3n-yaml-)
+- [Conexión](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n)
+- [Panel de control](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica)
 
 ## 💪 Contribuciones:
 
