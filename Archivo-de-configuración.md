@@ -33,6 +33,7 @@ Una de las mejores cualidades de _MillingStation_ es que, en conjunto con [_Flui
 En la mayoría de los casos usted deberá modificar algunas líneas del archivo que acaba de descargar, como se detallará a continuación. Antes de modificar este archivo, **tenga en cuenta lo siguiente**:
 
 > ✅ Si quiere agregar o quitar secciones del archivo póngase en contacto con nuestro Soporte, abra una discusión en la comunidad de Discord, o investigue por su cuenta en la Wiki de [_FluidNC_](http://wiki.fluidnc.com/).  
+> ✅ No haga modificaciones en las líneas marcadas con ⛔. Estas funciones están directamente relacionadas con el hardware interno del controlador. Modificarlas, podría generar un mal funcionamiento de su _MillingStation_.  
 > ✅ Al editar el archivo, respete las sangrías. El formato `.yaml` utiliza sangrías con caracteres de espacio para crear una estructura de varios niveles.    
 > ✅ Las líneas que comienzan con `#` son comentarios. Se utilizan como notas para usted o para indicarle al firmware que ignore la línea. Cada comentario debe estar en su propia línea y se crean iniciando la línea con `#`. No se admiten comentarios después de un par clave-valor.  
 > ✅ Las claves no admitidas se ignorarán y se imprimirá un error al iniciar [_FluidNC_](http://wiki.fluidnc.com/) como `[MSG:ERR: Ignored key]`. Si ve esto en lo que cree que es una clave válida, probablemente tenga un problema de sangría.  
@@ -43,17 +44,16 @@ En la mayoría de los casos usted deberá modificar algunas líneas del archivo 
 
 
 ##  Stepping📈
-**⚠️No haga modificaciones en esta sección**
 
 Esta sección define cómo [_FluidNC_](http://wiki.fluidnc.com/) controla los motores paso a paso.   
 
 ``` 
 Stepping:
-  engine: I2S_STREAM
-  idle_ms: 250
-  pulse_us: 4
-  dir_delay_us: 1
-  disable_delay_us: 0
+  engine: I2S_STREAM⛔
+  idle_ms: 250⛔
+  pulse_us: 4⛔
+  dir_delay_us: 1⛔
+  disable_delay_us: 0⛔
 ```
 ##  Ejes🧮
 
@@ -71,32 +71,32 @@ La sección de configuración de cada eje tiene el aspecto que se muestra a cont
 axes:
   shared_stepper_disable_pin: NO_PIN
   x:
-    steps_per_mm: 80.000
-    max_rate_mm_per_min: 3000.000
-    acceleration_mm_per_sec2: 100.000
-    max_travel_mm: 830.000
+    steps_per_mm: 80.000 
+    max_rate_mm_per_min: 3000.000 
+    acceleration_mm_per_sec2: 100.000 
+    max_travel_mm: 830.000 
     soft_limits: false
     
     homing:
-      cycle: 2
-      positive_direction: false
-      mpos_mm: 0
-      feed_mm_per_min: 100.000
-      seek_mm_per_min: 1000.000
-      settle_ms: 500
-      seek_scaler: 1.100
-      feed_scaler: 1.100
+      cycle: 2 
+      positive_direction: false 
+      mpos_mm: 0 
+      feed_mm_per_min: 100.000 
+      seek_mm_per_min: 1000.000 
+      settle_ms: 500 
+      seek_scaler: 1.100 
+      feed_scaler: 1.100 
 
     motor0:
-      limit_neg_pin: NO_PIN
-      limit_pos_pin: NO_PIN
+      limit_neg_pin: NO_PIN 
+      limit_pos_pin: NO_PIN 
       limit_all_pin: gpio.32:low
       hard_limits: true
       pulloff_mm: 3.000
       tmc_5160:     
-        cs_pin: gpio.16
-        spi_index: 1   
-        r_sense_ohms: 0.1
+        cs_pin: gpio.16⛔
+        spi_index: 1⛔
+        r_sense_ohms: 0.1⛔
         run_amps: 2.3
         hold_amps: 0.5
         microsteps: 16
@@ -108,9 +108,9 @@ axes:
         run_mode: StealthChop
         homing_mode: StealthChop
         use_enable: false
-        step_pin: I2SO.9
-        direction_pin: I2SO.10
-        disable_pin: NO_PIN
+        step_pin: I2SO.9⛔
+        direction_pin: I2SO.10⛔
+        disable_pin: NO_PIN⛔
 ```  
 
 
@@ -225,11 +225,11 @@ Analicemos la configuración:
 motor0:
       limit_neg_pin: NO_PIN
       limit_pos_pin: NO_PIN
-      limit_all_pin: gpio.32:low
+      limit_all_pin: gpio.32:low⛔
       hard_limits: true
       pulloff_mm: 3.000
       tmc_5160:     
-        cs_pin: gpio.16
+        cs_pin: gpio.16⛔
         spi_index: 1   
         r_sense_ohms: 0.1
         run_amps: 2.3
@@ -243,9 +243,9 @@ motor0:
         run_mode: StealthChop
         homing_mode: StealthChop
         use_enable: false
-        step_pin: I2SO.9
-        direction_pin: I2SO.10
-        disable_pin: NO_PIN
+        step_pin: I2SO.9⛔
+        direction_pin: I2SO.10⛔
+        disable_pin: NO_PIN⛔
 ```
 
 * `motor0:` indica que procederemos a la configuración del motor `0`. Si el eje tiene dos motores, habrá otra configuración para el segundo motor llamada `motor1:` con los mismos parámetros que este. En este caso al tratarse del eje `X`, sólo se configura un único motor.  
@@ -304,25 +304,22 @@ ___
 
 ## Registros de desplazamiento🔀
 
-**⚠️No haga modificaciones en esta sección**    
-
 Define una sección I2S para el manejo de los registros de desplazamiento.
 ```
 i2so:
-  bck_pin: gpio.22
-  data_pin: gpio.21
-  ws_pin: gpio.17
+  bck_pin: gpio.22⛔
+  data_pin: gpio.21⛔
+  ws_pin: gpio.17⛔
 ```
 ## Comunicación con microSD y Drivers🔀  
-**⚠️No haga modificaciones en esta sección**  
 
 Establece un bus SPI para el manejo de la memoria microSD y los controladores _ADI Trinamic_. 
 
 ```
 spi:
-  miso_pin: gpio.19
-  mosi_pin: gpio.23
-  sck_pin: gpio.18
+  miso_pin: gpio.19⛔
+  mosi_pin: gpio.23⛔
+  sck_pin: gpio.18⛔
   ```
   
 ## Controles colgantes🎮 
@@ -331,23 +328,23 @@ Define una sección UART y su frecuencia de reportes para la comunicación bidir
 
  ```
 uart1:
-  txd_pin: gpio.14
-  rxd_pin: gpio.27
-  rts_pin: NO_PIN
+  txd_pin: gpio.14⛔
+  rxd_pin: gpio.27⛔
+  rts_pin: NO_PIN⛔
   baud: 9600
   mode: 8N1 
 
 uart_channel1:
   report_interval_ms: 75
-  uart_num: 1
+  uart_num: 1⛔
   ```
 
 ## Variadores de frecuencia (VFD) 📟 
 Define otra sección UART para la comunicación bidireccional con variadores de frecuencia, mediante estándar RS-485.
 ```
 uart2:
- txd_pin: gpio.13
- rxd_pin: gpio.4
+ txd_pin: gpio.13⛔
+ rxd_pin: gpio.4⛔
  baud: 9600
  mode: 8N1
  ```
@@ -376,7 +373,6 @@ Huanyang:
 
 
 ## _Chip Select_ para Micro SD 💾
-**⚠️No haga modificaciones en esta sección**
 
 Asigna un pin de selección _ChipSelect_ y la frecuencia del bus SPI para la comunicación con la microSD.  
 
@@ -384,8 +380,8 @@ Utilice memorias microSD de 8, 16 o 32 GB. Memorias mas grandes no se pueden for
 
 ```
  sdcard:
-  card_detect_pin: NO_PIN
-  cs_pin: gpio.5
+  card_detect_pin: NO_PIN⛔
+  cs_pin: gpio.5⛔
   frequency_hz: 400000
 ```
 ## Panel de control frontal🎛️
@@ -395,10 +391,10 @@ Asigna los GPIO de ESP32 a los diferentes interruptores del panel de control fro
 ```
 control:
   safety_door_pin: NO_PIN
-  reset_pin: gpio.34:low
-  feed_hold_pin: gpio.36:low
-  cycle_start_pin: gpio.39:low
-  macro0_pin: gpio.25:low
+  reset_pin: gpio.34:low⛔
+  feed_hold_pin: gpio.36:low⛔
+  cycle_start_pin: gpio.39:low⛔
+  macro0_pin: gpio.25:low⛔
  ```
 
 `safety_door_pin:` asigna un pin de ESP32 a una de las 4 entradas de _MillingStation_, que de forma predeterminada están asignadas a los límtes de final de carrera y a la sonda de palpado. 
@@ -484,15 +480,15 @@ Define la comunicación I2C para el control de la pantalla OLED frontal.
 
 ```
 i2c0:
-  sda_pin: gpio.2
-  scl_pin: gpio.15
+  sda_pin: gpio.2⛔
+  scl_pin: gpio.15⛔
 
 oled:
-  i2c_num: 0
-  i2c_address: 60
-  width: 128
-  height: 64
-  radio_delay_ms: 0
+  i2c_num: 0⛔
+  i2c_address: 60⛔
+  width: 128⛔
+  height: 64⛔
+  radio_delay_ms: 0⛔
   flip: false
   mirror: false
 ```
@@ -501,17 +497,15 @@ oled:
 
 ## Salida de estados🚦 
 
-**⚠️No haga modificaciones en esta sección**
-
 _MillingStation_ muestra el estado de funcionamiento de su máquina mediante 5 combinaciones de colores y patrones de iluminación en un anillo LED situado en el interruptor frontal de encendido. Esta sección define los pines de salida y el intervalo de reporte de los estados.
 
 ```
 status_outputs:
-  report_interval_ms: 500
-  idle_pin: I2SO.18
-  run_pin: I2SO.19
-  hold_pin: I2SO.20
-  alarm_pin: I2SO.17
+  report_interval_ms: 500⛔
+  idle_pin: I2SO.18⛔
+  run_pin: I2SO.19⛔
+  hold_pin: I2SO.20⛔
+  alarm_pin: I2SO.17⛔
 ```
 ## Control analógico de VFDs🎚️ 
 
@@ -522,9 +516,9 @@ Esta sección especifica control analógico de la velocidad de giro para variado
  forward_pin: NO_PIN
  reverse_pin: NO_PIN 
  pwm_hz: 5000
- output_pin: gpio.12
- enable_pin: NO_PIN
- direction_pin: NO_PIN
+ output_pin: gpio.12⛔
+ enable_pin: NO_PIN⛔
+ direction_pin: NO_PIN⛔
  disable_with_s0: false
  s0_with_disable: true
  spinup_ms: 2000
@@ -549,8 +543,6 @@ Esta sección especifica control analógico de la velocidad de giro para variado
 
 ## Niebla e inundación💨
 
-**⚠️No haga modificaciones en esta sección**
-
 Esta sección maneja el control de accesorios externos como aspiradoras de polovo, lubricantes, refrigerantes, o lo que usted decida conectar al conector de salida. Son controlados por M7 , M8 y M9 . Tradicionalmente se los llama niebla e inundación, pero muchas personas los usan para otras cosas, como extracción de polvo, etc. M9 apaga ambos.
 
 ```
@@ -560,12 +552,11 @@ coolant:
   delay_ms: 0
 ```
 ## Autoapagado🔌 
-**⚠️No haga modificaciones en esta sección**
 
 Esta salida se encarga de generar una señal digital que sirve para el autoapagado de su _MillingStation_ 5 segundos después de activarse. Esto puede ser útil si quiere asegurarse que la máquina se apague luego de un largo mecanizado. 
 El autoapagado ocurrirá únicamente si [_FluidNC_](http://wiki.fluidnc.com/) lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de M30) para que su máquina se apague automáticamente luego de finalizar un mecanizado.     
 
 ```
 user_outputs:
-  digital0_pin: I2SO.23 
+  digital0_pin: I2SO.23⛔ 
 ```
