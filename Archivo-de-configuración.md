@@ -1,8 +1,8 @@
 ## Archivo de Configuración `.yaml` 📁
 
-Una de las mejores cualidades de MillingStation es que, en conjunto con FluidNC, permite una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina, se utiliza un archivo de texto con extensión `.yaml`. 
+Una de las mejores cualidades de _MillingStation_ es que, en conjunto con FluidNC, permite una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina, se utiliza un archivo de texto con extensión `.yaml`. 
 
-⚠️ La mayoría de los parámetros del archivo de configuración están relacionados con el hardware interno de MillingStation y no debe modificarlos. Pero algunos deben ser editados para especificar parámetros que están relacionados con características propias de su máquina. 
+⚠️ La mayoría de los parámetros del archivo de configuración están relacionados con el hardware interno de _MillingStation_ y no debe modificarlos. Pero algunos deben ser editados para especificar parámetros que están relacionados con características propias de su máquina. 
 
 📑 Para facilitar la edición del archivo de configuración creamos una tabla con algunos archivos previamente editados. Por favor, elija el tipo de cabezal, la configuración de ejes, y descargue el `.yaml` más adecuado para su aplicación. Luego diríjase a la sección Modificando el archivo de configuración para continuar.
 
@@ -61,7 +61,7 @@ En esta sección se definen los parámetros de funcionamiento de cada uno de los
 
 * Si usted descarga un archivo de configuración para un sistema XYYZ, deberá configurar 3 ejes y 4 motores.  
 
-* Si descarga un archivo de configuración para un sistema XYZ deberá configurar 3 ejes y 3 motores, y deberá apagar el 4to controlador, utilizando el interruptor situado en la parte superior de su MillingStation.
+* Si descarga un archivo de configuración para un sistema XYZ deberá configurar 3 ejes y 3 motores, y deberá apagar el 4to controlador, utilizando el interruptor situado en la parte superior de su _MillingStation_.
 
 <img src="https://github.com/user-attachments/assets/1ded0674-026b-4c1d-b9ff-63dd73360389" alt="Descripción" width="500">
 
@@ -127,7 +127,7 @@ x:
     max_travel_mm: 830.000
     soft_limits: false
 ```
-* `steps_per_mm:` indica la cantidad de micropasos que debe girar el motor para completar un movimiento lineal de 1 mm. Primero debe saber cuántos micropasos tiene una vuelta completa de su motor. La mayoría de los motores paso a paso tienen 200 pasos por cada revolución completa (un paso cada 1,8°) pero los controladores de MillingStation pueden dividir esos pasos en 8, 16 o 32 micropasos, como veremos más adelante.
+* `steps_per_mm:` indica la cantidad de micropasos que debe girar el motor para completar un movimiento lineal de 1 mm. Primero debe saber cuántos micropasos tiene una vuelta completa de su motor. La mayoría de los motores paso a paso tienen 200 pasos por cada revolución completa (un paso cada 1,8°) pero los controladores de _MillingStation_ pueden dividir esos pasos en 8, 16 o 32 micropasos, como veremos más adelante.
 
 Un valor correcto para `steps_per_mm:` dependerá de las características de la transmisión de su máquina. 
 
@@ -260,7 +260,7 @@ Parámetros específicos del controlador TMC5160 que controlará al motor `X`:
 
 * `cs_pin:` define el pin GPIO de ESP32 para la comunicación SPI con el TMC5160.
 
-* `spi_index:` los 4 controladores de MillingStation están conectados en cadena. Para eso es necesario asignarle a cada uno un índice. Considere la siguiente tabla para asignar un índice a cada motor. 
+* `spi_index:` los 4 controladores de _MillingStation_ están conectados en cadena. Para eso es necesario asignarle a cada uno un índice. Considere la siguiente tabla para asignar un índice a cada motor. 
 
 | Configuración | Motor 1 (X) | Motor 2 (Y) | Motor 3 (Y) | Motor 4 (Z) |
 |:-------------:|:-----------:|:-----------:|:-----------:|:-----------:|
@@ -293,7 +293,7 @@ indicar un bloqueo. Si usted es un experto y desea experimentar con esta funció
 **Modos de Operación**
 
 * `run_mode:` el modo `StealthChop` utiliza el control de corriente basado en PWM, proporcionando un funcionamiento extremadamente silencioso. Es ideal para aplicaciones donde el ruido es un problema, como en impresoras 3D o dispositivos de escritorio. El modo `SpreadCycle` utiliza un control de corriente chopper con modulación híbrida que ofrece un rendimiento superior en dinámica y torque. Aunque es más ruidoso que StealthChop, proporciona una mejor capacidad de manejo de altas velocidades y una mayor respuesta dinámica.
-* `homing_mode:` define el modo de funcionamiento que utilizará el controlador durante el _homing_. `StealthChop` proporciona un _homing_ silencioso y necesita sensores físicos. Para explorar el modo `SpreadCycle` con `StallGuard`necesita hacer algunas modificaciones internas en su MillingStation. Considere esta opción sólo si es un experto. El _homing_ sin sensores es muy difícil de configurar y no tienen la precisión de los interruptores de final de carrera físicos. Póngase en contacto con Soporte para explorar esta opción.    
+* `homing_mode:` define el modo de funcionamiento que utilizará el controlador durante el _homing_. `StealthChop` proporciona un _homing_ silencioso y necesita sensores físicos. Para explorar el modo `SpreadCycle` con `StallGuard`necesita hacer algunas modificaciones internas en su _MillingStation_. Considere esta opción sólo si es un experto. El _homing_ sin sensores es muy difícil de configurar y no tienen la precisión de los interruptores de final de carrera físicos. Póngase en contacto con Soporte para explorar esta opción.    
 * `use_enable:` esto activa la utilización de la función de habilitación suave del chip. La habilitación se envía al chip a través de SPI.
 * `step_pin:` define el pin para el envío de STEP para controlar el movimiento del motor.
 * `direction_pin:` configura el pin para la señal de dirección (DIR) del motor.
@@ -380,7 +380,7 @@ Huanyang:
 
 Asigna un pin de selección _ChipSelect_ y la frecuencia del bus SPI para la comunicación con la microSD.  
 
-Utilice memorias microSD de 8, 16 o 32 GB. Memorias mas grandes no se pueden formatear en FAT32, solo en exFAT, lo cual las hace menos compatibles con el microcontrolador de MillingStation.
+Utilice memorias microSD de 8, 16 o 32 GB. Memorias mas grandes no se pueden formatear en FAT32, solo en exFAT, lo cual las hace menos compatibles con el microcontrolador de _MillingStation_.
 
 ```
  sdcard:
@@ -401,10 +401,10 @@ control:
   macro0_pin: gpio.25:low
  ```
 
-`safety_door_pin:` asigna un pin de ESP32 a una de las 4 entradas de MillingStation, que de forma predeterminada están asignadas a los límtes de final de carrera y a la sonda de palpado. 
+`safety_door_pin:` asigna un pin de ESP32 a una de las 4 entradas de _MillingStation_, que de forma predeterminada están asignadas a los límtes de final de carrera y a la sonda de palpado. 
 
 ## Sondas📏 
-Asigna los GPIO de ESP32 a las entradas de MillingStation
+Asigna los GPIO de ESP32 a las entradas de _MillingStation_.
 
 ```
 probe:
@@ -503,7 +503,7 @@ oled:
 
 **⚠️No haga modificaciones en esta sección**
 
-MillingStation muestra el estado de funcionamiento de su máquina mediante 5 combinaciones de colores y patrones de iluminación en un anillo LED situado en el interruptor frontal de encendido. Esta sección define los pines de salida y el intervalo de reporte de los estados.
+_MillingStation_ muestra el estado de funcionamiento de su máquina mediante 5 combinaciones de colores y patrones de iluminación en un anillo LED situado en el interruptor frontal de encendido. Esta sección define los pines de salida y el intervalo de reporte de los estados.
 
 ```
 status_outputs:
@@ -562,7 +562,7 @@ coolant:
 ## Autoapagado🔌 
 **⚠️No haga modificaciones en esta sección**
 
-Esta salida se encarga de generar una señal digital que sirve para el autoapagado de su MillingStation 5 segundos después de activarse. Esto puede ser útil si quiere asegurarse que la máquina se apague luego de un largo mecanizado. 
+Esta salida se encarga de generar una señal digital que sirve para el autoapagado de su _MillingStation_ 5 segundos después de activarse. Esto puede ser útil si quiere asegurarse que la máquina se apague luego de un largo mecanizado. 
 El autoapagado ocurrirá únicamente si FluidNC lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de M30) para que su máquina se apague automáticamente luego de finalizar un mecanizado.     
 
 ```
