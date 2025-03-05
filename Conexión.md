@@ -2,13 +2,13 @@ La siguiente imagen infográfica muestra un resumen de las funciones de cada per
 
 <img src="https://github.com/user-attachments/assets/4eb3d790-24ed-4d87-bcf5-a680d1b38e5b" alt="Descripción" width="800">
 
-**⚠️ Respete la guía de conexión para un funcionamiento óptimo de su MillingStation. Utilice únicamente los conectores provistos en el kit de conexión.**
+**⚠️ Respete la guía de conexión para un funcionamiento óptimo de su _MillingStation_. Utilice únicamente los conectores provistos en el kit de conexión.**
 
 ## Interruptor general y entrada de potencia🔌 
 
 Este conector recibe toda la energía que hará funcionar su máquina. Utilice el cable de alimentación normalizado provisto con los accesorios y asegúrese de que quede correctamente enchufado en el conector.  
 
-  **⚠️ Asegúrese de que el tomacorrientes donde conectará su MillingStation sea seguro y tenga puesta a tierra.** 
+  **⚠️ Asegúrese de que el tomacorrientes donde conectará su _MillingStation_ sea seguro y tenga puesta a tierra.** 
 
 <img src="https://github.com/user-attachments/assets/bcd4db74-5547-4745-91d9-7c0550b5867d" alt="Descripción" width="800">
 
@@ -20,7 +20,7 @@ Utilice un adaptador C14 universal para poder conectar su carga de potencia. Ase
 
 ## Salida de control de cargas inductivas🛠️
 
-Utilice el conector provisto con su MillingStation para conectar hasta 6 cargas inductivas de hasta 300mA cada una. Estas cargas se alimentan con una fuente aislada de 24V. Asegúrese de utilizar componentes compatibles con estos valores de tensión y corriente. 
+Utilice el conector provisto con su _MillingStation_ para conectar hasta 6 cargas inductivas de hasta 300mA cada una. Estas cargas se alimentan con una fuente aislada de 24V. Asegúrese de utilizar componentes compatibles con estos valores de tensión y corriente. 
 
 <img src="https://github.com/user-attachments/assets/8c4fbcfc-bdbc-4705-82f1-78853f91edf1" alt="Descripción" width="800">
 
@@ -34,13 +34,13 @@ Utilice un conector M8 para conectar pantallas externas o controles colgantes co
 
 Utilice el conector modular RJ45 para conectar variadores de frecuencia, cabezales láser, o cualquier dispositivo que se pueda controlar con PWM, DAC (0-10V) o Modbus RS485. Si va a usar PWM o DAC, utilice un simple cable UTP. Si va a utilizar un protocolo de comunicación Modbus RS485, considere utilizar un cable STP. El blindaje de este tipo de cables garantiza una conexión más estable y libre de interferencias. Utilice la PCB de terminación adjunta en el kit para facilitar la conexión a su dispositivo. Si utiliza cables blindados STP, conecte el borne Shield de la PCB de terminación a la Tierra de su dispositivo. 
 
-  **⚠️ El apantallamiento de la conexión no está conectado a la GND de MillingStation. Las interferencias solo se pueden descargar a la Tierra de su variador de frecuencia.** 
+  **⚠️ El apantallamiento de la conexión no está conectado a la GND de _MillingStation_. Las interferencias solo se pueden descargar a la Tierra de su variador de frecuencia.** 
 
 <img src="https://github.com/user-attachments/assets/d9dc80bd-b4db-4a09-8718-f2f0b44225ae" alt="Descripción" width="800">
 
 ## Entradas de señales digitales🎛️
 
-MillingStation tiene 4 entradas digitales para la conexión de sensores externos. De forma predeterminada, la asignación de salidas es la siguiente:
+_MillingStation_ tiene 4 entradas digitales para la conexión de sensores externos. De forma predeterminada, la asignación de salidas es la siguiente:
 
 | ⬛0V | 🟥24V |  🟢X  | ⬛0V | 🟥24V |   🟢Y   |
 |-----|-----|-----|-----|-----|-----------------|
@@ -54,7 +54,7 @@ Si desea asignar otras funciones a cada entrada, consulte esta sección.
 
 ## MicroSD💾
 
-MillingStation incluye una memoria MicroSD para alojar los códigos de fabricación y otros archivos para el funcionamiento de FluidNC. Asegúrese de usar siempre tarjetas SD de 8, 16 o 32 GB. Las memorias de mayor capacidad no permiten el formato FAT32 de manera nativa, lo que reduce la compatibilidad con el ESP32 y puede causar problemas de lectura y escritura de datos.
+_MillingStation_ incluye una memoria MicroSD para alojar los códigos de fabricación y otros archivos para el funcionamiento de _FluidNC_. Asegúrese de usar siempre tarjetas SD de 8, 16 o 32 GB. Las memorias de mayor capacidad no permiten el formato FAT32 de manera nativa, lo que reduce la compatibilidad con el ESP32 y puede causar problemas de lectura y escritura de datos.
 
 <img src="https://github.com/user-attachments/assets/8ae4b0f3-1040-41fa-a8ab-c6307eecee01" alt="Descripción" width="800">
 
@@ -66,19 +66,19 @@ Si durante la carga de un nuevo firmware ve  `Connecting .....___.....____.....`
 
 ## Reset🔄
 
-Presione este botón para reiniciar el microcontrolador principal de su MillingStation. El display frontal reflejará el reinicio 5 segundos después de presionarlo.
+Presione este botón para reiniciar el microcontrolador principal de su _MillingStation_. El display frontal reflejará el reinicio 5 segundos después de presionarlo.
 
 <img src="https://github.com/user-attachments/assets/70a4242e-bde6-4c01-9647-2ac247dacaac" alt="Descripción" width="800">
 
 ##  USB-C 🔗
 
-Ya sea para controlar su MillingStation con un remitente de Gcode antiguo o para cargar un nuevo firmware, utilice un cable USB-C de datos de alta calidad.
+Ya sea para controlar su _MillingStation_ con un remitente de Gcode antiguo o para cargar un nuevo firmware, utilice un cable USB-C de datos de alta calidad.
 
 <img src="https://github.com/user-attachments/assets/3332c1d4-1f65-4f6b-aa5a-c95b1756d1aa" alt="Descripción" width="800">
 
 ## Salidas de control de motores paso a paso🌀
 
-MillingStation está equipada con controladores ADI Trinamic 5160 para motores bipolares (4 cables). Para conectar los motores a cada conector, primero debe instalar los enchufes provistos en el kit de conexión, en cada cable de cada motor. 
+_MillingStation_ está equipada con controladores ADI Trinamic 5160 para motores bipolares (4 cables). Para conectar los motores a cada conector, primero debe instalar los enchufes provistos en el kit de conexión, en cada cable de cada motor. 
 
 <img src="https://github.com/user-attachments/assets/ade189a2-5e71-4dbf-8525-529b9e8a867e" alt="Descripción" width="800">
 
