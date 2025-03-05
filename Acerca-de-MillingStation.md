@@ -12,7 +12,7 @@ Desarrollado para su uso con [_FluidNC_](http://wiki.fluidnc.com/), _MillingStat
 🔸 **Fuente de alimentación secundaria aislada de 24V y 10W**  
 🔸 **Microcontrolador principal ESP32-WROOM-32U-H4**  
 🔸 **4 controladores paso a paso ADI Trinamic TMC5160 (3.1A RMS con picos de 4.4A)**  
-🔸 **Desarrollado para _FluidNC_**  
+🔸 **Desarrollado para [_FluidNC_](http://wiki.fluidnc.com/)**  
 🔸 **Comunicación UART para controles colgantes y pantallas externas**  
 🔸 **Comunicación con VFD:** PWM de 0-5V, DAC de 0-10V, RS485**   
 🔸 **Control PWM (0-5V) para cabezales láser**   
