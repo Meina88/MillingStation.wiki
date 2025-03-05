@@ -1,6 +1,4 @@
-_MillingStation_ fue diseñada para su operación con el firmware _FluidNC_. _FluidNC_ es un firmware CNC de código abierto, diseñado específicamente para el microcontrolador ESP32 que equipa a _MillingStation_. Este firmware es la evolución de Grbl_ESP32 e incorpora mejoras significativas en rendimiento y flexibilidad. Ofrece una interfaz intuitiva y la capacidad de operar una amplia variedad de máquinas CNC. 
-
-Si quiere conocer _FluidNC_ en profundidad, visite su [Wiki](http://wiki.fluidnc.com/).
+MillingStation está diseñada para operar con el firmware [FluidNC](http://wiki.fluidnc.com/), un software CNC de código abierto desarrollado específicamente para el microcontrolador ESP32 que equipa a MillingStation. Como evolución de Grbl_ESP32, FluidNC incorpora mejoras significativas en rendimiento y flexibilidad, ofreciendo una interfaz intuitiva y compatibilidad con una amplia variedad de máquinas CNC.
 
 <img src="https://github.com/user-attachments/assets/0dc6bcfa-4a8d-451c-b998-eaf9e2040ae8" alt="Descripción" width="500">
 
@@ -20,7 +18,7 @@ _MillingStation_ incluye un relé interno diseñado para manejar cargas externas
  El botón ★ del panel de control le permite ejecutar una función personalizada que debe definirse previamente en el archivo de configuración. De forma predeterminada, esta tecla no tiene ninguna función asignada. Esta tecla es útil para ejecutar acciones frecuentes como un ciclo de _homing_ o mover la máquina al origen de coordenadas. Consulte esta sección para asignarle una función a la tecla ★.
   
 ## Autoapagado 📴
-_MillingStation_ puede autoapagarse después de finalizar el mecanizado, si así lo desea. Puede probar esta característica enviando `M62 P0` en la zona de comandos de FluidNC, o agregando `M62 P0` en la penúltima fila de su Gcode, antes de `M30`. El controlador se apagará 5 segundos después de finalizar la ejecución del código. 
+_MillingStation_ puede autoapagarse después de finalizar el mecanizado, si así lo desea. Puede probar esta característica enviando `M62 P0` en la zona de comandos de [_FluidNC_](http://wiki.fluidnc.com/), o agregando `M62 P0` en la penúltima fila de su Gcode, antes de `M30`. El controlador se apagará 5 segundos después de finalizar la ejecución del código. 
 
 ## Control de cargas adicionales 🔌
 _MillingStation_ puede controlar hasta seis cargas inductivas externas de hasta 300 mA por línea. Esto le permite controlar pequeñas bombas de agua, luces o relés, haciendo uso de los comandos M o salidas digitales en su código de fabricación. Asigne estas salidas editando el archivo de configuración. 
