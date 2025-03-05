@@ -27,7 +27,7 @@ MillingStation es un proyecto innovador enfocado en brindar soluciones de fácil
 
 ---
 
-## 🎯 **Objetivos**
+## **Objetivos** 🎯 
 
 **Queremos reducir la brecha de acceso a tecnologías de fabricación computarizada:**  
 
@@ -37,14 +37,14 @@ MillingStation es un proyecto innovador enfocado en brindar soluciones de fácil
 
 ---
 
-## 📚 **Guías y Tutoriales**
+## **Guías y Tutoriales** 📚 
 - [Seguridad](https://github.com/Meina88/MillingStation/wiki/Seguridad)
 - [Configuración de WiFi](https://github.com/Meina88/MillingStation/wiki/WiFi)
 - [Archivo de configuración](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#archivo-de-configuraci%C3%B3n-yaml-)
 - [Conexión](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n)
 - [Panel de control](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica)
 
-## 💪 Contribuciones:
+## **Contribuciones** 💪 
 
 _MillingStation_ no es un proyecto de hardware abierto. Sin embargo hay muchas formas de contribuir:
 
