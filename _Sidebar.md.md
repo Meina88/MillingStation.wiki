@@ -1,10 +1,10 @@
-- [**Acerca de MillingStation ℹ️**](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation)  
+- [**Acerca de MillingStation**](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation) ℹ️ 
   - [Bienvenidos!](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation#bienvenidos-a-la-wiki-de-millingstation-)  
   - [Especificaciones técnicas](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation#especificaciones-t%C3%A9cnicas)  
   - [Accesorios incluidos](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation#accesorios-incluidos)  
   - [Imágenes](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation#im%C3%A1genes-)  
 
-- [**Características especiales ✅**](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales)  
+- [**Características especiales**](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales) ✅
   - [Todo en Uno](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#todo-en-uno-%EF%B8%8F)  
   - [Panel de control ](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#panel-de-control-%EF%B8%8F)  
   - [Cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#control-de-cargas-de-potencia-)  
@@ -14,7 +14,7 @@
   - [Montaje flexible](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#montaje-flexible-)  
   - [Confiablidad](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#confiablidad-%EF%B8%8F)  
 
-- [**Compatibilidad 🔀**](https://github.com/Meina88/MillingStation/wiki/Compatibilidad)  
+- [**Compatibilidad**](https://github.com/Meina88/MillingStation/wiki/Compatibilidad) 🔀
   - [Múltiples configuraciones](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#compatibilidad-con-m%C3%BAltiples-tipos-de-m%C3%A1quinas-cnc-%EF%B8%8F)  
   - [Cabezales](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#compatibilidad-con-m%C3%BAltiples-tipos-de-cabezales-%EF%B8%8F)  
   - [Motores paso a paso](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#motores-paso-a-paso-)  
@@ -24,11 +24,11 @@
   - [Rápida configuración](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#configuraci%C3%B3n-adaptable-)  
   - [Interfaz flexible](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#interfaz-flexible-para-perif%C3%A9ricos-)  
 
-- [**Configuración de WiFi 🛜**](https://github.com/Meina88/MillingStation/wiki/WiFi)  
+- [**Configuración de WiFi**](https://github.com/Meina88/MillingStation/wiki/WiFi) 🛜
   - [Configuración](https://github.com/Meina88/MillingStation/wiki/WiFi#configuraci%C3%B3n-de-wifi-)  
   - [Recomendación](https://github.com/Meina88/MillingStation/wiki/WiFi#recomendaci%C3%B3n-%EF%B8%8F)  
 
-- [**Archivo de configuración ⚙️**](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#archivo-de-configuraci%C3%B3n-yaml-)  
+- [**Archivo de configuración**](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#archivo-de-configuraci%C3%B3n-yaml-) ⚙️  
   - [Modificando el archivo de configuración](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#modificando-el-archivo-de-configuraci%C3%B3n-%EF%B8%8F)  
   - [Stepping](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#stepping)  
   - [Ejes](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#ejes)  
@@ -49,7 +49,7 @@
   - [Niebla e inundación](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#niebla-e-inundaci%C3%B3n)  
   - [Autoapagado](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#autoapagado)  
 
-- [**Conexión 🔌**](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n)  
+- [**Conexión**](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n)🔌  
   - [Entrada de potencia](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#interruptor-general-y-entrada-de-potencia)  
   - [Cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#salida-de-control-de-cargas-de-potencia)  
   - [Cargas inductivas](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#salida-de-control-de-cargas-inductivas%EF%B8%8F)  
@@ -62,7 +62,7 @@
   - [USB-C](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#usb-c-)  
   - [Motores paso a paso](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#salidas-de-control-de-motores-paso-a-paso)  
 
-- [**Operación básica 🎮**](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica)  
+- [**Operación básica**](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica) 🎮  
   - [Encendido](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#encendido-)  
   - [Indicador de estados](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#anillo-led-indicador-de-estado-)  
   - [Pantalla frontal](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#pantalla-frontal-)  
@@ -70,7 +70,7 @@
   - [Relé de potencia](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#rel%C3%A9-y-led-de-estado-)  
   - [Macro](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#macro-%EF%B8%8F)  
 
-- [**Seguridad ⚠️**](https://github.com/Meina88/MillingStation/wiki/Seguridad)  
+- [**Seguridad**](https://github.com/Meina88/MillingStation/wiki/Seguridad) ⚠️  
   - [Su seguridad primero](https://github.com/Meina88/MillingStation/wiki/Seguridad#su-seguridad-primero%EF%B8%8F)  
   - [Normas locales](https://github.com/Meina88/MillingStation/wiki/Seguridad#normas-locales-)  
   - [Puesta a tierra](https://github.com/Meina88/MillingStation/wiki/Seguridad#puesta-a-tierra-)  
@@ -81,6 +81,6 @@
   - [Uso de extintore](https://github.com/Meina88/MillingStation/wiki/Seguridad#uso-de-extintores-)  
   - [Gafas de seguridad](https://github.com/Meina88/MillingStation/wiki/Seguridad#gafas-de-seguridad-)  
 
-- [**Mantenimiento 🛠️**](https://github.com/Meina88/MillingStation/wiki/Mantenimiento)  
+- [**Mantenimiento**](https://github.com/Meina88/MillingStation/wiki/Mantenimiento) 🛠️  
   - [Filtro](https://github.com/Meina88/MillingStation/wiki/Mantenimiento#filtro-de-part%C3%ADculas-%EF%B8%8F)  
 
