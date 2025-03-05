@@ -70,7 +70,7 @@ Presione este botón para reiniciar el microcontrolador principal de su MillingS
 
 <img src="https://github.com/user-attachments/assets/70a4242e-bde6-4c01-9647-2ac247dacaac" alt="Descripción" width="800">
 
-##  USB-Cable🔗
+##  USB-C 🔗
 
 Ya sea para controlar su MillingStation con un remitente de Gcode antiguo o para cargar un nuevo firmware, utilice un cable USB-C de datos de alta calidad.
 
