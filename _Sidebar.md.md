@@ -1,4 +1,11 @@
 - [Acerca de MillingStation](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation)
+  -[Bienvenidos!](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation#bienvenidos-a-la-wiki-de-millingstation-) 
+  -[]()
+-[]()
+-[]()
+-[]()
+-[]()
+
 - [Características especiales](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales)
   - [Compatibilidad con FluidNC](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#compatibilidad-con-fluidnc)
   - [Todo en Uno](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#todo-en-uno)
