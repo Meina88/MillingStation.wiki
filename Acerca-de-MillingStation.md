@@ -4,8 +4,6 @@ MillingStation es un controlador avanzado, eficiente y robusto para routers CNC,
 FluidNC junto a MillingStation ofrecen un control preciso de husillos, cabezales láser, variadores de frecuencia, cargas de potencia, relés externos, controles colgantes, así como el uso de sondas e interruptores de final de carrera mecánicos, ópticos o magnéticos.
 
 <img src="https://github.com/user-attachments/assets/958928f3-280d-4cb0-abf8-c374652009b7" alt="Descripción" width="800">
-<img src="https://github.com/user-attachments/assets/9b10ec5d-d50d-423c-ad38-ff3429992d03" alt="Descripción" width="500">
-<img src="https://github.com/user-attachments/assets/e4bff8ac-ddba-4eed-993e-bcff83161d45" alt="Descripción" width="800">
 
 ## **Especificaciones técnicas:**
 
@@ -36,3 +34,5 @@ FluidNC junto a MillingStation ofrecen un control preciso de husillos, cabezales
    ✅ Memoria microSD  
    ✅ Antena
 
+<img src="https://github.com/user-attachments/assets/9b10ec5d-d50d-423c-ad38-ff3429992d03" alt="Descripción" width="500">
+<img src="https://github.com/user-attachments/assets/e4bff8ac-ddba-4eed-993e-bcff83161d45" alt="Descripción" width="800">
