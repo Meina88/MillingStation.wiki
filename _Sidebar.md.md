@@ -27,7 +27,7 @@
   - [Configuración](https://github.com/Meina88/MillingStation/wiki/WiFi#configuraci%C3%B3n-de-wifi-)  
   - [Recomendación](https://github.com/Meina88/MillingStation/wiki/WiFi#recomendaci%C3%B3n-%EF%B8%8F)  
 
-- [**Archivo de configuración 📄⚙️**](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#archivo-de-configuraci%C3%B3n-yaml-)  
+- [**Archivo de configuración ⚙️**](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#archivo-de-configuraci%C3%B3n-yaml-)  
   - [Modificando el archivo de configuración](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#modificando-el-archivo-de-configuraci%C3%B3n-%EF%B8%8F)  
   - [Stepping](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#stepping)  
   - [Ejes](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#ejes)  
