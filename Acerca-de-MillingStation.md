@@ -5,7 +5,7 @@ FluidNC junto a MillingStation ofrecen un control preciso de husillos, cabezales
 
 <img src="https://github.com/user-attachments/assets/958928f3-280d-4cb0-abf8-c374652009b7" alt="Descripción" width="800">
 
-## **Especificaciones técnicas:**
+## **Especificaciones técnicas ⚙️**
 
 🔸 **Alimentación principal:** 220V AC / 110V AC  
 🔸 **Fuente de alimentación primaria:** 24V, 350W  
@@ -25,7 +25,7 @@ FluidNC junto a MillingStation ofrecen un control preciso de husillos, cabezales
 🔸 **Peso:** 2.5 kg  
 🔸 **Montaje:** Horizontal o vertical  
 
-## **Accesorios incluidos:** 
+## **Accesorios incluidos 📦**
 
    ✅ Conectores  
    ✅ Cable de alimentación  
