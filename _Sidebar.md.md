@@ -24,7 +24,7 @@
   - [Niebla e inundación](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#niebla-e-inundaci%C3%B3n)  
   - [Autoapagado](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#autoapagado)  
 
--[Conexión](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n)  
+- [Conexión](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n)  
   - [Entrada de potencia](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#interruptor-general-y-entrada-de-potencia)  
   - [Cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#salida-de-control-de-cargas-de-potencia)  
   - [Cargas inductivas](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#salida-de-control-de-cargas-inductivas%EF%B8%8F)  
@@ -79,6 +79,6 @@
   - [Uso de extintore](https://github.com/Meina88/MillingStation/wiki/Seguridad#uso-de-extintores-)  
   - [Gafas de seguridad](https://github.com/Meina88/MillingStation/wiki/Seguridad#gafas-de-seguridad-)  
 
-- [WiFi](https://github.com/Meina88/MillingStation/wiki/WiFi)  
+- [WiFi[📶](https://github.com/Meina88/MillingStation/wiki/WiFi#configuraci%C3%B3n-de-wifi-)](https://github.com/Meina88/MillingStation/wiki/WiFi)  
   - [Configuración](https://github.com/Meina88/MillingStation/wiki/WiFi#configuraci%C3%B3n-de-wifi-)  
   - [Recomendación](https://github.com/Meina88/MillingStation/wiki/WiFi#recomendaci%C3%B3n-%EF%B8%8F)  
