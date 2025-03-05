@@ -27,9 +27,9 @@ MillingStation es un proyecto innovador enfocado en brindar soluciones de fácil
 
 ---
 
-## 🎯 **Objetivos del Proyecto**
+## 🎯 **Objetivos**
 
-**Reducir la brecha de acceso a tecnologías de fabricación computarizada**  
+**Queremos reducir la brecha de acceso a tecnologías de fabricación computarizada:**  
 
 ✅ Proveer hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC.    
 
