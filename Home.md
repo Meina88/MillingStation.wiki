@@ -1,16 +1,16 @@
 # **MillingStation** 🌐 
-¡Bienvenido a la Wiki de MillingStation! Aquí encontrará toda la información necesaria para poner en marcha su máquina en unos pocos pasos. 
+¡Bienvenido a la Wiki de _MillingStation_! Aquí encontrará toda la información necesaria para poner en marcha su máquina en unos pocos pasos. 
 
 ## **Introducción** 🚀 
 
-MillingStation es un proyecto innovador que ofrece soluciones de fácil implementación para entusiastas del tallado CNC, grabado y corte láser. A diferencia de la mayoría de los controladores del mercado, MillingStation integra en un solo dispositivo:
+_MillingStation_ es un proyecto innovador que ofrece soluciones de fácil implementación para entusiastas del tallado CNC, grabado y corte láser. A diferencia de la mayoría de los controladores del mercado, integra en un solo dispositivo:
 
 ✅ Fuente de alimentación  
 ✅ Tarjeta controladora principal, basada en ESP32  
-✅ Tarjeta controladora de motores paso a paso  
-✅ Panel de control frontal, con pantalla de datos  
-✅ Indicador luminoso de estados  
-✅ Indicador sonoro   
+✅ Tarjeta de controladores paso a paso
+✅ Panel de control frontal con display  
+✅ Indicador luminoso de estados RGB 
+✅ Indicador sonoro de alarmas   
 ✅ Relé de control de cargas de potencia  
 ✅ Comunicación UART para control de variadores de frecuencia, controles colgantes y pantallas externas.    
 ✅ Control PWM (0-5V) y analógico (0-10V)  
@@ -31,9 +31,9 @@ MillingStation es un proyecto innovador que ofrece soluciones de fácil implemen
 
 **Nuestro objetivo es facilitar el acceso a tecnologías de fabricación computarizada:**  
 
-✅ Ofrecer hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC.    
+✅ Ofreciendo hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC.    
 
-✅ Brindar soporte técnico a usuarios de MillingStation.      
+✅ Brindando soporte técnico a usuarios de MillingStation.      
 
 ---
 
