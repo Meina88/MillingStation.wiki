@@ -7,9 +7,9 @@ _MillingStation_ es un proyecto innovador que ofrece soluciones de fácil implem
 
 ✅ Fuente de alimentación  
 ✅ Tarjeta controladora principal, basada en ESP32  
-✅ Tarjeta de controladores paso a paso
+✅ Tarjeta de controladores paso a paso  
 ✅ Panel de control frontal con display  
-✅ Indicador luminoso de estados RGB 
+✅ Indicador luminoso de estados RGB  
 ✅ Indicador sonoro de alarmas   
 ✅ Relé de control de cargas de potencia  
 ✅ Comunicación UART para control de variadores de frecuencia, controles colgantes y pantallas externas.    
