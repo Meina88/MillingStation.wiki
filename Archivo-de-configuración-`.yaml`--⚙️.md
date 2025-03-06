@@ -1,5 +1,3 @@
-## Archivo de Configuración `.yaml` 📁
-
 Una de las mejores cualidades de _MillingStation_ es que, en conjunto con [_FluidNC_](http://wiki.fluidnc.com/), permite una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina, se utiliza un archivo de texto con extensión `.yaml`. 
 
 ⚠️ La mayoría de los parámetros del archivo de configuración están relacionados con el hardware interno de _MillingStation_ y no debe modificarlos. Pero algunos deben ser editados para especificar parámetros que están relacionados con características propias de su máquina. 
