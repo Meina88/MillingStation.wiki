@@ -40,7 +40,7 @@
       - [StallGuard](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#stallguard)
       - [TOFF](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#toff)
       - [Modos de Operación](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#modos-de-operaci%C3%B3n)
-    - [Registros de desplazamiento](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#registros-de-desplazamiento)  
+  - [Registros de desplazamiento](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#registros-de-desplazamiento)  
   - [Comunicaciones SPI](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#comunicaci%C3%B3n-con-microsd-y-drivers)  
   - [Comunicaciones UART 1](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#controles-colgantes)  
   - [Comunicaciones UART 2](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#variadores-de-frecuencia-vfd-)  
