@@ -267,28 +267,28 @@ Parámetros específicos del controlador TMC5160 que controlará al motor `X`:
 
 * `r_sense_ohms:` Este es el valor de la resistencia de detección de corriente que se utiliza con el controlador Trinamic. Es necesario para configurar la corriente.
 
-**Configuración de Corriente del Motor:**
+### **Configuración de Corriente del Motor:**
 * `run_amps:` establece la corriente RMS de fase para el motor `X` en Amperios. Seleccione este valor en función de las necesidades del motor `X` de su máquina.
 
 * `hold_amps:` establece la corriente en de fase en Amperios cuando el motor no está generando pasos. Esto reduce el consumo de energía y el calentamiento del motor.
 
-**Microstepping**
+### **Microstepping**
 
 * `microsteps:` Configura los micropasos por cada paso completo, proporcionando mayor suavidad en el movimiento. Elija entre 8, 16 o 32 micropasos. Una mayor cantidad de micropasos, generará un menor torque de retención, pero un funcionamiento más silencioso. Utilice 16 para obtener un equilibrio. 
 
-**StallGuard**
+### **StallGuard**
 
 * `stallguard:` StallGuard es una tecnología desarrollada por Trinamic que permite la detección de atascos o bloqueos del motor paso a paso sin necesidad de sensores externos. Es particularmente útil en aplicaciones donde no se pueden usar finales de carrera físicos o donde se desea implementar un _homing_ sin sensores. Un valor más alto hace que el sistema StallGuard sea menos sensible y requiere más par para
 indicar un bloqueo. Si usted es un experto y desea experimentar con esta función, consulte la hoja de datos de los controladores Trinamic5160 para obtener más detalles. De lo contrario, deje el valor en  `stallguard: 0`
 * `stallguard_debug:` permite monitorear en tiempo real algunos parámetros relacionados con la detección de atascos del motor. Si usted es un experto y desea experimentar con esta función, consulte la hoja de datos de los controladores Trinamic5160 para obtener más detalles. Configure `stallguard_debug: 0` si no va a utilizar esta función avanzada.  
 
-**TOFF**
+### **TOFF**
 
 * `toff_disable:`el toff en 0 indica que el chopper no está desactivado. Es decir, el chopper sigue operando y las salidas no estarán en alta impedancia.
 * `toff_stealthchop:`establece el tiempo de apagado del chopper (TOFF) cuando se usa el modo StealthChop. 
 * `toff_coolstep:` define el TOFF para el modo CoolStep.
 
-**Modos de Operación**
+### **Modos de Operación**
 
 * `run_mode:` el modo `StealthChop` utiliza el control de corriente basado en PWM, proporcionando un funcionamiento extremadamente silencioso. Es ideal para aplicaciones donde el ruido es un problema, como en impresoras 3D o dispositivos de escritorio. El modo `SpreadCycle` utiliza un control de corriente chopper con modulación híbrida que ofrece un rendimiento superior en dinámica y torque. Aunque es más ruidoso que StealthChop, proporciona una mejor capacidad de manejo de altas velocidades y una mayor respuesta dinámica.
 * `homing_mode:` define el modo de funcionamiento que utilizará el controlador durante el _homing_. `StealthChop` proporciona un _homing_ silencioso y necesita sensores físicos. Para explorar el modo `SpreadCycle` con `StallGuard`necesita hacer algunas modificaciones internas en su _MillingStation_. Considere esta opción sólo si es un experto. El _homing_ sin sensores es muy difícil de configurar y no tienen la precisión de los interruptores de final de carrera físicos. Póngase en contacto con Soporte para explorar esta opción.    
