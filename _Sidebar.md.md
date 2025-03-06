@@ -49,38 +49,38 @@
   - [Niebla e inundación](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#niebla-e-inundaci%C3%B3n)  
   - [Autoapagado](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#autoapagado)  
 
-- [**Conexión**](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n)🔌  
-  - [Entrada de potencia](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#interruptor-general-y-entrada-de-potencia)  
-  - [Cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#salida-de-control-de-cargas-de-potencia)  
-  - [Cargas inductivas](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#salida-de-control-de-cargas-inductivas%EF%B8%8F)  
-  - [Pantallas y colgantes](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#comunicaci%C3%B3n-con-controles-colgantes)  
-  - [VFDs y láseres](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#comunicaci%C3%B3n-con-variadores-de-frecuencia-y-m%C3%B3dulos-l%C3%A1ser)  
-  - [Sensores](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#entradas-de-se%C3%B1ales-digitales%EF%B8%8F)  
-  - [microSD](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#microsd) 
-  - [BOOT](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#modo-programaci%C3%B3n-boot)  
-  - [ENABLE](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#reset)  
-  - [USB-C](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#usb-c-)  
-  - [Motores paso a paso](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n#salidas-de-control-de-motores-paso-a-paso)  
+- [**Conexión**](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C)🔌  
+  - [Entrada de potencia](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#interruptor-general-y-entrada-de-potencia)  
+  - [Cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#salida-de-control-de-cargas-de-potencia)  
+  - [Cargas inductivas](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#salida-de-control-de-cargas-inductivas%EF%B8%8F)  
+  - [Pantallas y colgantes](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#comunicaci%C3%B3n-con-controles-colgantes)  
+  - [VFDs y láseres](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#comunicaci%C3%B3n-con-variadores-de-frecuencia-y-m%C3%B3dulos-l%C3%A1ser)  
+  - [Sensores](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#entradas-de-se%C3%B1ales-digitales%EF%B8%8F)  
+  - [microSD](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#microsd) 
+  - [BOOT](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#modo-programaci%C3%B3n-boot)  
+  - [ENABLE](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#reset)  
+  - [USB-C](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#usb-c-)  
+  - [Motores paso a paso](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#salidas-de-control-de-motores-paso-a-paso)  
 
-- [**Operación básica**](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica) 🎮  
-  - [Encendido](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#encendido-)  
-  - [Indicador de estados](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#anillo-led-indicador-de-estado-)  
-  - [Pantalla frontal](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#pantalla-frontal-)  
-  - [Reanudar, Pausa, Stop](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#reanudar-%EF%B8%8F-pausa--stop%EF%B8%8F)  
-  - [Relé de potencia](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#rel%C3%A9-y-led-de-estado-)  
-  - [Macro](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica#macro-%EF%B8%8F)  
+- [**Operación básica**](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE) 🎮  
+  - [Encendido](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE#encendido-)  
+  - [Indicador de estados](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE#anillo-led-indicador-de-estado-)  
+  - [Pantalla frontal](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE#pantalla-frontal-)  
+  - [Reanudar, Pausa, Stop](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE#reanudar-%EF%B8%8F-pausa--stop%EF%B8%8F)  
+  - [Relé de potencia](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE#rel%C3%A9-y-led-de-estado-)  
+  - [Macro](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE#macro-%EF%B8%8F)  
 
-- [**Seguridad**](https://github.com/Meina88/MillingStation/wiki/Seguridad) ⚠️  
-  - [Su seguridad primero](https://github.com/Meina88/MillingStation/wiki/Seguridad#su-seguridad-primero%EF%B8%8F)  
-  - [Normas locales](https://github.com/Meina88/MillingStation/wiki/Seguridad#normas-locales-)  
-  - [Puesta a tierra](https://github.com/Meina88/MillingStation/wiki/Seguridad#puesta-a-tierra-)  
-  - [Tomacorrientes ](https://github.com/Meina88/MillingStation/wiki/Seguridad#tomacorrientes-)  
-  - [Disyuntores ](https://github.com/Meina88/MillingStation/wiki/Seguridad#disyuntores-)  
-  - [Protector de sobrecargas](https://github.com/Meina88/MillingStation/wiki/Seguridad#protector-de-sobrecargas-)  
-  - [Parada de emergencia](https://github.com/Meina88/MillingStation/wiki/Seguridad#parada-de-emergencia-)  
-  - [Uso de extintore](https://github.com/Meina88/MillingStation/wiki/Seguridad#uso-de-extintores-)  
-  - [Gafas de seguridad](https://github.com/Meina88/MillingStation/wiki/Seguridad#gafas-de-seguridad-)  
+- [**Seguridad**](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F) ⚠️  
+  - [Su seguridad primero](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#su-seguridad-primero%EF%B8%8F)  
+  - [Normas locales](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#normas-locales-)  
+  - [Puesta a tierra](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#puesta-a-tierra-)  
+  - [Tomacorrientes](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#tomacorrientes-)  
+  - [Disyuntores](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#disyuntores-)  
+  - [Protector de sobrecargas](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#protector-de-sobrecargas-)  
+  - [Parada de emergencia](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#parada-de-emergencia-)  
+  - [Uso de extintores](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#uso-de-extintores-)  
+  - [Gafas de seguridad](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#gafas-de-seguridad-)  
 
-- [**Mantenimiento**](https://github.com/Meina88/MillingStation/wiki/Mantenimiento) 🛠️  
-  - [Filtro](https://github.com/Meina88/MillingStation/wiki/Mantenimiento#filtro-de-part%C3%ADculas-%EF%B8%8F)  
+- [**Mantenimiento**](https://github.com/Meina88/MillingStation/wiki/Mantenimiento-%F0%9F%9B%A0%EF%B8%8F) 🛠️  
+  - [Filtro](https://github.com/Meina88/MillingStation/wiki/Mantenimiento-%F0%9F%9B%A0%EF%B8%8F#filtro-de-part%C3%ADculas-%EF%B8%8F)  
 
