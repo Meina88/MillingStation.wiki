@@ -4,25 +4,25 @@
   - [Accesorios incluidos](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F#accesorios-incluidos-)  
   - [Imágenes](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F#im%C3%A1genes-)  
 
-- [**Características especiales**](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales) ✅
-  - [Todo en Uno](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#todo-en-uno-%EF%B8%8F)  
-  - [Panel de control ](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#panel-de-control-%EF%B8%8F)  
-  - [Cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#control-de-cargas-de-potencia-)  
-  - [Macros](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#macros-)  
-  - [Autoapagado](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#autoapagado-)  
-  - [Cargas inductivas](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#control-de-cargas-adicionales-)  
-  - [Montaje flexible](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#montaje-flexible-)  
-  - [Confiablidad](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales#confiablidad-%EF%B8%8F)  
+- [**Características especiales**](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85) ✅
+  - [Todo en Uno](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#todo-en-uno-%EF%B8%8F)  
+  - [Panel de control ](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#panel-de-control-%EF%B8%8F)  
+  - [Cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#control-de-cargas-de-potencia-)  
+  - [Macros](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#macros-)  
+  - [Autoapagado](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#autoapagado-)  
+  - [Cargas inductivas](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#control-de-cargas-adicionales-)  
+  - [Montaje flexible](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#montaje-flexible-)  
+  - [Confiablidad](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#confiablidad-%EF%B8%8F)  
 
-- [**Compatibilidad**](https://github.com/Meina88/MillingStation/wiki/Compatibilidad) 🔀
-  - [Múltiples configuraciones](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#compatibilidad-con-m%C3%BAltiples-tipos-de-m%C3%A1quinas-cnc-%EF%B8%8F)  
-  - [Cabezales](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#compatibilidad-con-m%C3%BAltiples-tipos-de-cabezales-%EF%B8%8F)  
-  - [Motores paso a paso](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#motores-paso-a-paso-)  
-  - [CAD/CAM](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#compatibilidad-con-softwares-cadcam-)  
-  - [Operación inalámbrica](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#operaci%C3%B3n-inal%C3%A1mbrica-)  
-  - [Alimentación flexible](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#alimentaci%C3%B3n-flexible-y-segura-)  
-  - [Rápida configuración](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#configuraci%C3%B3n-adaptable-)  
-  - [Interfaz flexible](https://github.com/Meina88/MillingStation/wiki/Compatibilidad#interfaz-flexible-para-perif%C3%A9ricos-)  
+- [**Compatibilidad**](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80) 🔀
+  - [Múltiples configuraciones](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#compatibilidad-con-m%C3%BAltiples-tipos-de-m%C3%A1quinas-cnc-%EF%B8%8F)  
+  - [Cabezales](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#compatibilidad-con-m%C3%BAltiples-tipos-de-cabezales-%EF%B8%8F)  
+  - [Motores paso a paso](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#motores-paso-a-paso-)  
+  - [CAD/CAM](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#compatibilidad-con-softwares-cadcam-)  
+  - [Operación inalámbrica](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#operaci%C3%B3n-inal%C3%A1mbrica-)  
+  - [Alimentación flexible](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#alimentaci%C3%B3n-flexible-y-segura-)  
+  - [Rápida configuración](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#configuraci%C3%B3n-adaptable-)  
+  - [Interfaz flexible](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#interfaz-flexible-para-perif%C3%A9ricos-)  
 
 - [**Configuración de WiFi**](https://github.com/Meina88/MillingStation/wiki/WiFi) 🛜
   - [Configuración](https://github.com/Meina88/MillingStation/wiki/WiFi#configuraci%C3%B3n-de-wifi-)  
