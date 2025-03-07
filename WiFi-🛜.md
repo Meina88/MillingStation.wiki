@@ -1,8 +1,16 @@
- ## Configuración de WiFi 📶
+### Configuración de WiFi 📶
 
-_MillingStation_ se envía con la versión más reciente de [_FluidNC_](http://wiki.fluidnc.com/) instalada. Si usted desea instalar otra versión, siga los pasos detallados [aquí](http://wiki.fluidnc.com/en/features/wifi-quick-start).
- 
+Para conectar por primera vez su _MillingStation_ a una Red WiFi, deberá establecer una conexión a una computadora mediante un cable USB-C de datos. Si al conectar el cable su PC no reconoce la unidad, revise lo siguiente:
 
+   **✔️Está usando un cable adecuado?**
+
+Algunos cables USB-C solo tienen la capacidad de transmitir energía pero no datos. Asegúrese de que el cable esté en buen estado y sea de buena calidad.
+
+   **✔️ Están instalados los controladores USB?..**
+
+Algunas computadoras instalan automáticamente los controladores de puerto serie al conectarlo. Si no lo detecta en su administrador de dispositivos, instale usted mismo los controladores desde este [enlace](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads).  
+
+Una vez que su computadora detecte a _MillingStation_ siga los pasos detallados [aquí](http://wiki.fluidnc.com/en/features/wifi-quick-start), para establecer su primera conexión a WiFi.    
 
 ### Recomendación ✍️
 
