@@ -30,7 +30,7 @@ Stepping:
   dir_delay_us: 1🔒
   disable_delay_us: 0🔒
 ```
-##  Ejes🧮
+##  Ejes 🅧🅨🅩
 
 En esta sección se definen los parámetros de funcionamiento de cada uno de los 4 controladores de motores paso a paso. Para el ejemplo se muestra la sección del archivo de configuración correspondiente a la configuración de los ejes, para una disposición XYYZ. 
 
