@@ -45,7 +45,8 @@
   - [Comunicaciones SPI](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#comunicaci%C3%B3n-con-microsd-y-drivers)  
   - [Comunicaciones UART 1](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#controles-colgantes)  
   - [Comunicaciones UART 2](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#variadores-de-frecuencia-vfd-)  
-  - [Control Digital de VFDs (Modbus RS-485)](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#definici%C3%B3n-de-vfds-para-el-control-rs-485-)  
+  - [Control Digital de VFDs (Modbus RS-485)](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#definici%C3%B3n-de-vfds-para-el-control-rs-485-) 
+  - [Control analógico de VFDs](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#control-anal%C3%B3gico-de-vfds%EF%B8%8F)  
   - [microSD](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#chip-select-para-micro-sd-)  
   - [Panel Frontal](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#panel-de-control-frontal%EF%B8%8F)  
   - [Sondas](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#sondas)  
@@ -54,7 +55,6 @@
   - [Parking](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#parking%F0%9F%85%BF%EF%B8%8F)  
   - [Display](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#display-frontal)  
   - [Estados](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#control-anal%C3%B3gico-de-vfds%EF%B8%8F)  
-  - [Control analógico de VFDs](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#control-anal%C3%B3gico-de-vfds%EF%B8%8F)  
   - [Niebla e inundación](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#niebla-e-inundaci%C3%B3n)  
   - [Autoapagado](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#autoapagado)  
 
