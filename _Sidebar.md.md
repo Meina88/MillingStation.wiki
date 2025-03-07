@@ -24,6 +24,7 @@
   - [Rápida configuración](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#configuraci%C3%B3n-adaptable-)  
   - [Interfaz flexible](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#interfaz-flexible-para-perif%C3%A9ricos-)  
 
+- [**Instalación de FluidNC**](https://github.com/Meina88/MillingStation/wiki/Instalaci%C3%B3n-de-FluidNC%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB) 👩‍💻
 - [**Configuración de WiFi**](https://github.com/Meina88/MillingStation/wiki/WiFi-%F0%9F%9B%9C) 🛜
   - [Configuración](https://github.com/Meina88/MillingStation/wiki/WiFi-%F0%9F%9B%9C#configuraci%C3%B3n-de-wifi-)  
   - [Recomendación](https://github.com/Meina88/MillingStation/wiki/WiFi-%F0%9F%9B%9C#recomendaci%C3%B3n-%EF%B8%8F)  
