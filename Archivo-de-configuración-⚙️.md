@@ -377,8 +377,7 @@ indicar un bloqueo. Si usted es un experto y desea experimentar con esta funció
 
 Hasta aquí hemos configurado la cinemática, el homing, y el único controlador paso a paso que hay en la dirección `X`. Para configurar los ejes y motores restantes proceda de igual forma.
 
-___
-## XYX vs XYYX ✏️
+### **XYX vs XYYX**
 
 Si su configuración es XYZ, es decir, con un único motor en la dirección `Y`, siga las siguientes tres instrucciones:
 
