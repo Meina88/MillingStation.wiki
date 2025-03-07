@@ -294,7 +294,7 @@ homing:
 
 Las configuraciones anteriores de _cinemática de movimiento_ y _homing_ configuran las propiedades para todos los motores de una misma dirección. Cuando tenemos dos motores en una dirección, como suele ser el caso del eje `Y`, entonces hay que proceder a configurar la dinámica de operación de cada motor. 
 
-Analicemos la configuración del motor 0 del eje `X` (único motor en esta dirección):
+Analicemos la configuración del `motor 0` del eje `X` (único motor en esta dirección):
 
 
 ```
