@@ -2,43 +2,20 @@ Una de las mejores cualidades de _MillingStation_ es que, en conjunto con [_Flui
 
 ⚠️ La mayoría de los parámetros del archivo de configuración están relacionados con el hardware interno de _MillingStation_ y no debe modificarlos. Pero algunos deben ser editados para especificar parámetros que están relacionados con características propias de su máquina. 
 
-📑 Para facilitar la edición del archivo de configuración creamos una tabla con algunos archivos previamente editados. Por favor, elija el tipo de cabezal, la configuración de ejes, y descargue el `.yaml` más adecuado para su aplicación. Luego diríjase a la sección Modificando el archivo de configuración para continuar.
-
-| Ejes | CC Spindle            | VFD (0-10V)                     | VFD (RS-485)                      | Láser             |
-|------|-----------------------|---------------------------------|-----------------------------------|-------------------|
-| XYYZ | XYYZ_CC.yaml          | -                               | -                                 | -                 |
-| XYYZ | -                     | XYYZ_Huanyang_0-10V.yaml         | XYYZ_Huanyang_RS-485.yaml         | -                 |
-| XYYZ | -                     | XYYZ_HuanyangP2_0-10V.yaml       | XYYZ_HuanyangP2_RS-485.yaml       |                   |
-| XYYZ | -                     | XYYZ_YL620-A_0-10V.yaml          | XYYZ_YL620-A_RS-485.yaml          | -                 |
-| XYYZ | -                     | XYYZ_H100_0-10V.yaml             | XYYZ_H100_RS-485.yaml             | -                 |
-| XYYZ | -                     | XYYZ_NowForever_0-10V.yaml       | XYYZ_NowForever_RS-485.yaml       | -                 |
-| XYYZ | -                     | XYYZ_SiemensV20_0-10V.yaml       | XYYZ_SiemensV20_RS-485.yaml       | -                 |
-| XYYZ | -                     | -                               | -                                 | XYYZ_Laser.yaml   |
-| XYZ  | XYYZ_CC.yaml          | -                               | -                                 | -                 |
-| XYZ  | -                     | XYZ_Huanyang_0-10V.yaml          | XYZ_Huanyang_RS-485.yaml          | -                 |
-| XYZ  | -                     | XYZ_HuanyangP2_0-10V.yaml        | XYZ_HuanyangP2_RS-485.yaml        |                   |
-| XYZ  | -                     | XYZ_YL620-A_0-10V.yaml           | XYZ_YL620-A_RS-485.yaml           | -                 |
-| XYZ  | -                     | XYZ_H100_0-10V.yaml              | XYZ_H100_RS-485.yaml              | -                 |
-| XYZ  | -                     | XYZ_NowForever_0-10V.yaml        | XYZ_NowForever_RS-485.yaml        | -                 |
-| XYZ  | -                     | XYZ_SiemensV20_0-10V.yaml        | XYZ_SiemensV20_RS-485.yaml        | -                 |
-| XYZ  | -                     | -                               | -                                 | XYZ_Laser.yaml   |
-
-
-
 ## Modificando el archivo de configuración ✏️
 
 
-En la mayoría de los casos usted deberá modificar algunas líneas del archivo que acaba de descargar, como se detallará a continuación. Antes de modificar este archivo, **tenga en cuenta lo siguiente**:
+En la mayoría de los casos usted deberá modificar algunas líneas del archivo de configuración, como se detallará a continuación. Antes de modificar este archivo, **tenga en cuenta lo siguiente**:
 
-> ✅ Si quiere agregar o quitar secciones del archivo póngase en contacto con nuestro Soporte, abra una discusión en la comunidad de Discord, o investigue por su cuenta en la Wiki de [_FluidNC_](http://wiki.fluidnc.com/).  
 > ✅ No haga modificaciones en las líneas marcadas con 🔒. Estas funciones están directamente relacionadas con el hardware interno del controlador. Modificarlas, podría generar un mal funcionamiento de su _MillingStation_.  
 > ✅ Al editar el archivo, respete las sangrías. El formato `.yaml` utiliza sangrías con caracteres de espacio para crear una estructura de varios niveles.    
 > ✅ Las líneas que comienzan con `#` son comentarios. Se utilizan como notas para usted o para indicarle al firmware que ignore la línea. Cada comentario debe estar en su propia línea y se crean iniciando la línea con `#`. No se admiten comentarios después de un par clave-valor.  
 > ✅ Las claves no admitidas se ignorarán y se imprimirá un error al iniciar [_FluidNC_](http://wiki.fluidnc.com/) como `[MSG:ERR: Ignored key]`. Si ve esto en lo que cree que es una clave válida, probablemente tenga un problema de sangría.  
 > ✅ Agregue un espacio en blanco después de los dos puntos en la clave, como `steps_per_mm: 80`. No debe haber espacios en blanco después de los dos puntos para los parámetros de valor.  
 > ✅ No elimine la línea en blanco al final del archivo.    
-> ✅ La longitud del nombre del archivo , incluido ".yaml", no debe superar los 30 caracteres.    
-> ✅ [_FluidNC_](http://wiki.fluidnc.com/) tiene un repositorio oficial con una gran cantidad de archivos de configuración para diferentes aplicaciones específicas que le pueden servir como guía para implementar algunas modificaciones a su archivo.  
+> ✅ La longitud del nombre del archivo , incluido ".yaml", no debe superar los 30 caracteres.  
+> ✅ Si quiere agregar o quitar secciones del archivo póngase en contacto con nuestro Soporte, abra una discusión en la comunidad de Discord, o investigue por su cuenta en la Wiki de [_FluidNC_](http://wiki.fluidnc.com/).    
+> ✅ [_FluidNC_](http://wiki.fluidnc.com/) tiene un [repositorio](https://github.com/bdring/fluidnc-config-files/tree/main/official) oficial con una gran cantidad de archivos de configuración para diferentes aplicaciones específicas que le pueden servir como guía para implementar algunas modificaciones a su archivo.
 
 
 ##  Stepping📈
@@ -55,48 +32,42 @@ Stepping:
 ```
 ##  Ejes🧮
 
-En esta sección se definen los parámetros de funcionamiento de cada uno de los 4 controladores de motores paso a paso. Para el ejemplo se muestra la configuración de uno solo de los motores (el motor del eje X).  
-
-* Si usted descarga un archivo de configuración para un sistema XYYZ, deberá configurar 3 ejes y 4 motores.  
-
-* Si descarga un archivo de configuración para un sistema XYZ deberá configurar 3 ejes y 3 motores, y deberá apagar el 4to controlador, utilizando el interruptor situado en la parte superior de su _MillingStation_.
-
-<img src="https://github.com/user-attachments/assets/1ded0674-026b-4c1d-b9ff-63dd73360389" alt="Descripción" width="500">
+En esta sección se definen los parámetros de funcionamiento de cada uno de los 4 controladores de motores paso a paso. Para el ejemplo se muestra la sección del archivo de configuración correspondiente a la configuración de los ejes, para una disposición XYYZ. 
 
 La sección de configuración de cada eje tiene el aspecto que se muestra a continuación:
 
 ```
 axes:
-  shared_stepper_disable_pin: NO_PIN
+  shared_stepper_disable_pin: NO_PIN🔒
   x:
-    steps_per_mm: 80.000 
-    max_rate_mm_per_min: 3000.000 
-    acceleration_mm_per_sec2: 100.000 
-    max_travel_mm: 830.000 
+    steps_per_mm: 80
+    max_rate_mm_per_min: 8000.000
+    acceleration_mm_per_sec2: 100.000
+    max_travel_mm: 830.000
     soft_limits: false
     
     homing:
-      cycle: 2 
-      positive_direction: false 
-      mpos_mm: 0 
-      feed_mm_per_min: 100.000 
-      seek_mm_per_min: 1000.000 
-      settle_ms: 500 
-      seek_scaler: 1.100 
-      feed_scaler: 1.100 
+      cycle: 2
+      positive_direction: false
+      mpos_mm: 0
+      feed_mm_per_min: 100.000
+      seek_mm_per_min: 1000.000
+      settle_ms: 500
+      seek_scaler: 1.100
+      feed_scaler: 1.100
 
     motor0:
-      limit_neg_pin: NO_PIN 
-      limit_pos_pin: NO_PIN 
-      limit_all_pin: gpio.32:low
+      limit_neg_pin: NO_PIN
+      limit_pos_pin: NO_PIN
+      limit_all_pin: gpio.32:low🔒
       hard_limits: true
       pulloff_mm: 3.000
       tmc_5160:     
         cs_pin: gpio.16🔒
         spi_index: 1🔒
-        r_sense_ohms: 0.1🔒
-        run_amps: 2.3
-        hold_amps: 0.5
+        r_sense_ohms: 0.075🔒
+        run_amps: 3.1
+        hold_amps: 1.5
         microsteps: 16
         stallguard: 0
         stallguard_debug: false
@@ -109,6 +80,110 @@ axes:
         step_pin: I2SO.9🔒
         direction_pin: I2SO.10🔒
         disable_pin: NO_PIN🔒
+
+  y:
+    steps_per_mm: 80
+    max_rate_mm_per_min: 8000.000
+    acceleration_mm_per_sec2: 100.000
+    max_travel_mm: 870.000
+    soft_limits: false
+    homing:
+      cycle: 2
+      positive_direction: false
+      mpos_mm: 0
+      feed_mm_per_min: 100.000
+      seek_mm_per_min: 1000.000
+      settle_ms: 500
+      seek_scaler: 1.100
+      feed_scaler: 1.100
+
+    motor0:
+      limit_neg_pin: NO_PIN
+      limit_pos_pin: NO_PIN
+      limit_all_pin: gpio.33:low🔒
+      hard_limits: true
+      pulloff_mm: 3.000
+      tmc_5160:        
+        spi_index: 2🔒
+        r_sense_ohms: 0.075🔒
+        run_amps: 3.1
+        hold_amps: 1.5
+        microsteps: 16
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: StealthChop
+        homing_mode: StealthChop
+        use_enable: false
+        step_pin: I2SO.7🔒
+        direction_pin: I2SO.8:low🔒
+        disable_pin: NO_PIN
+        
+    motor1:
+      limit_neg_pin: NO_PIN
+      limit_pos_pin: NO_PIN
+      limit_all_pin: NO_PIN
+      hard_limits: false
+      pulloff_mm: 3.000
+      tmc_5160:
+        spi_index: 3🔒
+        r_sense_ohms: 0.075🔒
+        run_amps: 3.1
+        hold_amps: 1.5
+        microsteps: 16
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: StealthChop
+        homing_mode: StealthChop
+        use_enable: false
+        step_pin: I2SO.4🔒
+        direction_pin: I2SO.5🔒
+        disable_pin: NO_PIN🔒
+
+  z:
+    steps_per_mm: 1600
+    max_rate_mm_per_min: 300.000
+    acceleration_mm_per_sec2: 50.000
+    max_travel_mm: 85.000
+    soft_limits: false
+    homing:
+      cycle: 1
+      positive_direction: true
+      mpos_mm: 85.000
+      feed_mm_per_min: 50.000
+      seek_mm_per_min: 100.000
+      settle_ms: 500
+      seek_scaler: 1.100
+      feed_scaler: 1.100
+
+    motor0:
+      limit_neg_pin: NO_PIN
+      limit_pos_pin: NO_PIN
+      limit_all_pin: gpio.26:low🔒
+      hard_limits: false
+      pulloff_mm: 5.000
+      tmc_5160:  
+        spi_index: 4🔒
+        r_sense_ohms: 0.15🔒
+        run_amps: 1.25🔒
+        hold_amps: 1.00
+        microsteps: 16
+        stallguard: 0
+        stallguard_debug: false
+        toff_disable: 0
+        toff_stealthchop: 5
+        toff_coolstep: 3
+        run_mode: StealthChop
+        homing_mode: StealthChop
+        use_enable: false
+        step_pin: I2SO.1🔒
+        direction_pin: I2SO.2🔒
+        disable_pin: NO_PIN
 ```  
 
 
@@ -116,7 +191,10 @@ Analicemos cada parte de este fragmento de código 🔍
 
 ### _Cinemática de movimiento_
 
-En esta sección se configura la naturaleza de los movimientos lineales que tendrán lugar en la dirección `X`, gracias a la rotación del motor 1, etiquetado como `X` para esta aplicación. 
+Antes de definir las propiedades de cada controlador paso a paso es necesario definir la mecánica de su máquina. Para la explicación asumimos que su máquina funciona bajo un sistema cartesiano XYZ. Si su máquina es diferente, lea esta [sección](http://wiki.fluidnc.com/en/config/kinematics). 
+
+Un motor deberá moverse de forma diferente si la transmisión de su máquina es por correa dentada, tornillo de bolillas recirculantes, o cremallera. Utilice la información técnica de su máquina para determinar los siguientes parámetros:  
+
 ```
 x:
     steps_per_mm: 80.000
@@ -214,9 +292,9 @@ homing:
 
 ### _Motor_
 
-Las configuraciones anteriores de Cinemática de movimiento y _homing_ configuran las propiedades para todos los motores de una misma dirección, en este caso la dirección `X`. A continuación se detalla la configuración individual del motor. Cuando tenemos dos motores en una dirección, como suele ser el caso del eje `Y`, entonces hay que proceder a configurar la dinámica de operación de cada motor. 
+Las configuraciones anteriores de _cinemática de movimiento_ y _homing_ configuran las propiedades para todos los motores de una misma dirección. Cuando tenemos dos motores en una dirección, como suele ser el caso del eje `Y`, entonces hay que proceder a configurar la dinámica de operación de cada motor. 
 
-Analicemos la configuración:
+Analicemos la configuración del motor 0 del eje `X` (único motor en esta dirección):
 
 
 ```
@@ -228,7 +306,7 @@ motor0:
       pulloff_mm: 3.000
       tmc_5160:     
         cs_pin: gpio.16🔒
-        spi_index: 1   
+        spi_index: 1🔒  
         r_sense_ohms: 0.1
         run_amps: 2.3
         hold_amps: 0.5
@@ -296,6 +374,47 @@ indicar un bloqueo. Si usted es un experto y desea experimentar con esta funció
 * `step_pin:` define el pin para el envío de STEP para controlar el movimiento del motor.
 * `direction_pin:` configura el pin para la señal de dirección (DIR) del motor.
 * `disable_pin:` indica si hay o no un pin asignado para deshabilitar el motor.
+
+Hasta aquí hemos configurado la cinemática, el homing, y el único controlador paso a paso que hay en la dirección `X`. Para configurar los ejes y motores restantes proceda de igual forma.
+
+___
+## XYX vs XYYX ✏️
+
+Si su configuración es XYZ, es decir, con un único motor en la dirección `Y`, siga las siguientes tres instrucciones:
+
+1. Comente la sección correspondiente al segundo motor del eje `Y` (motor 1) para que el firmware la ignore ignore, agregando `#` al inicio de cada línea :
+
+```
+#    motor1:
+#     limit_neg_pin: NO_PIN
+#     limit_pos_pin: NO_PIN
+#      limit_all_pin: NO_PIN
+#      hard_limits: false
+#      pulloff_mm: 3.000
+#      tmc_5160:
+#        spi_index: 3         
+#        r_sense_ohms: 0.075
+#        run_amps: 3.1
+#        hold_amps: 1.5
+#        microsteps: 16
+#        stallguard: 0
+#        stallguard_debug: false
+#        toff_disable: 0
+#        toff_stealthchop: 5
+#        toff_coolstep: 3
+#        run_mode: StealthChop
+#        homing_mode: StealthChop
+#        use_enable: false
+#        step_pin: I2SO.4
+#        direction_pin: I2SO.5
+#        disable_pin: NO_PIN
+
+```
+
+2. Cambie el índice SPI del motor Z de `spi_index: 4` a `spi_index: 3` 
+3. Apague el controlador N°4 utilizando el interruptor situado en la parte posterior de su _MillingStation_. Es necesario apagarlo para que se active la configuración XYZ.
+
+![Diapositiva19](https://github.com/user-attachments/assets/6be097ae-40bb-43a6-bc5f-b180440f9c81)
 
 ___
 
