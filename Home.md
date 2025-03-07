@@ -37,12 +37,12 @@ _MillingStation_ es un proyecto innovador que ofrece soluciones de fácil implem
 
 ---
 
-## **Guías y Tutoriales** 📚 
-- [Seguridad](https://github.com/Meina88/MillingStation/wiki/Seguridad)
-- [Configuración de WiFi](https://github.com/Meina88/MillingStation/wiki/WiFi)
-- [Archivo de configuración](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n#archivo-de-configuraci%C3%B3n-yaml-)
-- [Conexión](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n)
-- [Panel de control](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica)
+## **Primeros pasos** 📚 
+- [Seguridad](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F)
+- [Configuración de WiFi](https://github.com/Meina88/MillingStation/wiki/WiFi-%F0%9F%9B%9C)
+- [Archivo de configuración](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F)
+- [Conexión](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C)
+- [Panel de control](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE)
 
 ## **Contribuciones** 💪 
 
