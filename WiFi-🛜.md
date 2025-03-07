@@ -1,6 +1,6 @@
  ## Configuración de WiFi 📶
 
-_MillingStation_ se envía con la versión más reciente de [_FluidNC_](http://wiki.fluidnc.com/) instalada. Si usted desea instalar nuevamente [_FluidNC_](http://wiki.fluidnc.com/) o instalar su propia versión, siga los pasos detallados [aquí](http://wiki.fluidnc.com/en/features/wifi-quick-start). De lo contrario siga estas instrucciones: 
+_MillingStation_ se envía con la versión más reciente de [_FluidNC_](http://wiki.fluidnc.com/) instalada. Si usted desea instalar otra versión, siga los pasos detallados [aquí](http://wiki.fluidnc.com/en/features/wifi-quick-start). De lo contrario siga estas instrucciones: 
  
 [_FluidNC_](http://wiki.fluidnc.com/), tiene la capacidad de conectarse a una red WiFi de dos formas:
 
