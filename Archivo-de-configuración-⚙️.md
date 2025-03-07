@@ -379,7 +379,7 @@ Hasta aquí hemos configurado la cinemática, el homing, y el único controlador
 
 ### **XYX vs XYYX**
 
-Si su configuración es XYZ, es decir, con un único motor en la dirección `Y`, siga las siguientes tres instrucciones:
+Si su configuración es XYZ, es decir, con un único motor en la dirección `Y`, siga las siguientes instrucciones:
 
 1. Comente la sección correspondiente al segundo motor del eje `Y` (motor 1) para que el firmware la ignore, agregando `#` al inicio de cada línea, o simplemente elimínela:
 
@@ -426,6 +426,7 @@ direction_pin: I2SO.5
 
 ![Diapositiva19](https://github.com/user-attachments/assets/6be097ae-40bb-43a6-bc5f-b180440f9c81)
 
+💡 _No olvide reconfigurar la cinemática del nuevo eje y la dinámica del controlador paso a paso para esta nueva dirección._
 ___
 
 
