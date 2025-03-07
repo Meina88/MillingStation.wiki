@@ -381,7 +381,7 @@ Hasta aquí hemos configurado la cinemática, el homing, y el único controlador
 
 Si su configuración es XYZ, es decir, con un único motor en la dirección `Y`, siga las siguientes tres instrucciones:
 
-1. Comente la sección correspondiente al segundo motor del eje `Y` (motor 1) para que el firmware la ignore ignore, agregando `#` al inicio de cada línea :
+1. Comente la sección correspondiente al segundo motor del eje `Y` (motor 1) para que el firmware la ignore, agregando `#` al inicio de cada línea :
 
 ```
 #    motor1:
@@ -411,7 +411,7 @@ Si su configuración es XYZ, es decir, con un único motor en la dirección `Y`,
 ```
 
 2. Cambie el índice SPI del motor Z de `spi_index: 4` a `spi_index: 3` 
-3. Apague el controlador N°4 utilizando el interruptor situado en la parte posterior de su _MillingStation_. Es necesario apagarlo para que se active la configuración XYZ.
+3. Apague el cuarto controlador utilizando el interruptor situado en la parte posterior de su _MillingStation_. Es necesario apagarlo para que se active la configuración XYZ.
 
 ![Diapositiva19](https://github.com/user-attachments/assets/6be097ae-40bb-43a6-bc5f-b180440f9c81)
 
