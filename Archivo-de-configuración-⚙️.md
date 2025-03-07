@@ -499,6 +499,39 @@ Huanyang:
 
 💡 Revise esta sección de la Wiki de [_FluidNC_](http://wiki.fluidnc.com/) para la definición de otros variadores de frecuencia. 
 
+## Control analógico de VFDs🎚️ 
+
+Esta sección especifica control analógico de la velocidad de giro para variadores de frecuencia, como así también sentido de giro FOR y REV. y otras características de control. 
+
+```
+10V:
+ forward_pin: NO_PIN
+ reverse_pin: NO_PIN 
+ pwm_hz: 5000
+ output_pin: gpio.12🔒
+ enable_pin: NO_PIN🔒
+ direction_pin: NO_PIN🔒
+ disable_with_s0: false
+ s0_with_disable: true
+ spinup_ms: 2000
+ spindown_ms: 2000
+ tool_num: 0
+ speed_map: 0=0.000% 0=25% 6000=25% 12000=49.458% 23000=94.521% 24000=100.000%
+ off_on_alarm: true
+```
+
+`forward_pin:` establece el pin de ESP32 que controla la activación del husillo en sentido horario. Este es el sentido de giro normal para la mayoría de las operaciones de corte, donde la herramienta corta al avanzar.   
+`reverse_pin:` establece el pin de ESP32 que controla la activación del husillo en sentido antihorario. Esta característica se con poca frecuencia para algunas operaciones de fresado. 
+`pwm_hz:` define la frecuencia de la señal PWM  
+`output_pin:` define el pin de salida de la señal PWM  
+`enable_pin:` se puede usar como pin de habilitación  
+`direction_pin:`  
+`disable_with_s0:` de forma predeterminada, la desactivación del husillo está controlada por M5. Si también desea que se desactive cuando la velocidad se establece en 0 (S0), configure esta opción como `disable_with_s0: true`.  
+`s0_with_disable:` de forma predeterminada, la señal de velocidad se controla mediante el valor de velocidad. Permanecerá activa incluso en el modo M5. Si desea que pase al valor S0 con M5, configure esta opción como `s0_with_disable: true`.  
+`spinup_ms:` establece el tiempo que la máquina va a esperar para que el husillo alcance la velocidad configurada antes de seguir con el próximo comando GCode. 
+`spindown_ms:` define cuánto tiempo va a esperar la máquina para asegurarse de que el husillo haya reducido su velocidad hasta detenerse completamente o alcanzar la nueva velocidad establecida cuando el comando de RPM disminuye.  
+`speed_map:` relaciona las RPM deseadas con el porcentaje de la señal de salida. Le permite establecer puntos específicos para ajustar la curva de respuesta del husillo. Es muy útil cuando el husillo o el VFD no tienen una respuesta perfectamente lineal al control de velocidad. Puede evitar que el husillo funcione a velocidades muy bajas o muy altas, ajustando la respuesta de la señal, especialmente útil cuando el VFD o el controlador del husillo tienen rangos de operación específicos. 
+`off_on_alarm:` define si el husillo se debe apagar automáticamente cuando la máquina entra en un estado de alarma.  
 
 ## _Chip Select_ para Micro SD 💾
 
@@ -510,7 +543,7 @@ Utilice memorias microSD de 8, 16 o 32 GB. Memorias mas grandes no se pueden for
  sdcard:
   card_detect_pin: NO_PIN🔒
   cs_pin: gpio.5🔒
-  frequency_hz: 400000
+  frequency_hz: 400000🔒
 ```
 ## Panel de control frontal🎛️
 
@@ -635,40 +668,6 @@ status_outputs:
   hold_pin: I2SO.20🔒
   alarm_pin: I2SO.17🔒
 ```
-## Control analógico de VFDs🎚️ 
-
-Esta sección especifica control analógico de la velocidad de giro para variadores de frecuencia, como así también sentido de giro FOR y REV. y otras características de control. 
-
-```
-10V:
- forward_pin: NO_PIN
- reverse_pin: NO_PIN 
- pwm_hz: 5000
- output_pin: gpio.12🔒
- enable_pin: NO_PIN🔒
- direction_pin: NO_PIN🔒
- disable_with_s0: false
- s0_with_disable: true
- spinup_ms: 2000
- spindown_ms: 2000
- tool_num: 0
- speed_map: 0=0.000% 0=25% 6000=25% 12000=49.458% 23000=94.521% 24000=100.000%
- off_on_alarm: true
-```
-
-`forward_pin:` establece el pin de ESP32 que controla la activación del husillo en sentido horario. Este es el sentido de giro normal para la mayoría de las operaciones de corte, donde la herramienta corta al avanzar.   
-`reverse_pin:` establece el pin de ESP32 que controla la activación del husillo en sentido antihorario. Esta característica se con poca frecuencia para algunas operaciones de fresado. 
-`pwm_hz:` define la frecuencia de la señal PWM  
-`output_pin:` define el pin de salida de la señal PWM  
-`enable_pin:` se puede usar como pin de habilitación  
-`direction_pin:`  
-`disable_with_s0:` de forma predeterminada, la desactivación del husillo está controlada por M5. Si también desea que se desactive cuando la velocidad se establece en 0 (S0), configure esta opción como `disable_with_s0: true`.  
-`s0_with_disable:` de forma predeterminada, la señal de velocidad se controla mediante el valor de velocidad. Permanecerá activa incluso en el modo M5. Si desea que pase al valor S0 con M5, configure esta opción como `s0_with_disable: true`.  
-`spinup_ms:` establece el tiempo que la máquina va a esperar para que el husillo alcance la velocidad configurada antes de seguir con el próximo comando GCode. 
-`spindown_ms:` define cuánto tiempo va a esperar la máquina para asegurarse de que el husillo haya reducido su velocidad hasta detenerse completamente o alcanzar la nueva velocidad establecida cuando el comando de RPM disminuye.  
-`speed_map:` relaciona las RPM deseadas con el porcentaje de la señal de salida. Le permite establecer puntos específicos para ajustar la curva de respuesta del husillo. Es muy útil cuando el husillo o el VFD no tienen una respuesta perfectamente lineal al control de velocidad. Puede evitar que el husillo funcione a velocidades muy bajas o muy altas, ajustando la respuesta de la señal, especialmente útil cuando el VFD o el controlador del husillo tienen rangos de operación específicos. 
-`off_on_alarm:` define si el husillo se debe apagar automáticamente cuando la máquina entra en un estado de alarma.  
-
 ## Niebla e inundación💨
 
 Esta sección maneja el control de accesorios externos como aspiradoras de polovo, lubricantes, refrigerantes, o lo que usted decida conectar al conector de salida. Son controlados por M7 , M8 y M9 . Tradicionalmente se los llama niebla e inundación, pero muchas personas los usan para otras cosas, como extracción de polvo, etc. M9 apaga ambos.
