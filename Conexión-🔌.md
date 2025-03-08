@@ -78,8 +78,10 @@ Ya sea para controlar su _MillingStation_ con un remitente de Gcode antiguo o pa
 
 ## Salidas de control de motores paso a paso🌀
 
+Asegúrese de haber configurado correctamente la dinámica de funcionamiento de cada uno de los controladores paso a paso, antes de proceder a la conexión. Visite esta [sección](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#motor) para editar el archivo de configuración.  
 _MillingStation_ está equipada con controladores ADI Trinamic 5160 para motores bipolares (4 cables). Para conectar los motores a cada conector, primero debe instalar los enchufes provistos en el kit de conexión, en cada cable de cada motor. 
 
+<img src="https://github.com/user-attachments/assets/88d99b9b-4a46-4625-a33c-2532c0c12001" alt="Descripción" width="400">
 <img src="https://github.com/user-attachments/assets/ade189a2-5e71-4dbf-8525-529b9e8a867e" alt="Descripción" width="800">
 
 La mayoría de los motores tienen una codificación de colores para identificar los cables de cada bobina:
