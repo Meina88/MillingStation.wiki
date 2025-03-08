@@ -432,7 +432,7 @@ direction_pin: I2SO.5
 ___
 
 
-## Registros de desplazamiento🔀
+## Registros de desplazamiento 🔀
 
 Define una sección I2S para el manejo de los registros de desplazamiento.
 ```
@@ -441,7 +441,7 @@ i2so:
   data_pin: gpio.21🔒
   ws_pin: gpio.17🔒
 ```
-## Comunicación con microSD y Drivers🔀  
+## Comunicación con microSD y Drivers 🔀  
 
 Establece un bus SPI para el manejo de la memoria microSD y los controladores _ADI Trinamic_. 
 
@@ -452,7 +452,7 @@ spi:
   sck_pin: gpio.18🔒
   ```
   
-## Controles colgantes🎮 
+## Controles colgantes 🎮 
 
 Define una sección UART y su frecuencia de reportes para la comunicación bidireccional con controles colgantes o pantallas.
 
@@ -501,7 +501,7 @@ Huanyang:
 
 💡 Revise esta sección de la Wiki de [_FluidNC_](http://wiki.fluidnc.com/) para la definición de otros variadores de frecuencia. 
 
-## Control analógico de VFDs🎚️ 
+## Control analógico de VFDs 🎚️ 
 
 Esta sección especifica control analógico de la velocidad de giro para variadores de frecuencia, como así también sentido de giro FOR y REV. y otras características de control. 
 
@@ -576,7 +576,7 @@ probe:
 
 💡Si desea utilizar la entrada de la sonda para otras funciones (por ejemplo, para detectar la apertura de una puerta de seguridad), defina `pin: NO_PIN` en esta sección.
 
-## Macros🛠️ 
+## Macros 🛠️ 
 
 Define funciones especiales para el interruptor frontal ★. Además, define otras acciones a ejecutarse luego del _homing_, Reset y Unlock.
 
@@ -595,7 +595,7 @@ macros:
 
 `macro0:` define la función asociada al interruptor frontal ★. En este caso se definió que al presionar el interruptor, se iniciará un ciclo _homing_ ($H). Asigne la función que desee a este interruptor, según su aplicación. Lea esta sección de la Wiki de [_FluidNC_](http://wiki.fluidnc.com/) para saber más de esta función. 
 
-## Condiciones de inicio🟢 
+## Condiciones de inicio 🟢 
 
 Esta sección controla acciones opcionales que suceden al inicio.
 
@@ -610,7 +610,7 @@ start:
 `deactivate_parking:` desactiva la función Parking  
 `check_limits:` si es verdadero, informará si hay interruptores de límite presionados al inicio, si `hard_limits: true`.
 
-## Parking🅿️ 
+## Parking 🅿️ 
 
 La función _parking_ está asociada con la puerta de seguridad. Si utiliza esta función, la máquina se moverá a una ubicación segura en un eje especificado. Normalmente se utiliza con el eje Z. A continuación se muestra la secuencia:
 
@@ -637,7 +637,7 @@ parking:
 `target_mpos_mm:` coordenada objetivo (relativo a la máquina) del movimiento de parking. No se ve afectado por ninguna compensación.    
 `rate_mm_per_min:`La velocidad del movimiento hasta la posición final del parking.
 
-## Display frontal📺 
+## Display frontal 📺 
 
 Define la comunicación I2C para el control de la pantalla OLED frontal.
 
@@ -658,7 +658,7 @@ oled:
 
 💡 Si desea rotar la información en pantalla 180°, configure `flip: true` y `mirror: true`.
 
-## Salida de estados🚦 
+## Salida de estados 🚦 
 
 _MillingStation_ muestra el estado de funcionamiento de su máquina mediante 5 combinaciones de colores y patrones de iluminación en un anillo LED situado en el interruptor frontal de encendido. Esta sección define los pines de salida y el intervalo de reporte de los estados.
 
@@ -670,7 +670,7 @@ status_outputs:
   hold_pin: I2SO.20🔒
   alarm_pin: I2SO.17🔒
 ```
-## Niebla e inundación💨
+## Niebla e inundación 💨
 
 Esta sección maneja el control de accesorios externos como aspiradoras de polovo, lubricantes, refrigerantes, o lo que usted decida conectar al conector de salida. Son controlados por M7 , M8 y M9 . Tradicionalmente se los llama niebla e inundación, pero muchas personas los usan para otras cosas, como extracción de polvo, etc. M9 apaga ambos.
 
@@ -680,7 +680,7 @@ coolant:
   mist_pin: I2SO.16
   delay_ms: 0
 ```
-## Autoapagado🔌 
+## Autoapagado 🔌 
 
 Esta salida se encarga de generar una señal digital que sirve para el autoapagado de su _MillingStation_ 5 segundos después de activarse. Esto puede ser útil si quiere asegurarse que la máquina se apague luego de un largo mecanizado. 
 El autoapagado ocurrirá únicamente si [_FluidNC_](http://wiki.fluidnc.com/) lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de M30) para que su máquina se apague automáticamente luego de finalizar un mecanizado.     
