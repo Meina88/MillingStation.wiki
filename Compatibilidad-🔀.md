@@ -16,6 +16,9 @@ _MillingStation_ permite el control de variadores de frecuencia mediante PWM 0-5
   * **Corriente de fase:** la estación de fresado _MillingStation_ está equipada con controladores de motores paso a paso basados en ADI Trinamic 5160. Estos controladores son capaces de suministrar hasta 3.1A por motor de forma continua sin ningún tipo de riesgo, soportando picos de hasta 4.1A. En general un motor calificado para 4A, funcionará de forma muy eficiente y con un buen torque a 2A, ahorrando mucha energía. Recuerde que los procesos de mecanizado pueden durar mucho tiempo y es importante pensar en la eficiencia energética de su máquina. 
   * **Estándar Nema:** NEMA define las dimensiones de la carcasa del motor, específicamente el tamaño y las ubicaciones de los orificios de montaje. No indica características eléctricas (como voltaje, corriente o torque), sino únicamente el tamaño físico y la compatibilidad mecánica. Por lo tanto, solo asegúrese de que sus motores cumplan con los ítems anteriores. 
 
+Visite esta [sección](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#salidas-de-control-de-motores-paso-a-paso) para saber cómo conectar los motores paso a paso a su _MillingStation_. Ajuste correctamente la corriente de fase, micropasos y demás parámetros para lograr un funcionamiento óptimo de sus motores. Visite este [enlace](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#motor) para configurar correctamente la salida de los controladores paso a paso.
+
+
 
 ## Compatibilidad con softwares CAD/CAM 💻
 Es totalmente compatible con cualquier programa que genere archivos G-code. Sólo asegúrese de utilizar un post procesador basado en GRBL. 
