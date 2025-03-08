@@ -8,7 +8,7 @@ Algunos cables USB-C solo tienen la capacidad de transmitir energía pero no dat
 
 Algunas computadoras instalan automáticamente los controladores de puerto serie al conectarlo. Si no lo detecta en su administrador de dispositivos, instale usted mismo los controladores desde este [enlace](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads).
 
-Una vez que su computadora detecte a MillingStation siga los pasos detallados [aquí](http://wiki.fluidnc.com/en/installation), para instalar _FluidNC_.
+Una vez que su computadora detecte a _MillingStation_ siga los pasos detallados [aquí](http://wiki.fluidnc.com/en/installation), para instalar _FluidNC_.
 
 ✔️ Si durante la instalación ve un mensaje similar a `Connecting .....___.` y se agota el tiempo, es posible que necesite presionar el botón BOOT durante la instalación. Utilice un objeto con punta para presionar BOOT. Este botón se encuentra bajo relieve para evitar presionarlo accidentalmente durante la operación normal de la máquina.  
 
