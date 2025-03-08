@@ -18,10 +18,30 @@ _MillingStation_ permite el control de variadores de frecuencia mediante PWM 0-5
 
 Visite esta [sección](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#salidas-de-control-de-motores-paso-a-paso) para saber cómo conectar los motores paso a paso a su _MillingStation_. Ajuste correctamente la corriente de fase, micropasos y demás parámetros para lograr un funcionamiento óptimo de sus motores. Visite este [enlace](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#motor) para configurar correctamente la salida de los controladores paso a paso.
 
-
-
 ## Compatibilidad con softwares CAD/CAM 💻
 Es totalmente compatible con cualquier programa que genere archivos G-code. Sólo asegúrese de utilizar un post procesador basado en GRBL. 
+
+## Remitentes de G-Code
+
+MillingStation es compatible con una amplia variedad de remitentes de G-Code a través del puerto USB. Sin embargo, esto implica la necesidad de contar con una computadora dedicada para operar la máquina. Esta compatibilidad se logra gracias a que _FluidNC_ funciona con la mayoría de los remitentes más utilizados, entre ellos:
+
+✅Universal GCode Sender (UGS)  
+✅LaserGRBL  
+✅LaserWeb4  
+✅Candle  
+✅CNCJS  
+✅Grbl-Plotter  
+✅LightBurn  
+✅EstlCAM  
+✅bCNC  
+✅Chilipeppr  
+✅OpenCNCPilot  
+✅Grbl Panel  
+✅Ultimate CNC  
+✅OpenBuilds CONTROL  
+✅Fluid Control  
+
+Para saber más de esto, visite la [Wiki](http://wiki.fluidnc.com/en/support/gcode_senders) de _FluidNC_.
 
 ## Operación inalámbrica 📶
 _MillingStation_ le permite operar su máquina directamente desde su dispositivo móvil mediante una conexión Wifi. No necesita acceso internet para operar sus máquinas, solo deberá configurar un Access Point por única vez. Esto le permite mantener alejados sus valiosos dispositivos electrónicos del polvo de mecanizado.  
