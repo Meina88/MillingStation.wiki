@@ -1,6 +1,8 @@
 Una de las mejores cualidades de _MillingStation_ es que, en conjunto con [_FluidNC_](http://wiki.fluidnc.com/), permite una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina, se utiliza un archivo de texto con extensión `.yaml`. 
 
-⚠️ La mayoría de los parámetros del archivo de configuración están relacionados con el hardware interno de _MillingStation_ y no debe modificarlos. Pero algunos deben ser editados para especificar parámetros que están relacionados con características propias de su máquina. 
+Una vez que edite el archivo de configuración a las necesidades de su aplicación, siga las instrucciones del siguiente video para cargarlo a [_FluidNC_](http://wiki.fluidnc.com/):
+
+**Video 🎥**  
 
 ## Modificando el archivo de configuración ✏️
 
@@ -32,9 +34,9 @@ Stepping:
 ```
 ##  Ejes 🅧🅨🅩
 
-En esta sección se definen los parámetros de funcionamiento de cada uno de los 4 controladores de motores paso a paso. Para el ejemplo se muestra la sección del archivo de configuración correspondiente a la configuración de los ejes, para una disposición XYYZ. 
+En esta sección se definen los parámetros de funcionamiento de cada uno de los cuatro controladores de motores paso a paso. Para el ejemplo, se muestra la sección del archivo de configuración correspondiente a la configuración de los ejes, para una disposición XYYZ. 
 
-La sección de configuración de cada eje tiene el aspecto que se muestra a continuación:
+Busque esta sección en su archivo de configuración:
 
 ```
 axes:
