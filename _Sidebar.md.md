@@ -19,6 +19,7 @@
   - [Cabezales](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#compatibilidad-con-m%C3%BAltiples-tipos-de-cabezales-%EF%B8%8F)  
   - [Motores paso a paso](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#motores-paso-a-paso-)  
   - [CAD/CAM](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#compatibilidad-con-softwares-cadcam-)  
+  - [Remitentes de G-Code](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#remitentes-de-g-code)
   - [Operación inalámbrica](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#operaci%C3%B3n-inal%C3%A1mbrica-)  
   - [Alimentación flexible](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#alimentaci%C3%B3n-flexible-y-segura-)  
   - [Rápida configuración](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#configuraci%C3%B3n-adaptable-)  
