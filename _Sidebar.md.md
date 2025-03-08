@@ -52,7 +52,7 @@
   - [microSD](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#chip-select-para-micro-sd-)  
   - [Panel Frontal](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#panel-de-control-frontal%EF%B8%8F)  
   - [Sondas](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#sondas)  
-  - [Macros](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#macros%EF%B8%8F)  
+  - [Macros](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#macros-%EF%B8%8F)  
   - [Inicio](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#condiciones-de-inicio)  
   - [Parking](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#parking%F0%9F%85%BF%EF%B8%8F)  
   - [Display](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#display-frontal)  
