@@ -1,8 +1,13 @@
-- [**Acerca de MillingStation**](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F) ℹ️ 
-  - [Bienvenidos!](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F#bienvenidos-a-la-wiki-de-millingstation-)  
-  - [Especificaciones técnicas](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F#especificaciones-t%C3%A9cnicas-%EF%B8%8F)  
-  - [Accesorios incluidos](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F#accesorios-incluidos-)  
-  - [Imágenes](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F#im%C3%A1genes-)  
+<details>
+
+  <summary>Acerca de MillingStation ℹ️</summary>
+
+   - [Bienvenidos!](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F#bienvenidos-a-la-wiki-de-millingstation-)    
+   - [Especificaciones técnicas](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F#especificaciones-t%C3%A9cnicas-%EF%B8%8F)  
+   - [Accesorios incluidos](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F#accesorios-incluidos-)  
+   - [Imágenes](https://github.com/Meina88/MillingStation/wiki/Acerca-de-MillingStation-%E2%84%B9%EF%B8%8F#im%C3%A1genes-)  
+
+</details>
 
 - [**Características especiales**](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85) ✅
   - [Todo en Uno](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#todo-en-uno-%EF%B8%8F)  
