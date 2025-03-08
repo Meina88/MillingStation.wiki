@@ -19,7 +19,6 @@ _MillingStation_ es un proyecto innovador que ofrece soluciones de fácil implem
 ✅ microSD extraíble  
 ✅ USB-C  
 ✅ Integración con remitentes de G-Code vía USB como *UGS*, *LaserGRBL* o *LightBurn*    
-✅ Compatible con [Easel](easel.com)  
 
 <div align="center">
       <img src="https://github.com/user-attachments/assets/577ad5f4-a14e-4b30-9a50-d2c60085e563" alt="Proyecto sin título (4)" width="100%">
