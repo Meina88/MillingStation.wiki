@@ -40,16 +40,10 @@
 </details>
 <details>
 
-  <summary>Instalación de FluidNC 👩‍💻</summary>
-
-</details>
-
-<details>
-
-  <summary>Configuración de WiFi 🛜</summary>
-
- - [Configuración](https://github.com/Meina88/MillingStation/wiki/WiFi-%F0%9F%9B%9C#configuraci%C3%B3n-de-wifi-)  
- - [Recomendación](https://github.com/Meina88/MillingStation/wiki/WiFi-%F0%9F%9B%9C#recomendaci%C3%B3n-%EF%B8%8F)  
+  <summary>Primeros pasos 👩‍💻</summary>
+ - [Instalación de FluidNC](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos-%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB#instalaci%C3%B3n-de-fluidnc)
+ - [Configuración de WiFi](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos-%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB#configuraci%C3%B3n-de-wifi-)  
+ - [Recomendación](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos-%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB#recomendaci%C3%B3n-%EF%B8%8F)  
 
 </details>
 <details>
