@@ -1,4 +1,7 @@
-La siguiente imagen infográfica muestra un resumen de las funciones de cada periférico de conexión: 
+## Aspectos generales 📌
+
+En esta sección encontrarás toda la información para conectar cargas, motores paso a paso, relés externos, sensores, variadores de frecuencia, etc. 
+La siguiente imagen infográfica muestra un resumen de las funciones de cada periférico de conexión:
 
 <img src="https://github.com/user-attachments/assets/4eb3d790-24ed-4d87-bcf5-a680d1b38e5b" alt="Descripción" width="800">
 
