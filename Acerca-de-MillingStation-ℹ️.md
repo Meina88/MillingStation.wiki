@@ -1,4 +1,4 @@
-## Bienvenidos a la Wiki de _MillingStation_ 🚀
+## Aspectos generales 📌
 
 _MillingStation_ es un controlador avanzado, eficiente y robusto para routers CNC, diseñado con el potente microcontrolador ESP32 y 4 controladores de motores paso a paso ADI Trinamic 5160, lo que permite un control eficiente y preciso de máquinas de tres ejes con configuraciones XYZ o XYYZ.
 Desarrollado para su uso con [_FluidNC_](http://wiki.fluidnc.com/), _MillingStation_ ofrece un control preciso de husillos, cabezales láser, variadores de frecuencia, cargas de potencia, relés externos, controles colgantes, así como el uso de sondas e interruptores de final de carrera mecánicos, ópticos o magnéticos.
