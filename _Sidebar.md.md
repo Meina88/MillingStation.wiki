@@ -28,6 +28,7 @@
 
   <summary>Compatibilidad 🔀</summary>
 
+ - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#aspectos-generales-) 📌
  - [Múltiples configuraciones](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#compatibilidad-con-m%C3%BAltiples-tipos-de-m%C3%A1quinas-cnc-%EF%B8%8F)  
  - [Cabezales](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#compatibilidad-con-m%C3%BAltiples-tipos-de-cabezales-%EF%B8%8F)  
  - [Motores paso a paso](https://github.com/Meina88/MillingStation/wiki/Compatibilidad-%F0%9F%94%80#motores-paso-a-paso-)  
@@ -43,6 +44,7 @@
 
   <summary>Primeros pasos 👩‍💻</summary>
 
+ - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos-%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB#aspectos-generales-) 📌
  - [Instalación de FluidNC](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos-%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB#instalaci%C3%B3n-de-fluidnc)
  - [Configuración de WiFi](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos-%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB#configuraci%C3%B3n-de-wifi-)  
  - [Recomendación](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos-%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB#recomendaci%C3%B3n-%EF%B8%8F)  
@@ -52,6 +54,7 @@
 
   <summary>Archivo de configuración ⚙️</summary>
 
+ - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#aspectos-generales-) 📌
  - [Modificando el archivo de configuración](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#modificando-el-archivo-de-configuraci%C3%B3n-%EF%B8%8F)  
  - [Stepping](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#stepping)  
  - [Ejes](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#ejes)
@@ -86,6 +89,7 @@
 
   <summary>Conexión de periféricos🔌</summary>
 
+ - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#aspectos-generales-) 📌
  - [Entrada de potencia](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#interruptor-general-y-entrada-de-potencia)  
  - [Cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#salida-de-control-de-cargas-de-potencia)  
  - [Cargas inductivas](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#salida-de-control-de-cargas-inductivas%EF%B8%8F)  
@@ -103,6 +107,7 @@
 
   <summary>Operación básica 🎮</summary>
 
+ - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE#aspectos-generales-) 📌
  - [Encendido](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE#encendido-)  
  - [Indicador de estados](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE#anillo-led-indicador-de-estado-)  
  - [Pantalla frontal](https://github.com/Meina88/MillingStation/wiki/Operaci%C3%B3n-b%C3%A1sica-%F0%9F%8E%AE#pantalla-frontal-)  
@@ -115,6 +120,7 @@
 
   <summary>Seguridad ⚠️</summary>
 
+ - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#aspectos-generales-) 📌
  - [Su seguridad primero](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#su-seguridad-primero%EF%B8%8F)  
  - [Normas locales](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#normas-locales-)  
  - [Puesta a tierra](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#puesta-a-tierra-)  
@@ -130,5 +136,6 @@
 
   <summary>Mantenimiento 🛠️</summary>
 
+ - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Mantenimiento-%F0%9F%9B%A0%EF%B8%8F#aspectos-generales-) 📌
  - [Filtro](https://github.com/Meina88/MillingStation/wiki/Mantenimiento-%F0%9F%9B%A0%EF%B8%8F#filtro-de-part%C3%ADculas-%EF%B8%8F)  
 
