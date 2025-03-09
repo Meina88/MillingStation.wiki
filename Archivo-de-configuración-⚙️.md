@@ -1,3 +1,5 @@
+## Aspectos generales 📌
+
 Una de las mejores cualidades de _MillingStation_ es que, en conjunto con [_FluidNC_](http://wiki.fluidnc.com/), permite una gran flexibilidad para adaptarse a cualquier tipo de máquina. Para lograr una configuración adecuada para cada máquina, se utiliza un archivo de texto con extensión `.yaml`. 
 
 Una vez que edite el archivo de configuración a las necesidades de su aplicación, siga las instrucciones del siguiente video para cargarlo a [_FluidNC_](http://wiki.fluidnc.com/):
