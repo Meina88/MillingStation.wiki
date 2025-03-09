@@ -1,3 +1,7 @@
+## Aspectos generales 📌
+
+En esta sección encontrarás información sobre la instalación de _FluidNC_ en _MillingStation_. Explicaremos cómo conectar el dispositivo a una computadora mediante USB-C, y solución a posibles problemas. También abordaremos la configuración de la conexión WiFi,
+
 ## Instalación de FluidNC
 
 _MillingStation_ se envía con una versión actualizada de _FluidNC_. Si desea instalar otra versión deberá establecer una conexión a una computadora mediante un cable USB-C de datos. Si al conectar el cable su computadora no reconoce la unidad, revise lo siguiente:
