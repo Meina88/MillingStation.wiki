@@ -1,3 +1,5 @@
+## Aspectos generales 📌
+
 _MillingStation_ está diseñada para operar con [_FluidNC_](http://wiki.fluidnc.com/), un firmware de código abierto desarrollado específicamente para el microcontrolador ESP32 que equipa a _MillingStation_, aportándole flexibilidad y compatibilidad con una amplia variedad de máquinas CNC.
 
 Algunas características especiales de _MillingStation_ son:
