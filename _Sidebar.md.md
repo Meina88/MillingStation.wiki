@@ -13,6 +13,7 @@
 
   <summary>Características especiales ✅</summary>
 
+ - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#todo-en-uno-%EF%B8%8F) 📌 
  - [Todo en Uno](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#todo-en-uno-%EF%B8%8F)  
  - [Panel de control ](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#panel-de-control-%EF%B8%8F)  
  - [Cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#control-de-cargas-de-potencia-)  
