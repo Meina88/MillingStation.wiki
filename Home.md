@@ -3,7 +3,13 @@
 
 ## **Introducción** 🚀 
 
-_MillingStation_ es un proyecto innovador que ofrece soluciones de fácil implementación para entusiastas del tallado CNC, grabado y corte láser. A diferencia de la mayoría de los controladores del mercado, integra en un solo dispositivo:
+_MillingStation_ es un proyecto innovador que ofrece soluciones de fácil implementación para entusiastas del tallado CNC, grabado y corte láser.
+
+<div align="center">
+      <img src="https://github.com/user-attachments/assets/577ad5f4-a14e-4b30-9a50-d2c60085e563" alt="Proyecto sin título (4)" width="100%">
+</div>
+
+_MillingStation_ integra en un solo dispositivo:
 
 ✅ Fuente de alimentación  
 ✅ Tarjeta controladora principal, basada en ESP32  
@@ -20,19 +26,15 @@ _MillingStation_ es un proyecto innovador que ofrece soluciones de fácil implem
 ✅ USB-C  
 ✅ Integración con remitentes de G-Code vía USB como *UGS*, *LaserGRBL* o *LightBurn*    
 
-<div align="center">
-      <img src="https://github.com/user-attachments/assets/577ad5f4-a14e-4b30-9a50-d2c60085e563" alt="Proyecto sin título (4)" width="100%">
-</div>
-
 ---
 
 ## **Objetivos** 🎯 
 
-**Nuestro objetivo es facilitar el acceso a tecnologías de fabricación computarizada:**  
+**Facilitar el acceso a tecnologías de fabricación computarizada ofreciendo:**  
 
-✅ Ofreciendo hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC.    
+✅ Hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC.    
 
-✅ Brindando soporte técnico a usuarios de MillingStation.      
+✅ Soporte técnico a usuarios de MillingStation.      
 
 ---
 
