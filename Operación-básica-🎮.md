@@ -1,4 +1,6 @@
-El panel frontal le permite controles básicos del durante el uso de su máquina:
+## Aspectos generales 📌
+
+En esta sección estudiaremos las funciones básicas del panel frontal, que le permitirán ejecutar los controles básicos durante el uso de su máquina:
 
 <img src="https://github.com/user-attachments/assets/4d6956fe-7b6b-4584-9003-2d282ab5dc41" alt="Descripción" width="800">
 
