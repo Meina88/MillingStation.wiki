@@ -1,8 +1,9 @@
+## Aspectos generales 📌
+
 _MillingStation_ ha sido diseñada para ofrecer **alta compatibilidad** con una amplia gama de sistemas CNC, periféricos y entornos de fabricación digital, permitiendo una **integración sencilla** en diversas configuraciones y aplicaciones.
 
 <img src="https://github.com/user-attachments/assets/59afb9c3-6ed4-4e61-a0ba-ce1e8ee30f6c" alt="Descripción" width="600">
 
-***
 ## Compatibilidad con múltiples tipos de máquinas CNC 🛠️
 _MillingStation_ se adapta a diferentes configuraciones de routers CNC, incluyendo máquinas de tres ejes con disposición XYZ o XYYZ, y motores paso a paso bipolares. La corriente RMS de los controladores TrinamicTMC5160 es de 3.1A, con una corriente pico de 4.4A, lo que permite su uso en aplicaciones de carpintería, grabado láser, corte de plásticos, textil, metales, etc.
 
