@@ -1,3 +1,7 @@
+## Aspectos generales 📌
+
+En esta sección se especifica el mantenimiento periódico para lograr el máximo rendimiento y durabilidad de su _MillingStation_. 
+
 ## Filtro de partículas 🌫️
 
 _MillingStation_ es altamente eficiente y, aun operando a máxima potencia, genera muy poco calor. Sin embargo, cuenta con un sistema de ventilación forzada de presión positiva que se activa cuando es necesario disipar el calor interno.
