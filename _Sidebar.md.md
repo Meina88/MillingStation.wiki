@@ -19,7 +19,7 @@
  - [Cargas de potencia](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#control-de-cargas-de-potencia-)  
  - [Macros](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#macros-)  
  - [Autoapagado](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#autoapagado-)  
- - [Cargas inductivas](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#control-de-cargas-adicionales-)  
+ - [Cargas inductivas](https://github.com/Meina88/MillingStation/wiki/Conexi%C3%B3n-%F0%9F%94%8C#salidas-de-control-de-cargas-inductivas%EF%B8%8F)  
  - [Montaje flexible](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#montaje-flexible-)  
  - [Confiablidad](https://github.com/Meina88/MillingStation/wiki/Caracter%C3%ADsticas-especiales-%E2%9C%85#confiablidad-%EF%B8%8F)  
 
