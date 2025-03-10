@@ -39,7 +39,10 @@ Utilice el conector modular RJ45 para conectar variadores de frecuencia, cabezal
 
   **⚠️ El apantallamiento de la conexión no está conectado a la GND de _MillingStation_. Las interferencias solo se pueden descargar a la Tierra de su variador de frecuencia.** 
 
-<img src="https://github.com/user-attachments/assets/d9dc80bd-b4db-4a09-8718-f2f0b44225ae" alt="Descripción" width="800">
+<img src="https://github.com/user-attachments/assets/d9dc80bd-b4db-4a09-8718-f2f0b44225ae" alt="Descripción" width="600">
+<img src="https://github.com/user-attachments/assets/da9c0fd4-842e-47a1-b236-c8d68c75f04d" alt="Descripción" width="600">
+<img src="https://github.com/user-attachments/assets/30662491-f523-4b64-93a1-28f028b50d26" alt="Descripción" width="600">
+
 
 ## Entradas de señales digitales🎛️
 
