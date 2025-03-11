@@ -674,20 +674,38 @@ status_outputs:
 ```
 ## Niebla e inundación 💨
 
-Esta sección maneja el control de accesorios externos como aspiradoras de polovo, lubricantes, refrigerantes, o lo que usted decida conectar al conector de salida. Son controlados por M7 , M8 y M9 . Tradicionalmente se los llama niebla e inundación, pero muchas personas los usan para otras cosas, como extracción de polvo, etc. M9 apaga ambos.
+Esta sección maneja el control de accesorios externos como lubricantes y refrigerantes. Son controlados por M7 , M8 y M9 . Tradicionalmente se los llama niebla e inundación, pero muchos usuarios los usan para otras cosas, como extracción de polvo, etc.
+
+⬛ Mist: activa un sistema de lubricación por niebla (o cualquier otra carga auxiliar), con el comando M7. Se apaga con el comando M9.
+⬛ Flood: activa un sistema de lubricación por inundación (o cualquier otra carga auxiliar), con el comando M8. Se apaga con el comando M9.
 
 ```
 coolant:
-  flood_pin: I2SO.6
-  mist_pin: I2SO.16
+  flood_pin: I2SO.15
+  mist_pin: I2SO.14
   delay_ms: 0
 ```
-## Autoapagado 🔌 
+## Salidas auxiliares (User outputs) 🔌
 
-Esta salida se encarga de generar una señal digital que sirve para el autoapagado de su _MillingStation_ 5 segundos después de activarse. Esto puede ser útil si quiere asegurarse que la máquina se apague luego de un largo mecanizado. 
-El autoapagado ocurrirá únicamente si [_FluidNC_](http://wiki.fluidnc.com/) lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de M30) para que su máquina se apague automáticamente luego de finalizar un mecanizado.     
+Esta sección asigna pines de salida de control digitales. El pin digital `digital0_pin: I2SO.23` esta reservado para el autoapagado de su _MillingStation_. El autoapagado ocurrirá únicamente si [_FluidNC_](http://wiki.fluidnc.com/) lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de `M30`) para que su máquina se apague automáticamente luego de finalizar un mecanizado.     
+
+El resto de salidas, están reservadas para las salidas de usuario (user outputs).  
+
+Si quiere que las cargas se apaguen con una señal de activación, en vez de encenderse, agregue `:low` al lado del número de pin. Por ejemplo, si quiere que la carga conectada a la salida digital 3 se apague con la señal de activación, reemplace:
+
+`digital3_pin: I2SO.11`  
+
+ por:  
+
+`digital3_pin: I2SO.11:low`  
+
+Esto es útil en algunas aplicaciones donde se necesita controlar relés con configuraciones _Normal Close_ (NC).
 
 ```
 user_outputs:
-  digital0_pin: I2SO.23🔒 
+  digital0_pin: I2SO.23 🔒 # Autoapagado
+  digital1_pin: I2SO.13    # Salida digital 1 
+  digital2_pin: I2SO.12    # Salida digital 2
+  digital3_pin: I2SO.11    # Salida digital 3
+  digital4_pin: I2SO.16    # Salida digital 4
 ```
