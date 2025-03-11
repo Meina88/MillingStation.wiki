@@ -81,8 +81,8 @@
  - [Parking](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#parking%F0%9F%85%BF%EF%B8%8F)  
  - [Display](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#display-frontal)  
  - [Estados](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#control-anal%C3%B3gico-de-vfds%EF%B8%8F)  
- - [Niebla e inundación](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#niebla-e-inundaci%C3%B3n)  
- - [Autoapagado](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#autoapagado)  
+ - [Niebla e inundación](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#niebla-e-inundaci%C3%B3n-)  
+ - [Salidas auxiliares](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#salidas-auxiliares-user-outputs-)  
 
 </details>
 <details>
