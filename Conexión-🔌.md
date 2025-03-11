@@ -31,16 +31,16 @@ Las salidas auxiliares utilizan un arreglo Darlington de drenaje abierto. Conect
 
 Por defecto, el archivo de configuración asigna las siguientes funciones a cada salida:
 
-| 🟥MIST |  ⬛0V  |  🟥FLOOD |  ⬛0V   |🟥UO1 |  ⬛0V   |
+| 🟥24V|  ⬛MIST  |  🟥24V |  ⬛FLOOD   |🟥24V |  ⬛UO1   |
 |-------|---------|---------|--------|-------|----------|
-| 🟥UO2 |  ⬛0V  |  🟥UO3 |  ⬛0V   |🟥UO4 |  ⬛0V   |
+| 🟥24V |  ⬛UO2  |  🟥24V |  ⬛UO3   |🟥24V |  ⬛UO4   |
 
-🟥 **Mist:** activa un sistema de lubricación por niebla (o cualquier otra carga), con el comando `M7`. Se apaga con el comando `M9`.  
-🟥 **Flood:** activa un sistema de lubricación por inundación (o cualquier otra carga), con el comando `M8`. Se apaga con el comando `M9`.  
-🟥 **User Output 1 (UO1):** activa una tercera carga auxiliar con el comando `M62 P1`. Se apaga con el comando `M63 P1`.   
-🟥 **User Output 2 (UO2):** activa una tercera carga auxiliar con el comando `M62 P2`. Se apaga con el comando `M63 P2`.  
-🟥 **User Output 3 (UO3):** activa una tercera carga auxiliar con el comando `M62 P3`. Se apaga con el comando `M63 P3`.  
-🟥 **User Output 4 (UO4):** activa una tercera carga auxiliar con el comando `M62 P4`. Se apaga con el comando `M63 P4`.  
+⬛ **Mist:** activa un sistema de lubricación por niebla (o cualquier otra carga), con el comando `M7`. Se apaga con el comando `M9`.  
+⬛ **Flood:** activa un sistema de lubricación por inundación (o cualquier otra carga), con el comando `M8`. Se apaga con el comando `M9`.  
+⬛ **User Output 1 (UO1):** activa una tercera carga auxiliar con el comando `M62 P1`. Se apaga con el comando `M63 P1`.   
+⬛ **User Output 2 (UO2):** activa una tercera carga auxiliar con el comando `M62 P2`. Se apaga con el comando `M63 P2`.  
+⬛ **User Output 3 (UO3):** activa una tercera carga auxiliar con el comando `M62 P3`. Se apaga con el comando `M63 P3`.  
+⬛ **User Output 4 (UO4):** activa una tercera carga auxiliar con el comando `M62 P4`. Se apaga con el comando `M63 P4`.  
 
 Si usted desea que la señal de activación apague la carga en vez de encenderla, revise esta sección del archivo de configuración. Por defecto, las señales de activación encienden las cargas. Esto podría ser útil en algunas configuraciones de relé NC o NO.
 
@@ -82,7 +82,7 @@ Utilice el conector modular RJ45 para conectar variadores de frecuencia, cabezal
 
 ## Entradas de señales digitales🎛️
 
-_MillingStation_ tiene 4 entradas digitales para la conexión de sensores externos. De forma predeterminada, la asignación de salidas es la siguiente:
+_MillingStation_ tiene 4 entradas digitales para la conexión de sensores externos. De forma predeterminada, la asignación de entradas es la siguiente:
 
 | ⬛0V | 🟥24V |  🟢X  | ⬛0V | 🟥24V |   🟢Y   |
 |-----|-----|-----|-----|-----|-----------------|
