@@ -44,7 +44,9 @@ Por defecto, el archivo de configuración asigna las siguientes funciones a cada
 
 Si usted desea que la señal de activación apague la carga en vez de encenderla, revise esta sección del archivo de configuración. Por defecto, las señales de activación encienden las cargas. Esto podría ser útil en algunas configuraciones de relé NC o NO.
 
-Las salidas digitales de usuario (UO) están están sincronizadas con el movimiento, gracias a los comandos M62 y M63. Por ejemplo:
+Las salidas digitales de usuario (UO) están están sincronizadas con el movimiento, gracias a los comandos M62 y M63. Estos comandos mejoran el control en procesos avanzados donde la coordinación precisa entre la máquina y dispositivos externos es clave. Permite una gran precisión en la activación de dispositivos auxiliares, eliminando retrasos o desincronización:  
+
+Por ejemplo:
 
 ```
 G0 X0 Y0         ; Mueve la máquina a (0,0)
@@ -57,9 +59,6 @@ G1 X20 Y20       ; Movimiento lineal → la salida digital 🟥UO1 se desactiva 
 Consideraciones importantes:
 * Los comandos M62 y M63 deben ir antes de una instrucción de movimiento para ejecutarse correctamente.
 * Si no hay un movimiento posterior, la salida no cambiará.
-* Permite una gran precisión en la activación de dispositivos auxiliares, eliminando retrasos o desincronización.
-
-Esta característica mejora el control en procesos avanzados donde la coordinación precisa entre la máquina y dispositivos externos es clave.
 
 **💡 Utilice el conector provisto con su _MillingStation_ para conectar las cargas.**
 
