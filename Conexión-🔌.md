@@ -89,7 +89,7 @@ _MillingStation_ tiene 4 entradas digitales para la conexión de sensores extern
 
 | ⬛0V | 🟥24V |  🟢X  | ⬛0V | 🟥24V |   🟢Y   |
 |-----|-----|-----|-----|-----|-----------------|
-| ⬛**0V** | 🟥**24V** |  🟢**Z**  | ⬛**0V** | 🟥**24V** | 🟢**SONDA** |
+| ⬛**0V** | 🟥**24V** |  🟢**Z**  | ⬛**0V** | 🟥**24V** | 🟢**P** |
 
 Esto permite conectar los interruptores de final de carrera para 3 ejes y una sonda de calibración. Cada conector provee un pin de alimentación de 24V (máximo 300mA) para la alimentación de interruptores o sondas activas. 
 
