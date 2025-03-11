@@ -23,7 +23,7 @@ Utilice un adaptador C14 universal para poder conectar su carga de potencia. Ase
 
 ## Salidas de control de cargas inductivas🛠️
 
-_MillingStation_ puede controlar hasta 6 cargas mediante G-Code. Cada una de las cargas deben poder controlarse con una tensión de 24V y un máximo total de 300mA. Es decir, que podrían activarse en simultáneo todas las cargas con una demanda máxima de 50mA.
+_MillingStation_ puede controlar hasta 6 cargas mediante G-Code. Cada una de las cargas deben poder controlarse con una tensión de 24V y un máximo total de 300mA. Es decir, que podrían activarse en simultáneo todas las cargas con una demanda máxima de 50mA por carga.
 
 <img src="https://github.com/user-attachments/assets/8c4fbcfc-bdbc-4705-82f1-78853f91edf1" alt="Descripción" width="800">
 
@@ -35,30 +35,34 @@ Por defecto, el archivo de configuración asigna las siguientes funciones a cada
 |-------|---------|---------|--------|-------|----------|
 | 🟥24V |  ⬛UO2  |  🟥24V |  ⬛UO3   |🟥24V |  ⬛UO4   |
 
-⬛ **Mist:** activa un sistema de lubricación por niebla (o cualquier otra carga), con el comando `M7`. Se apaga con el comando `M9`.  
-⬛ **Flood:** activa un sistema de lubricación por inundación (o cualquier otra carga), con el comando `M8`. Se apaga con el comando `M9`.  
-⬛ **User Output 1 (UO1):** activa una tercera carga auxiliar con el comando `M62 P1`. Se apaga con el comando `M63 P1`.   
-⬛ **User Output 2 (UO2):** activa una tercera carga auxiliar con el comando `M62 P2`. Se apaga con el comando `M63 P2`.  
-⬛ **User Output 3 (UO3):** activa una tercera carga auxiliar con el comando `M62 P3`. Se apaga con el comando `M63 P3`.  
-⬛ **User Output 4 (UO4):** activa una tercera carga auxiliar con el comando `M62 P4`. Se apaga con el comando `M63 P4`.  
+### Salidas de refrigerante: 
 
-Si usted desea que la señal de activación apague la carga en vez de encenderla, revise esta sección del archivo de configuración. Por defecto, las señales de activación encienden las cargas. Esto podría ser útil en algunas configuraciones de relé NC o NO.
+⬛ **Mist:** activa un sistema de lubricación por niebla (o cualquier otra carga auxiliar), con el comando `M7`. Se apaga con el comando `M9`.   
+⬛ **Flood:** activa un sistema de lubricación por inundación (o cualquier otra carga auxiliar), con el comando `M8`. Se apaga con el comando `M9`.    
 
-Las salidas digitales de usuario (UO) están están sincronizadas con el movimiento, gracias a los comandos M62 y M63. Estos comandos mejoran el control en procesos avanzados donde la coordinación precisa entre la máquina y dispositivos externos es clave. Permite una gran precisión en la activación de dispositivos auxiliares, eliminando retrasos o desincronización:  
+### Salidas auxiliares (User outputs): 
 
-Por ejemplo:
+Hay dos formas de encender las salidas auxiliares:  
+
+* **De forma inmediata:** la salida se activa mediante el comando `M64 Pn` y se apaga con el comando `M65 Pn`, donde `n` es el número de salida auxiliar.  
+* **De forma sincronizada con el movimiento:** la salida se activa mediante el comando `M62 Pn` y se apaga con el comando `M63 Pn`, donde `n` es el número de salida auxiliar.  
+
+⬛ **User Output 1 (UO1):** se activa de forma inmediata con `M64 P1`. Se apaga de forma inmediata con el comando `M65 P1`. Se activa de forma sincronizada con el movimiento con `M62 P1`. Se apaga de forma sincronizada con el movimiento con el comando `M63 P1`.   
+⬛ **User Output 2 (UO2):** se activa de forma inmediata con `M64 P2`. Se apaga de forma inmediata con el comando `M65 P2`. Se activa de forma sincronizada con el movimiento con `M62 P2`. Se apaga de forma sincronizada con el movimiento con el comando `M63 P2`.  
+⬛ **User Output 3 (UO3):** se activa de forma inmediata con `M64 P3`. Se apaga de forma inmediata con el comando `M65 P3`. Se activa de forma sincronizada con el movimiento con `M62 P3`. Se apaga de forma sincronizada con el movimiento con el comando `M63 P3`.    
+⬛ **User Output 4 (UO4):** se activa de forma inmediata con `M64 P4`. Se apaga de forma inmediata con el comando `M65 P4`. Se activa de forma sincronizada con el movimiento con `M62 P4`. Se apaga de forma sincronizada con el movimiento con el comando `M63 P4`.    
+
+Ejemplo de activación sincronizada con el movimiento:
 
 ```
 G0 X0 Y0         ; Mueve la máquina a (0,0)
-M62 P1           ; Prepara la activación de la salida digital 1
-G1 X10 Y10       ; Movimiento lineal → la salida digital 🟥UO1 se activa aquí
-M63 P1           ; Prepara la desactivación de la salida digital 1
-G1 X20 Y20       ; Movimiento lineal → la salida digital 🟥UO1 se desactiva aquí
+M62 P1           ; Prepara la activación de la salida auxiliar ⬛UO1
+G1 X10 Y10       ; Movimiento lineal ➡️ la salida auxiliar ⬛UO1 se activa aquí
+M63 P1           ; Prepara la desactivación de la salida auxiliar ⬛UO1
+G1 X20 Y20       ; Movimiento lineal ➡️ la salida auxiliar ⬛UO1 se desactiva aquí
 ```
 
-Consideraciones importantes:
-* Los comandos M62 y M63 deben ir antes de una instrucción de movimiento para ejecutarse correctamente.
-* Si no hay un movimiento posterior, la salida no cambiará.
+**💡Si usted desea que la señal de activación apague la carga en vez de encenderla, revise esta sección del archivo de configuración. Por defecto, las señales de activación encienden las cargas. Esto podría ser útil en algunas configuraciones de relé NC o NO.**  
 
 **💡 Utilice el conector provisto con su _MillingStation_ para conectar las cargas.**
 
