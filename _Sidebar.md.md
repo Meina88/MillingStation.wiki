@@ -118,6 +118,14 @@
 </details>
 <details>
 
+  <summary>Actualización de firmware 🔄</summary>
+
+ - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Actualizaci%C3%B3n-del-firmware%F0%9F%94%84#aspectos-generales-) 📌
+ - [Actualización OTA](https://github.com/Meina88/MillingStation/wiki/Actualizaci%C3%B3n-del-firmware%F0%9F%94%84#actualizaci%C3%B3n-over-the-air)  
+
+</details>
+
+<details>
   <summary>Seguridad ⚠️</summary>
 
  - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#aspectos-generales-) 📌
@@ -132,6 +140,7 @@
  - [Gafas de seguridad](https://github.com/Meina88/MillingStation/wiki/Seguridad-%E2%9A%A0%EF%B8%8F#gafas-de-seguridad-)  
 
 </details>
+
 <details>
 
   <summary>Mantenimiento 🛠️</summary>
@@ -139,3 +148,4 @@
  - [Aspectos generales](https://github.com/Meina88/MillingStation/wiki/Mantenimiento-%F0%9F%9B%A0%EF%B8%8F#aspectos-generales-) 📌
  - [Filtro](https://github.com/Meina88/MillingStation/wiki/Mantenimiento-%F0%9F%9B%A0%EF%B8%8F#filtro-de-part%C3%ADculas-%EF%B8%8F)  
 
+</details>
