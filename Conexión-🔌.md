@@ -74,9 +74,9 @@ Utilice un conector M8 para conectar pantallas externas o controles colgantes co
 
 ## Comunicación con variadores de frecuencia y módulos láser📟 
 
-Utilice el conector modular RJ45 para conectar variadores de frecuencia, cabezales láser, o cualquier dispositivo que se pueda controlar con PWM, DAC (0-10V) o Modbus RS485. Si va a usar PWM o DAC, utilice un simple cable UTP. Si va a utilizar un protocolo de comunicación Modbus RS485, considere utilizar un cable STP. El blindaje de este tipo de cables garantiza una conexión más estable y libre de interferencias. Utilice la PCB de terminación adjunta en el kit para facilitar la conexión a su dispositivo. Si utiliza cables blindados STP, conecte el borne Shield de la PCB de terminación a la Tierra de su dispositivo. 
+Utilice el conector modular RJ45 para conectar variadores de frecuencia, cabezales láser, o cualquier dispositivo que se pueda controlar con PWM (0-5V), DAC (0-10V) o Modbus RS485. Si va a usar PWM o DAC, utilice un simple cable UTP. Si va a utilizar un protocolo de comunicación Modbus RS485 para variadores de frecuencia, considere utilizar un cable STP. El blindaje de este tipo de cables garantiza una conexión más estable y libre de interferencias. Utilice la PCB de terminación adjunta en el kit para facilitar la conexión a su dispositivo. Si utiliza cables blindados STP, conecte el borne Shield de la PCB de terminación a la tierra de su variador de frecuencia. 
 
-  **⚠️ El apantallamiento de la conexión no está conectado a la GND de _MillingStation_. Las interferencias solo se pueden descargar a la Tierra de su variador de frecuencia.** 
+  **⚠️ El apantallamiento de la conexión no está conectado a la tierra de _MillingStation_. Las interferencias solo se pueden descargar a tierra a través de su variador de frecuencia.** 
 
 <img src="https://github.com/user-attachments/assets/d9dc80bd-b4db-4a09-8718-f2f0b44225ae" alt="Descripción" width="600">
 <img src="https://github.com/user-attachments/assets/da9c0fd4-842e-47a1-b236-c8d68c75f04d" alt="Descripción" width="600">
