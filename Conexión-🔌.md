@@ -62,7 +62,7 @@ M63 P1           ; Prepara la desactivación de la salida auxiliar ⬛UO1
 G1 X20 Y20       ; Movimiento lineal ➡️ la salida auxiliar ⬛UO1 se desactiva aquí
 ```
 
-**💡Si usted desea que la señal de activación apague la carga en vez de encenderla, revise esta sección del archivo de configuración. Por defecto, las señales de activación encienden las cargas. Esto podría ser útil en algunas configuraciones de relé NC o NO.**  
+**💡Si usted desea que la señal de activación apague la carga en vez de encenderla, revise esta [sección](https://github.com/Meina88/MillingStation/wiki/Archivo-de-configuraci%C3%B3n-%E2%9A%99%EF%B8%8F#salidas-auxiliares-user-outputs-) del archivo de configuración. Por defecto, las señales de activación encienden las cargas. Esto podría ser útil en algunas configuraciones de relés NC.**  
 
 **💡 Utilice el conector provisto con su _MillingStation_ para conectar las cargas.**
 
