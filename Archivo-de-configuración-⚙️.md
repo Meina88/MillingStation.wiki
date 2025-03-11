@@ -674,10 +674,7 @@ status_outputs:
 ```
 ## Niebla e inundación 💨
 
-Esta sección maneja el control de accesorios externos como lubricantes y refrigerantes. Son controlados por M7 , M8 y M9 . Tradicionalmente se los llama niebla e inundación, pero muchos usuarios los usan para otras cosas, como extracción de polvo, etc.
-
-⬛ Mist: activa un sistema de lubricación por niebla (o cualquier otra carga auxiliar), con el comando M7. Se apaga con el comando M9.
-⬛ Flood: activa un sistema de lubricación por inundación (o cualquier otra carga auxiliar), con el comando M8. Se apaga con el comando M9.
+Esta sección maneja el control de accesorios externos como lubricantes y refrigerantes. Son controlados por M7 , M8 y M9 . Tradicionalmente se los llama niebla e inundación, pero muchos usuarios los usan para otras funciones, como extracción de polvo, etc.
 
 ```
 coolant:
@@ -685,6 +682,10 @@ coolant:
   mist_pin: I2SO.14
   delay_ms: 0
 ```
+
+`flod_pin:` activa un sistema de lubricación por inundación (o cualquier otra carga auxiliar), con el comando `M8`. Se apaga con el comando `M9`  
+`mist_pin:` activa un sistema de lubricación por niebla (o cualquier otra carga auxiliar), con el comando `M7`. Se apaga con el comando `M9`.  
+
 ## Salidas auxiliares (User outputs) 🔌
 
 Esta sección asigna pines de salida de control digitales. El pin digital `digital0_pin: I2SO.23` esta reservado para el autoapagado de su _MillingStation_. El autoapagado ocurrirá únicamente si [_FluidNC_](http://wiki.fluidnc.com/) lee el comando `M62 P0`. Agregue ese comando en la penúltima línea del código (antes de `M30`) para que su máquina se apague automáticamente luego de finalizar un mecanizado.     
