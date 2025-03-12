@@ -11,29 +11,20 @@ Para facilitar la actualización, en el [repositorio](https://github.com/Meina88
 
 **💡¿¿Qué diferencia hay entre _firmware.bin_ y _index.html.gz_??**  
 
-🔹 _firmware.bin_ (archivo binario compilado)  
+### 🔹 `firmware.bin` (Archivo Binario Compilado)  
 
-Es el cerebro del sistema, ya que contiene todas las instrucciones que el microcontrolador ejecutará, como:  
+Es el **cerebro del sistema**, ya que contiene todas las instrucciones que el microcontrolador ejecutará. Entre sus funciones principales se incluyen:  
 
-✔️ Interpretar y procesar comandos G-code  
-✔️ Controlar motores paso a paso y otros periféricos  
-✔️ Administrar la comunicación con la interfaz web (index.html.gz)  
+✔️ Interpretar y procesar **comandos G-code**  
+✔️ Controlar **motores paso a paso** y otros periféricos  
+✔️ Gestionar la **comunicación con la interfaz web** (`index.html.gz`)  
 
-🔹 _index.html.gz_ (Interfaz Web Comprimida)   
+### 🔹 `index.html.gz` (Interfaz Web Comprimida)  
 
-Es un archivo comprimido en Gzip (.gz) que contiene la interfaz web de FluidNC, es decir, lo que ves en la pantalla de tus dispositivos, al controlar tu máquina. Permite controlar la máquina CNC desde una interfaz gráfica sin necesidad de programas adicionales.
+Este archivo comprimido en **Gzip (.gz)** contiene la interfaz web de **FluidNC**, es decir, la pantalla que ves en tus dispositivos al controlar la máquina.  
 
-La mayoría de las veces solo se requiere actualizar el _firmware.bin_. Sin embargo esté atento la sección de noticias. Allí se comunican las mejoras de las nuevas versiones y si se afecta solo al firmware, o también a la interfaz. 
+✔️ Permite **operar la CNC** desde una **interfaz gráfica**  
+✔️ No requiere **programas adicionales**  
 
-## Actualización _Over The Air_
-
-Si usted estableció una conexión WiFi y tiene la interfaz web en funcionamiento, puede actualizar el firmware a través de la pestaña FluidNC, sin la necesidad de establecer una conexión USB. Actualizar el firmware no sobrescribirá su archivo de configuración. Haga clic en el ícono de la nube amarilla y cargue la versión más actualizada del `.bin` que podrá encontrar en el [repositorio](https://github.com/Meina88/MillingStation/tree/main) de _MillingStation_ bajo el nombre _firmware.bin_
-
-![ota_icon](https://github.com/user-attachments/assets/3f6824ef-76e3-482c-9532-25a0dc193b2c)
-
-
-Si la actualización afecta también a la interfaz web, deberá cargar también el archivo `index.html.gz` desde el repositorio haciendo clic en el ícono de la carpeta verde en la imagen de arriba.
-
-
-![webui_local_files2](https://github.com/user-attachments/assets/b18d23bb-0030-49aa-ba87-d808753026e1)
-
+📌 **Actualizaciones:**  
+La mayoría de las veces solo es necesario actualizar **`firmware.bin`**. Sin embargo, revisa la **sección de noticias** para conocer si una nueva versión afecta solo al firmware o también a la interfaz web.  
