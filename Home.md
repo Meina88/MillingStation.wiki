@@ -11,20 +11,20 @@ _MillingStation_ es un proyecto innovador que ofrece soluciones de fácil implem
 
 _MillingStation_ integra en un solo dispositivo:
 
-✅ Fuente de alimentación  
-✅ Tarjeta controladora principal, basada en ESP32  
-✅ Tarjeta de controladores paso a paso  
-✅ Panel de control frontal con display  
-✅ Indicador luminoso de estados RGB  
-✅ Indicador sonoro de alarmas   
-✅ Relé de control de cargas de potencia  
-✅ Comunicación UART para control de variadores de frecuencia, controles colgantes y pantallas externas.    
-✅ Control PWM (0-5V) y analógico (0-10V)  
-✅ Control por software de hasta 6 cargas inductivas  
-✅ Entradas para 4 sensores  
-✅ microSD extraíble  
-✅ USB-C  
-✅ Integración con remitentes de G-Code vía USB como *UGS*, *LaserGRBL* o *LightBurn*    
+🔸 Fuente de alimentación  
+🔸 Tarjeta controladora principal, basada en ESP32  
+🔸 Tarjeta de controladores paso a paso  
+🔸 Panel de control frontal con display  
+🔸 Indicador luminoso de estados RGB  
+🔸 Indicador sonoro de alarmas   
+🔸 Relé de control de cargas de potencia  
+🔸 Comunicación UART para control de variadores de frecuencia, controles colgantes y pantallas externas.    
+🔸 Control PWM (0-5V) y analógico (0-10V)  
+🔸 Control por software de hasta 6 cargas inductivas  
+🔸 Entradas para 4 sensores  
+🔸 microSD extraíble  
+🔸 USB-C  
+🔸 Integración con remitentes de G-Code vía USB como *UGS*, *LaserGRBL* o *LightBurn*    
 
 ---
 
