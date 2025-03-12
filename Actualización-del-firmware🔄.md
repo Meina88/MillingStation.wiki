@@ -1,23 +1,26 @@
 ## Aspectos generales 📌
 
-_MillingStation_ funciona con la versión oficial de _FluidNC_ que podrá encontrar en este [repositorio](https://github.com/bdring/FluidNC). Sin embargo, para facilitar la actualización usted podrá encontrar los archivos de actualización _firmware.ino_ y _index.html.gz_ en el [repositorio](https://github.com/Meina88/MillingStation/tree/main) de MillingStation. 
+_MillingStation_ funciona con la versión oficial de _FluidNC_ que podrá encontrar en este [repositorio](https://github.com/bdring/FluidNC). Sin embargo, para facilitar la actualización usted podrá encontrar los archivos de actualización _firmware.bin_ y _index.html.gz_ en el [repositorio](https://github.com/Meina88/MillingStation/tree/main) de MillingStation. 
 
 **📌 Cada nueva versión de _FluidNC_ es probada en _MillingStation_ antes de cargarla a nuestro [repositorio](https://github.com/Meina88/MillingStation/tree/main).**     
 
-**💡¿¿Qué diferencia hay entre _firmware.ino_ y _index.html.gz_??**  
+**💡¿¿Qué diferencia hay entre _firmware.bin_ y _index.html.gz_??**  
 
-🔹 _firmware.ino_ (Código Fuente del Firmware)  
+🔹 _firmware.bin_ (archivo binario compilado)  
 
-Contiene la lógica de control para interpretar comandos G-code, manejar motores paso a paso y gestionar la interfaz de usuario.
-Está escrito en C++ y se ejecuta en el microcontrolador. 
+Es el cerebro del sistema, ya que contiene todas las instrucciones que el microcontrolador ejecutará, como:  
 
-🔹 _index.html.gz_ (Interfaz Web Comprimida)  
+✔️ Interpretar y procesar comandos G-code  
+✔️ Controlar motores paso a paso y otros periféricos  
+✔️ Administrar la comunicación con la interfaz web (index.html.gz)  
+
+🔹 _index.html.gz_ (Interfaz Web Comprimida)   
 
 Es un archivo comprimido en Gzip (.gz) que contiene la interfaz web de FluidNC, es decir, lo que ves en la pantalla de tus dispositivos, al controlar tu máquina. Permite controlar la máquina CNC desde una interfaz gráfica sin necesidad de programas adicionales.
 
-La mayoría de las veces solo se requiere actualizar el _firmware.ino_. Sin embargo esté atento la sección de noticias. Allí se comunican las mejoras de las nuevas versiones y si se afecta solo al firmware, o también a la interfaz. 
+La mayoría de las veces solo se requiere actualizar el _firmware.bin_. Sin embargo esté atento la sección de noticias. Allí se comunican las mejoras de las nuevas versiones y si se afecta solo al firmware, o también a la interfaz. 
 
-## Actualización Over the air
+## Actualización _Over The Air_
 
 Si usted estableció una conexión WiFi y tiene la interfaz web en funcionamiento, puede actualizar el firmware a través de la pestaña FluidNC, sin la necesidad de establecer una conexión USB. Actualizar el firmware no sobrescribirá su archivo de configuración. Haga clic en el ícono de la nube amarilla y cargue la versión más actualizada del `.bin` que podrá encontrar en el [repositorio](https://github.com/Meina88/MillingStation/tree/main) de _MillingStation_ bajo el nombre _firmware.bin_
 
