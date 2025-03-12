@@ -11,15 +11,16 @@ Una vez que edite el archivo de configuración a las necesidades de su aplicaci�
 
 En la mayoría de los casos usted deberá modificar algunas líneas del archivo de configuración, como se detallará a continuación. Antes de modificar este archivo, **tenga en cuenta lo siguiente**:
 
-> ✅ No haga modificaciones en las líneas marcadas con 🔒. Estas funciones están directamente relacionadas con el hardware interno del controlador. Modificarlas, podría generar un mal funcionamiento de su _MillingStation_.  
-> ✅ Al editar el archivo, respete las sangrías. El formato `.yaml` utiliza sangrías con caracteres de espacio para crear una estructura de varios niveles.    
-> ✅ Las líneas que comienzan con `#` son comentarios. Se utilizan como notas para usted o para indicarle al firmware que ignore la línea. Cada comentario debe estar en su propia línea y se crean iniciando la línea con `#`. No se admiten comentarios después de un par clave-valor.  
-> ✅ Las claves no admitidas se ignorarán y se imprimirá un error al iniciar [_FluidNC_](http://wiki.fluidnc.com/) como `[MSG:ERR: Ignored key]`. Si ve esto en lo que cree que es una clave válida, probablemente tenga un problema de sangría.  
-> ✅ Agregue un espacio en blanco después de los dos puntos en la clave, como `steps_per_mm: 80`. No debe haber espacios en blanco después de los dos puntos para los parámetros de valor.  
-> ✅ No elimine la línea en blanco al final del archivo.    
-> ✅ La longitud del nombre del archivo , incluido ".yaml", no debe superar los 30 caracteres.  
-> ✅ Si quiere agregar o quitar secciones del archivo póngase en contacto con nuestro Soporte, abra una discusión en la comunidad de Discord, o investigue por su cuenta en la Wiki de [_FluidNC_](http://wiki.fluidnc.com/).    
-> ✅ [_FluidNC_](http://wiki.fluidnc.com/) tiene un [repositorio](https://github.com/bdring/fluidnc-config-files/tree/main/official) oficial con una gran cantidad de archivos de configuración para diferentes aplicaciones específicas que le pueden servir como guía para implementar algunas modificaciones a su archivo.
+
+> 🔸 No haga modificaciones en las líneas marcadas con 🔒. Estas funciones están directamente relacionadas con el hardware interno del controlador. Modificarlas, podría generar un mal funcionamiento de su _MillingStation_.  
+> 🔸 Al editar el archivo, respete las sangrías. El formato `.yaml` utiliza sangrías con caracteres de espacio para crear una estructura de varios niveles.    
+> 🔸 Las líneas que comienzan con `#` son comentarios. Se utilizan como notas para usted o para indicarle al firmware que ignore la línea. Cada comentario debe estar en su propia línea y se crean iniciando la línea con `#`. No se admiten comentarios después de un par clave-valor.  
+> 🔸 Las claves no admitidas se ignorarán y se imprimirá un error al iniciar [_FluidNC_](http://wiki.fluidnc.com/) como `[MSG:ERR: Ignored key]`. Si ve esto en lo que cree que es una clave válida, probablemente tenga un problema de sangría.  
+> 🔸 Agregue un espacio en blanco después de los dos puntos en la clave, como `steps_per_mm: 80`. No debe haber espacios en blanco después de los dos puntos para los parámetros de valor.  
+> 🔸 No elimine la línea en blanco al final del archivo.    
+> 🔸 La longitud del nombre del archivo , incluido ".yaml", no debe superar los 30 caracteres.  
+> 🔸 Si quiere agregar o quitar secciones del archivo póngase en contacto con nuestro Soporte, abra una discusión en la comunidad de Discord, o investigue por su cuenta en la Wiki de [_FluidNC_](http://wiki.fluidnc.com/).    
+> 🔸 [_FluidNC_](http://wiki.fluidnc.com/) tiene un [repositorio](https://github.com/bdring/fluidnc-config-files/tree/main/official) oficial con una gran cantidad de archivos de configuración para diferentes aplicaciones específicas que le pueden servir como guía para implementar algunas modificaciones a su archivo.
 
 
 ##  Stepping📈
