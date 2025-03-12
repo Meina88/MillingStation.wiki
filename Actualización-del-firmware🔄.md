@@ -1,8 +1,13 @@
 ## Aspectos generales 📌
 
-_MillingStation_ funciona con la versión oficial de _FluidNC_ que podrá encontrar en este [repositorio](https://github.com/bdring/FluidNC). Sin embargo, para facilitar la actualización usted podrá encontrar los archivos de actualización _firmware.bin_ y _index.html.gz_ en el [repositorio](https://github.com/Meina88/MillingStation/tree/main) de MillingStation. 
+_MillingStation_ funciona con la versión oficial de _FluidNC_, disponible en su [repositorio oficial](https://github.com/bdring/FluidNC).  
 
-**📌 Cada nueva versión de _FluidNC_ es probada en _MillingStation_ antes de cargarla a nuestro [repositorio](https://github.com/Meina88/MillingStation/tree/main).**     
+Para facilitar la actualización, en el [repositorio](https://github.com/Meina88/MillingStation/tree/main) de _MillingStation_ encontrarás los archivos de actualización:  
+
+- **`firmware.bin`** (firmware compilado)  
+- **`index.html.gz`** (interfaz web comprimida)  
+
+**📌 Cada nueva versión de _FluidNC_ es probada en _MillingStation_ antes de cargarla a nuestro repositorio.**     
 
 **💡¿¿Qué diferencia hay entre _firmware.bin_ y _index.html.gz_??**  
 
