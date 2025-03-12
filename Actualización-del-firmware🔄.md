@@ -28,3 +28,10 @@ Este archivo comprimido en **Gzip (.gz)** contiene la interfaz web de **FluidNC*
 
 📌 **Actualizaciones:**  
 La mayoría de las veces solo es necesario actualizar **`firmware.bin`**. Sin embargo, revisa la **sección de noticias** para conocer si una nueva versión afecta solo al firmware o también a la interfaz web.  
+
+## Actualización _Over the Air_
+
+Si usted estableció una conexión WiFi y tiene la interfaz web en funcionamiento, puede actualizar el firmware a través de la pestaña _FluidNC_, sin la necesidad de establecer una conexión USB. Actualizar el firmware no sobrescribirá su archivo de configuración. Haga clic en el ícono de la nube amarilla y cargue la versión más actualizada del `firmware.bin` que podrá encontrar en el [repositorio](https://github.com/Meina88/MillingStation/tree/main).
+Si la actualización afecta también a la interfaz web, deberá cargar también el archivo `index.html.gz` desde el repositorio haciendo clic en el ícono de la carpeta verde.
+
+![ota_icon](https://github.com/user-attachments/assets/35197249-8697-4f88-ad4c-721421f4a629)
