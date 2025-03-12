@@ -26,21 +26,21 @@ Es totalmente compatible con cualquier programa que genere archivos G-code. Sól
 
 _MillingStation_ es compatible con una amplia variedad de remitentes de G-Code a través del puerto USB. Sin embargo, esto implica la necesidad de contar con una computadora dedicada para operar la máquina. Esta compatibilidad se logra gracias a que _FluidNC_ funciona con la mayoría de los remitentes más utilizados, entre ellos:
 
-✅Universal GCode Sender (UGS)  
-✅LaserGRBL  
-✅LaserWeb4  
-✅Candle  
-✅CNCJS  
-✅Grbl-Plotter  
-✅LightBurn  
-✅EstlCAM  
-✅bCNC  
-✅Chilipeppr  
-✅OpenCNCPilot  
-✅Grbl Panel  
-✅Ultimate CNC  
-✅OpenBuilds CONTROL  
-✅Fluid Control  
+🔸Universal GCode Sender (UGS)  
+🔸LaserGRBL  
+🔸LaserWeb4  
+🔸Candle  
+🔸CNCJS  
+🔸Grbl-Plotter  
+🔸LightBurn  
+🔸EstlCAM  
+🔸bCNC  
+🔸Chilipeppr  
+🔸OpenCNCPilot  
+🔸Grbl Panel  
+🔸Ultimate CNC  
+🔸OpenBuilds CONTROL  
+🔸Fluid Control  
 
 Para saber más de esto, visite la [Wiki](http://wiki.fluidnc.com/en/support/gcode_senders) de _FluidNC_.
 
