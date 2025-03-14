@@ -32,7 +32,7 @@ _MillingStation_ integra en un solo dispositivo:
 
 **Facilitar el acceso a tecnologías de fabricación computarizada ofreciendo:**  
 
-✅ Hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC) a usuarios y fabricantes de máquinas CNC.    
+✅ Hardware de alto rendimiento compatible con el firmware [_FluidNC_](https://github.com/bdring/FluidNC).    
 
 ✅ Soporte técnico a usuarios de MillingStation.      
 
