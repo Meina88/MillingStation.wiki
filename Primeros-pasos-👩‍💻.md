@@ -20,21 +20,13 @@ Una vez que su computadora detecte a _MillingStation_ siga los pasos detallados 
 
 <img src="https://github.com/user-attachments/assets/b0d41b15-f525-4b01-ad23-ce5bf298d03d" alt="Descripción" width="800">
 
-### Configuración de WiFi 📶
+## Configuración de WiFi 📶
 
-Para conectar por primera vez su _MillingStation_ a una Red WiFi, deberá establecer una conexión a una computadora mediante un cable USB-C de datos. Si al conectar el cable su PC no reconoce la unidad, revise lo siguiente:
-
-   **✔️Está usando un cable adecuado?**
-
-Algunos cables USB-C solo tienen la capacidad de transmitir energía pero no datos. Asegúrese de que el cable esté en buen estado y sea de buena calidad.
-
-   **✔️ Están instalados los controladores USB?..**
-
-Algunas computadoras instalan automáticamente los controladores de puerto serie al conectarlo. Si no lo detecta en su administrador de dispositivos, instale usted mismo los controladores desde este [enlace](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads).  
+Para conectar por primera vez su _MillingStation_ a una Red WiFi, deberá establecer una conexión a una computadora mediante un cable USB-C de datos. Si al conectar el cable su PC no reconoce la unidad, revise los pasos detallados en [Instalación de FluidNC](https://github.com/Meina88/MillingStation/wiki/Primeros-pasos-%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB/_edit#instalaci%C3%B3n-de-fluidnc).
 
 Una vez que su computadora detecte a _MillingStation_ siga los pasos detallados [aquí](http://wiki.fluidnc.com/en/features/wifi-quick-start), para establecer su primera conexión a WiFi.    
 
-## Recomendación ✍️
+### Recomendación ✍️
 
 [_FluidNC_](http://wiki.fluidnc.com/), tiene la capacidad de conectarse a una red WiFi de dos formas:
 
