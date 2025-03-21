@@ -1,8 +1,6 @@
 ## Aspectos generales 📌
 
-_MillingStation_ funciona con la versión oficial de _FluidNC_, disponible en su [repositorio oficial](https://github.com/bdring/FluidNC).  
-
-Para facilitar la actualización, en el [repositorio](https://github.com/Meina88/MillingStation/tree/main) de _MillingStation_ encontrarás los archivos de actualización:  
+Mantenga su _MillingStation_ actualizada con la última versión del firmware FluidNC, disponible en el [repositorio](https://github.com/Meina88/MillingStation/tree/main):  
 
 - **`firmware.bin`** (firmware compilado)  
 - **`index.html.gz`** (interfaz web comprimida)  
