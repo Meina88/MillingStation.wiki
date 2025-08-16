@@ -103,7 +103,7 @@ Si utiliza un cable STP, conecte el terminal Shield de la PCB de terminación a 
 <img src="https://github.com/user-attachments/assets/d9dc80bd-b4db-4a09-8718-f2f0b44225ae" alt="Descripción" width="600">
 <img src="https://github.com/user-attachments/assets/da9c0fd4-842e-47a1-b236-c8d68c75f04d" alt="Descripción" width="600">
 <img src="https://github.com/user-attachments/assets/30662491-f523-4b64-93a1-28f028b50d26" alt="Descripción" width="600">
-
+<img src="https://github.com/user-attachments/assets/fc008627-b86b-4696-a27e-2737fb5308c3" alt="Descripción" width="600">
 
 ## Entradas de señales digitales🎛️
 
