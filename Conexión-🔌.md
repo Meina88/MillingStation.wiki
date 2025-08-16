@@ -74,7 +74,29 @@ Utilice un conector M8 para conectar pantallas externas o controles colgantes co
 
 ## Comunicación con variadores de frecuencia y módulos láser📟 
 
-Utilice el conector modular RJ45 para conectar variadores de frecuencia, cabezales láser, o cualquier dispositivo que se pueda controlar con PWM (0-5V), DAC (0-10V) o Modbus RS485. Si va a usar PWM o DAC, utilice un simple cable UTP. Si va a utilizar un protocolo de comunicación Modbus RS485 para variadores de frecuencia, considere utilizar un cable STP. El blindaje de este tipo de cables garantiza una conexión más estable y libre de interferencias. Utilice la PCB de terminación adjunta en el kit para facilitar la conexión a su dispositivo. Si utiliza cables blindados STP, conecte el borne Shield de la PCB de terminación a la tierra de su variador de frecuencia. 
+El conector RJ45 es directamente compatible con los variadores de frecuencia de Delta Electronics, en especial con la línea MS300 en sus modelos de 0.75 kW, 1.5 kW y 2.2 kW (1 HP, 2 HP y 3 HP), muy utilizados en routers CNC.
+
+MillingStation emplea comunicación bidireccional RS485, lo que permite una integración eficiente con una amplia variedad de variadores de frecuencia, incluyendo Delta MS300, Huanyang, YL620, H100, Siemens, entre otros.
+
+El conector modular RJ45 también puede utilizarse para conectar variadores de frecuencia, cabezales láser u otros dispositivos controlados mediante:
+
+PWM (0–5 V)
+
+DAC (0–10 V)
+
+Modbus RS485
+
+Recomendaciones de cableado
+
+Para PWM o DAC, basta con un cable UTP.
+
+Para Modbus RS485, se recomienda un cable STP (par trenzado blindado), ya que el blindaje proporciona mayor estabilidad y reduce las interferencias en la comunicación.
+
+Conexión y puesta a tierra
+
+El kit incluye una PCB de terminación que facilita la conexión con el dispositivo.
+
+Si utiliza un cable STP, conecte el terminal Shield de la PCB de terminación a la tierra del variador de frecuencia, asegurando así una transmisión más confiable.
 
   **⚠️ El apantallamiento de la conexión no está conectado a la tierra de _MillingStation_. Las interferencias solo se pueden descargar a tierra a través de su variador de frecuencia.** 
 
