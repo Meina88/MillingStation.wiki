@@ -69,6 +69,7 @@ G1 X20 Y20       ; Movimiento lineal ➡️ la salida auxiliar ⬛UO1 se desacti
 ## Comunicación con controles colgantes🎮 
 
 Utilice un conector M8 para conectar pantallas externas o controles colgantes compatibles con el protocolo de comunicación UART. La alimentación provista a través de los pines es de 24V y 300mA como máximo. Se recomienda el uso de conectores y cables blindados para una mejor estabilidad de la comunicación entre los dispositivos.   
+La lógica de RX y TX del puerto es de 5.0 V lógicos. NO deben conectarse directamente a dispositivo que trabaje a 3.3 V sin conversión de nivel.
 
 <img src="https://github.com/user-attachments/assets/6b6b3f0b-9575-4faa-87e9-271fd3aafe86" alt="Descripción" width="800">
 
